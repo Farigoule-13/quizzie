@@ -1,0 +1,2950 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "nobel-histoire-geo",
+    "nom": "histoire-geo",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC0-1.0",
+    "attribution": "Nobel Prize Outreach (Nobel Prize Outreach), questions adaptées pour Quiz Party. Données : Nobel Prize Outreach, API Nobel Prize. Questions rédigées par Quiz Party.",
+    "sourceUrl": "https://www.nobelprize.org/about/developer-zone-2/",
+    "importeLe": "2026-12-23"
+  },
+  "questions": [
+    {
+      "id": "qp-nobel-pea-1901",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Henry Dunant fait partie des 2 lauréats du prix Nobel de la paix 1901.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1901:laureat/462",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1901 ?",
+      "choix": [
+        "Albert Gobat",
+        "Henry Dunant",
+        "Élie Ducommun",
+        "Randal Cremer"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1902",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Élie Ducommun fait partie des 2 lauréats du prix Nobel de la paix 1902.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1902:laureat/464",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1902 ?",
+      "choix": [
+        "Élie Ducommun",
+        "Frédéric Passy",
+        "Henry Dunant",
+        "Randal Cremer"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1903",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1903 a été décerné à Randal Cremer.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1903:laureat/466",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1903 ?",
+      "choix": [
+        "Albert Gobat",
+        "Randal Cremer",
+        "Élie Ducommun",
+        "Frédéric Passy"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Cremer",
+        "William Randal Cremer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1904",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1904 : Institut de droit international.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1904:laureat/467",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1904 ?",
+      "choix": [
+        "Bureau international de la paix",
+        "Comité international de la Croix-Rouge",
+        "Office international Nansen pour les réfugiés",
+        "Institut de droit international"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1905",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1905 a été décerné à Bertha von Suttner.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1905:laureat/468",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1905 ?",
+      "choix": [
+        "Theodore Roosevelt",
+        "Randal Cremer",
+        "Bertha von Suttner",
+        "Ernesto Teodoro Moneta"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Baroness Bertha Sophie Felicita von Suttner, née Countess Kinsky von Chinic und Tettau",
+        "Suttner"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1906",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1906 a été décerné à Theodore Roosevelt.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1906:laureat/470",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1906 ?",
+      "choix": [
+        "Bertha von Suttner",
+        "Theodore Roosevelt",
+        "Ernesto Teodoro Moneta",
+        "Louis Renault"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Roosevelt",
+        "Theodore Roosevelt Jr."
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1907",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Ernesto Teodoro Moneta fait partie des 2 lauréats du prix Nobel de la paix 1907.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1907:laureat/471",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1907 ?",
+      "choix": [
+        "Theodore Roosevelt",
+        "Ernesto Teodoro Moneta",
+        "Fredrik Bajer",
+        "Klas Pontus Arnoldson"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1908",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Klas Pontus Arnoldson fait partie des 2 lauréats du prix Nobel de la paix 1908.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1908:laureat/473",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1908 ?",
+      "choix": [
+        "Ernesto Teodoro Moneta",
+        "Louis Renault",
+        "Auguste Beernaert",
+        "Klas Pontus Arnoldson"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1909",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Auguste Beernaert fait partie des 2 lauréats du prix Nobel de la paix 1909.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1909:laureat/475",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1909 ?",
+      "choix": [
+        "Fredrik Bajer",
+        "Klas Pontus Arnoldson",
+        "Auguste Beernaert",
+        "Ernesto Teodoro Moneta"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1910",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1910 : Bureau international de la paix.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1910:laureat/477",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1910 ?",
+      "choix": [
+        "Bureau international de la paix",
+        "Institut de droit international",
+        "Comité international de la Croix-Rouge",
+        "Office international Nansen pour les réfugiés"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1911",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Tobias Asser fait partie des 2 lauréats du prix Nobel de la paix 1911.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1911:laureat/478",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1911 ?",
+      "choix": [
+        "Tobias Asser",
+        "Elihu Root",
+        "Auguste Beernaert",
+        "Paul Henri d'Estournelles de Constant"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1912",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1912 a été décerné à Elihu Root.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1912:laureat/480",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1912 ?",
+      "choix": [
+        "Alfred Fried",
+        "Tobias Asser",
+        "Henri La Fontaine",
+        "Elihu Root"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Root"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1913",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1913 a été décerné à Henri La Fontaine.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1913:laureat/481",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1913 ?",
+      "choix": [
+        "Elihu Root",
+        "Alfred Fried",
+        "Henri La Fontaine",
+        "Tobias Asser"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Fontaine"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1917",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1917 : Comité international de la Croix-Rouge.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1917:laureat/482",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1917 ?",
+      "choix": [
+        "Bureau international de la paix",
+        "Comité international de la Croix-Rouge",
+        "Institut de droit international",
+        "Office international Nansen pour les réfugiés"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1919",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1919 a été décerné à Woodrow Wilson.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1919:laureat/483",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1919 ?",
+      "choix": [
+        "Woodrow Wilson",
+        "Léon Bourgeois",
+        "Christian Lange",
+        "Hjalmar Branting"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Thomas Woodrow Wilson",
+        "Wilson"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1920",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1920 a été décerné à Léon Bourgeois.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1920:laureat/484",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1920 ?",
+      "choix": [
+        "Woodrow Wilson",
+        "Christian Lange",
+        "Léon Bourgeois",
+        "Hjalmar Branting"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Bourgeois",
+        "Léon Victor Auguste Bourgeois"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1921",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Hjalmar Branting fait partie des 2 lauréats du prix Nobel de la paix 1921.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1921:laureat/485",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1921 ?",
+      "choix": [
+        "Léon Bourgeois",
+        "Fridtjof Nansen",
+        "Hjalmar Branting",
+        "Woodrow Wilson"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1922",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1922 a été décerné à Fridtjof Nansen.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1922:laureat/487",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1922 ?",
+      "choix": [
+        "Christian Lange",
+        "Hjalmar Branting",
+        "Fridtjof Nansen",
+        "Léon Bourgeois"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Nansen"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1925",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Sir Austen Chamberlain fait partie des 2 lauréats du prix Nobel de la paix 1925.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1925:laureat/488",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1925 ?",
+      "choix": [
+        "Aristide Briand",
+        "Sir Austen Chamberlain",
+        "Gustav Stresemann",
+        "Ferdinand Buisson"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1926",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Aristide Briand fait partie des 2 lauréats du prix Nobel de la paix 1926.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1926:laureat/490",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1926 ?",
+      "choix": [
+        "Charles G. Dawes",
+        "Sir Austen Chamberlain",
+        "Aristide Briand",
+        "Ferdinand Buisson"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1927",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Ferdinand Buisson fait partie des 2 lauréats du prix Nobel de la paix 1927.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1927:laureat/492",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1927 ?",
+      "choix": [
+        "Ferdinand Buisson",
+        "Aristide Briand",
+        "Gustav Stresemann",
+        "Charles G. Dawes"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1929",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1929 a été décerné à Frank B. Kellogg.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1929:laureat/494",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1929 ?",
+      "choix": [
+        "Nathan Söderblom",
+        "Ferdinand Buisson",
+        "Frank B. Kellogg",
+        "Ludwig Quidde"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Frank Billings Kellogg",
+        "Kellogg"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1930",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1930 a été décerné à Nathan Söderblom.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1930:laureat/495",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1930 ?",
+      "choix": [
+        "Frank B. Kellogg",
+        "Jane Addams",
+        "Nicholas Murray Butler",
+        "Nathan Söderblom"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Lars Olof Jonathan (Nathan) Söderblom",
+        "Söderblom"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1931",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Jane Addams fait partie des 2 lauréats du prix Nobel de la paix 1931.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1931:laureat/496",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1931 ?",
+      "choix": [
+        "Nathan Söderblom",
+        "Frank B. Kellogg",
+        "Sir Norman Angell",
+        "Jane Addams"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1933",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1933 a été décerné à Sir Norman Angell.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1933:laureat/498",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1933 ?",
+      "choix": [
+        "Arthur Henderson",
+        "Jane Addams",
+        "Nicholas Murray Butler",
+        "Sir Norman Angell"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Angell",
+        "Sir Norman Angell (Ralph Lane)"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1934",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1934 a été décerné à Arthur Henderson.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1934:laureat/499",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1934 ?",
+      "choix": [
+        "Arthur Henderson",
+        "Sir Norman Angell",
+        "Carl von Ossietzky",
+        "Carlos Saavedra Lamas"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Henderson"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1935",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1935 a été décerné à Carl von Ossietzky.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1935:laureat/500",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1935 ?",
+      "choix": [
+        "Arthur Henderson",
+        "Carlos Saavedra Lamas",
+        "Carl von Ossietzky",
+        "Sir Norman Angell"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Ossietzky"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1936",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1936 a été décerné à Carlos Saavedra Lamas.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1936:laureat/501",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1936 ?",
+      "choix": [
+        "Carl von Ossietzky",
+        "Robert Cecil, Viscount Cecil of Chelwood",
+        "Arthur Henderson",
+        "Carlos Saavedra Lamas"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Saavedra Lamas"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1937",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1937 : Robert Cecil.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1937:laureat/502",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1937 ?",
+      "choix": [
+        "Carlos Saavedra Lamas",
+        "Carl von Ossietzky",
+        "Arthur Henderson",
+        "Robert Cecil"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Edgar Algernon Robert Gascoyne-Cecil, 1st Viscount Cecil of Chelwood"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1938",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1938 : Office international Nansen pour les réfugiés.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1938:laureat/503",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1938 ?",
+      "choix": [
+        "Comité international de la Croix-Rouge",
+        "American Friends Service Committee",
+        "Friends Service Council",
+        "Office international Nansen pour les réfugiés"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1944",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1944 : Comité international de la Croix-Rouge.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1944:laureat/482",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1944 ?",
+      "choix": [
+        "American Friends Service Committee",
+        "Friends Service Council",
+        "Comité international de la Croix-Rouge",
+        "Office international Nansen pour les réfugiés"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1945",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1945 a été décerné à Cordell Hull.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1945:laureat/505",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1945 ?",
+      "choix": [
+        "Cordell Hull",
+        "Emily Greene Balch",
+        "John R. Mott",
+        "Lord Boyd Orr"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Hull"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1946",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Emily Greene Balch fait partie des 2 lauréats du prix Nobel de la paix 1946.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1946:laureat/506",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1946 ?",
+      "choix": [
+        "Cordell Hull",
+        "Emily Greene Balch",
+        "Lord Boyd Orr",
+        "Ralph Bunche"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1947",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Friends Service Council fait partie des 2 lauréats du prix Nobel de la paix 1947.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1947:laureat/508",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1947 ?",
+      "choix": [
+        "Comité international de la Croix-Rouge",
+        "Haut-Commissariat des Nations unies pour les réfugiés",
+        "Friends Service Council",
+        "Office international Nansen pour les réfugiés"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1949",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1949 a été décerné à Lord Boyd Orr.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1949:laureat/510",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1949 ?",
+      "choix": [
+        "Ralph Bunche",
+        "Lord Boyd Orr",
+        "Léon Jouhaux",
+        "Emily Greene Balch"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Boyd Orr",
+        "John Boyd Orr, Baron Boyd-Orr of Brechin Mearn"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1950",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1950 a été décerné à Ralph Bunche.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1950:laureat/511",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1950 ?",
+      "choix": [
+        "Ralph Bunche",
+        "Lord Boyd Orr",
+        "Léon Jouhaux",
+        "Albert Schweitzer"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Bunche"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1951",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1951 a été décerné à Léon Jouhaux.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1951:laureat/512",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1951 ?",
+      "choix": [
+        "Ralph Bunche",
+        "Albert Schweitzer",
+        "Léon Jouhaux",
+        "Lord Boyd Orr"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Jouhaux"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1952",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1952 a été décerné à Albert Schweitzer.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1952:laureat/513",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1952 ?",
+      "choix": [
+        "Léon Jouhaux",
+        "Albert Schweitzer",
+        "George C. Marshall",
+        "Ralph Bunche"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Schweitzer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1953",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1953 a été décerné à George C. Marshall.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1953:laureat/514",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1953 ?",
+      "choix": [
+        "Albert Schweitzer",
+        "George C. Marshall",
+        "Léon Jouhaux",
+        "Ralph Bunche"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "George Catlett Marshall",
+        "Marshall"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1954",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1954 : Haut-Commissariat des Nations unies pour les réfugiés.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1954:laureat/515",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1954 ?",
+      "choix": [
+        "American Friends Service Committee",
+        "Friends Service Council",
+        "Haut-Commissariat des Nations unies pour les réfugiés",
+        "Comité international de la Croix-Rouge"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [
+        "HCR"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1957",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1957 a été décerné à Lester Bowles Pearson.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1957:laureat/516",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1957 ?",
+      "choix": [
+        "Georges Pire",
+        "Philip Noel-Baker",
+        "Lester Bowles Pearson",
+        "Albert Lutuli"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Pearson"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1958",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1958 a été décerné à Georges Pire.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1958:laureat/517",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1958 ?",
+      "choix": [
+        "Lester Bowles Pearson",
+        "Philip Noel-Baker",
+        "Georges Pire",
+        "Albert Lutuli"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Pire"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1959",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1959 a été décerné à Philip Noel-Baker.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1959:laureat/518",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1959 ?",
+      "choix": [
+        "Georges Pire",
+        "Philip Noel-Baker",
+        "Albert Lutuli",
+        "Lester Bowles Pearson"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Noel-Baker",
+        "Philip J. Noel-Baker"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1960",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1960 a été décerné à Albert Lutuli.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1960:laureat/519",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1960 ?",
+      "choix": [
+        "Philip Noel-Baker",
+        "Albert Lutuli",
+        "Dag Hammarskjöld",
+        "Georges Pire"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Albert John Lutuli",
+        "Lutuli"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1961",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1961 a été décerné à Dag Hammarskjöld.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1961:laureat/520",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1961 ?",
+      "choix": [
+        "Albert Lutuli",
+        "Linus Pauling",
+        "Philip Noel-Baker",
+        "Dag Hammarskjöld"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Dag Hjalmar Agne Carl Hammarskjöld",
+        "Hammarskjöld"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1962",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1962 a été décerné à Linus Pauling.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1962:laureat/217",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1962 ?",
+      "choix": [
+        "Linus Pauling",
+        "Dag Hammarskjöld",
+        "Albert Lutuli",
+        "Martin Luther King Jr."
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Linus Carl Pauling",
+        "Pauling"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1963",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat avec partage du prix Nobel de la paix 1963 : Comité international de la Croix-Rouge.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1963:laureat/482",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1963 ?",
+      "choix": [
+        "Fonds des Nations unies pour l’enfance (UNICEF)",
+        "Organisation internationale du travail",
+        "Haut-Commissariat des Nations unies pour les réfugiés",
+        "Comité international de la Croix-Rouge"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1964",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1964 a été décerné à Martin Luther King Jr..",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1964:laureat/524",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1964 ?",
+      "choix": [
+        "Linus Pauling",
+        "Martin Luther King Jr.",
+        "Dag Hammarskjöld",
+        "Albert Lutuli"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Martin Luther King"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1965",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1965 : Fonds des Nations unies pour l’enfance (UNICEF).",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1965:laureat/525",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1965 ?",
+      "choix": [
+        "Comité international de la Croix-Rouge",
+        "Ligue des sociétés de la Croix-Rouge",
+        "Fonds des Nations unies pour l’enfance (UNICEF)",
+        "Organisation internationale du travail"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "UNICEF"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1968",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1968 a été décerné à René Cassin.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1968:laureat/526",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1968 ?",
+      "choix": [
+        "Norman Borlaug",
+        "Willy Brandt",
+        "René Cassin",
+        "Martin Luther King Jr."
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Cassin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1969",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1969 : Organisation internationale du travail.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1969:laureat/527",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1969 ?",
+      "choix": [
+        "Fonds des Nations unies pour l’enfance (UNICEF)",
+        "Comité international de la Croix-Rouge",
+        "Ligue des sociétés de la Croix-Rouge",
+        "Organisation internationale du travail"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1970",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1970 a été décerné à Norman Borlaug.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1970:laureat/528",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1970 ?",
+      "choix": [
+        "Norman Borlaug",
+        "Willy Brandt",
+        "René Cassin",
+        "Henry Kissinger"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Borlaug",
+        "Norman Ernest Borlaug"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1971",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1971 a été décerné à Willy Brandt.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1971:laureat/529",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1971 ?",
+      "choix": [
+        "Willy Brandt",
+        "Norman Borlaug",
+        "Henry Kissinger",
+        "Le Duc Tho"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Brandt"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1973",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Henry Kissinger fait partie des 2 lauréats du prix Nobel de la paix 1973.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1973:laureat/530",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1973 ?",
+      "choix": [
+        "Eisaku Satō",
+        "Seán MacBride",
+        "Willy Brandt",
+        "Henry Kissinger"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1974",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Seán MacBride fait partie des 2 lauréats du prix Nobel de la paix 1974.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1974:laureat/532",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1974 ?",
+      "choix": [
+        "Henry Kissinger",
+        "Le Duc Tho",
+        "Seán MacBride",
+        "Andreï Sakharov"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1975",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1975 : Andreï Sakharov.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1975:laureat/534",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1975 ?",
+      "choix": [
+        "Eisaku Satō",
+        "Andreï Sakharov",
+        "Seán MacBride",
+        "Betty Williams"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Andrei Dmitrievich Sakharov",
+        "Sakharov"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1976",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Betty Williams fait partie des 2 lauréats du prix Nobel de la paix 1976.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1976:laureat/535",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1976 ?",
+      "choix": [
+        "Andreï Sakharov",
+        "Eisaku Satō",
+        "Betty Williams",
+        "Seán MacBride"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1977",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1977 a été décerné à Amnesty International.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1977:laureat/537",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1977 ?",
+      "choix": [
+        "Haut-Commissariat des Nations unies pour les réfugiés",
+        "Organisation internationale du travail",
+        "Amnesty International",
+        "Internationale des médecins pour la prévention de la guerre nucléaire"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1978",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat avec partage du prix Nobel de la paix 1978 : Anouar el-Sadate.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1978:laureat/538",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1978 ?",
+      "choix": [
+        "Mère Teresa",
+        "Betty Williams",
+        "Mairead Corrigan",
+        "Anouar el-Sadate"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [
+        "Sadate"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1979",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1979 : Mère Teresa.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1979:laureat/540",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1979 ?",
+      "choix": [
+        "Anouar el-Sadate",
+        "Mère Teresa",
+        "Menachem Begin",
+        "Adolfo Pérez Esquivel"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Teresa"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1980",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1980 a été décerné à Adolfo Pérez Esquivel.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1980:laureat/541",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1980 ?",
+      "choix": [
+        "Adolfo Pérez Esquivel",
+        "Mère Teresa",
+        "Anouar el-Sadate",
+        "Menachem Begin"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Pérez Esquivel"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1981",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1981 : Haut-Commissariat des Nations unies pour les réfugiés.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1981:laureat/515",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1981 ?",
+      "choix": [
+        "Amnesty International",
+        "Internationale des médecins pour la prévention de la guerre nucléaire",
+        "Haut-Commissariat des Nations unies pour les réfugiés",
+        "Forces de maintien de la paix des Nations unies"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [
+        "HCR"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1982",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Alva Myrdal fait partie des 2 lauréats du prix Nobel de la paix 1982.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1982:laureat/543",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1982 ?",
+      "choix": [
+        "Alva Myrdal",
+        "Lech Wałęsa",
+        "Adolfo Pérez Esquivel",
+        "Desmond Tutu"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1983",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1983 a été décerné à Lech Wałęsa.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1983:laureat/545",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1983 ?",
+      "choix": [
+        "Lech Wałęsa",
+        "Alfonso García Robles",
+        "Alva Myrdal",
+        "Desmond Tutu"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Wałęsa"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1984",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1984 a été décerné à Desmond Tutu.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1984:laureat/546",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1984 ?",
+      "choix": [
+        "Lech Wałęsa",
+        "Alfonso García Robles",
+        "Desmond Tutu",
+        "Alva Myrdal"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Desmond Mpilo Tutu",
+        "Tutu"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1985",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1985 : Internationale des médecins pour la prévention de la guerre nucléaire.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1985:laureat/547",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1985 ?",
+      "choix": [
+        "Forces de maintien de la paix des Nations unies",
+        "Internationale des médecins pour la prévention de la guerre nucléaire",
+        "Haut-Commissariat des Nations unies pour les réfugiés",
+        "Amnesty International"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1986",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1986 a été décerné à Elie Wiesel.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1986:laureat/548",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1986 ?",
+      "choix": [
+        "Oscar Arias Sánchez",
+        "Elie Wiesel",
+        "Desmond Tutu",
+        "Lech Wałęsa"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Wiesel"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1987",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1987 a été décerné à Oscar Arias Sánchez.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1987:laureat/549",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1987 ?",
+      "choix": [
+        "Elie Wiesel",
+        "Le 14e dalaï-lama",
+        "Oscar Arias Sánchez",
+        "Desmond Tutu"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Arias"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1988",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1988 : Forces de maintien de la paix des Nations unies.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1988:laureat/550",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1988 ?",
+      "choix": [
+        "Internationale des médecins pour la prévention de la guerre nucléaire",
+        "Forces de maintien de la paix des Nations unies",
+        "Haut-Commissariat des Nations unies pour les réfugiés",
+        "Mouvement Pugwash"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1989",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1989 a été décerné au 14e dalaï-lama.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1989:laureat/551",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1989 ?",
+      "choix": [
+        "Mikhaïl Gorbatchev",
+        "Le 14e dalaï-lama",
+        "Oscar Arias Sánchez",
+        "Aung San Suu Kyi"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Dalaï-lama",
+        "Tenzin Gyatso"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1990",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1990 : Mikhaïl Gorbatchev.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1990:laureat/552",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1990 ?",
+      "choix": [
+        "Le 14e dalaï-lama",
+        "Mikhaïl Gorbatchev",
+        "Aung San Suu Kyi",
+        "Rigoberta Menchú Tum"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Gorbatchev"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1991",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1991 a été décerné à Aung San Suu Kyi.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1991:laureat/553",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1991 ?",
+      "choix": [
+        "Mikhaïl Gorbatchev",
+        "Aung San Suu Kyi",
+        "Rigoberta Menchú Tum",
+        "Le 14e dalaï-lama"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1992",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 1992 a été décerné à Rigoberta Menchú Tum.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1992:laureat/554",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1992 ?",
+      "choix": [
+        "Aung San Suu Kyi",
+        "Rigoberta Menchú Tum",
+        "F.W. de Klerk",
+        "Nelson Mandela"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Menchú"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1993",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Nelson Mandela fait partie des 2 lauréats du prix Nobel de la paix 1993.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1993:laureat/555",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1993 ?",
+      "choix": [
+        "Rigoberta Menchú Tum",
+        "Shimon Peres",
+        "Yasser Arafat",
+        "Nelson Mandela"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1994",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Yasser Arafat fait partie des 3 lauréats du prix Nobel de la paix 1994.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1994:laureat/557",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1994 ?",
+      "choix": [
+        "Yasser Arafat",
+        "F.W. de Klerk",
+        "Nelson Mandela",
+        "Joseph Rotblat"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1995",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Joseph Rotblat fait partie des 2 lauréats du prix Nobel de la paix 1995.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1995:laureat/560",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1995 ?",
+      "choix": [
+        "Joseph Rotblat",
+        "Shimon Peres",
+        "Yasser Arafat",
+        "Yitzhak Rabin"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1996",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Carlos Filipe Ximenes Belo fait partie des 2 lauréats du prix Nobel de la paix 1996.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1996:laureat/562",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1996 ?",
+      "choix": [
+        "Joseph Rotblat",
+        "Carlos Filipe Ximenes Belo",
+        "Jody Williams",
+        "Shimon Peres"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1997",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat avec partage du prix Nobel de la paix 1997 : Campagne internationale pour l’interdiction des mines antipersonnel.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1997:laureat/564",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1997 ?",
+      "choix": [
+        "Mouvement Pugwash",
+        "Médecins sans frontières",
+        "Organisation des Nations unies",
+        "Campagne internationale pour l’interdiction des mines antipersonnel"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1998",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "John Hume fait partie des 2 lauréats du prix Nobel de la paix 1998.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1998:laureat/566",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 1998 ?",
+      "choix": [
+        "Jody Williams",
+        "Carlos Filipe Ximenes Belo",
+        "John Hume",
+        "José Ramos-Horta"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-1999",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 1999 : Médecins sans frontières.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/1999:laureat/568",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 1999 ?",
+      "choix": [
+        "Campagne internationale pour l’interdiction des mines antipersonnel",
+        "Organisation des Nations unies",
+        "Médecins sans frontières",
+        "Mouvement Pugwash"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "MSF"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2000",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2000 a été décerné à Kim Dae-jung.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2000:laureat/725",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2000 ?",
+      "choix": [
+        "Kofi Annan",
+        "Kim Dae-jung",
+        "David Trimble",
+        "John Hume"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2001",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat avec partage du prix Nobel de la paix 2001 : Organisation des Nations unies.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2001:laureat/748",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 2001 ?",
+      "choix": [
+        "Médecins sans frontières",
+        "Campagne internationale pour l’interdiction des mines antipersonnel",
+        "Agence internationale de l’énergie atomique",
+        "Organisation des Nations unies"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [
+        "ONU",
+        "Nations unies"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2002",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2002 a été décerné à Jimmy Carter.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2002:laureat/762",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2002 ?",
+      "choix": [
+        "Kofi Annan",
+        "Shirin Ebadi",
+        "Jimmy Carter",
+        "Kim Dae-jung"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Carter",
+        "James Earl Carter"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2003",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2003 a été décerné à Shirin Ebadi.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2003:laureat/773",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2003 ?",
+      "choix": [
+        "Shirin Ebadi",
+        "Jimmy Carter",
+        "Wangari Maathai",
+        "Kofi Annan"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Ebadi"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2004",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2004 a été décerné à Wangari Maathai.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2004:laureat/783",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2004 ?",
+      "choix": [
+        "Shirin Ebadi",
+        "Mohamed ElBaradei",
+        "Jimmy Carter",
+        "Wangari Maathai"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Maathai",
+        "Wangari Muta Maathai"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2005",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat avec partage du prix Nobel de la paix 2005 : Agence internationale de l’énergie atomique.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2005:laureat/797",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 2005 ?",
+      "choix": [
+        "Grameen Bank",
+        "Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC)",
+        "Agence internationale de l’énergie atomique",
+        "Organisation des Nations unies"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [
+        "AIEA"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2006",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Muhammad Yunus fait partie des 2 lauréats du prix Nobel de la paix 2006.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2006:laureat/809",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 2006 ?",
+      "choix": [
+        "Mohamed ElBaradei",
+        "Muhammad Yunus",
+        "Al Gore",
+        "Wangari Maathai"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2007",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat avec partage du prix Nobel de la paix 2007 : Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC).",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2007:laureat/818",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 2007 ?",
+      "choix": [
+        "Grameen Bank",
+        "Agence internationale de l’énergie atomique",
+        "Union européenne",
+        "Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC)"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [
+        "GIEC"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2008",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2008 a été décerné à Martti Ahtisaari.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2008:laureat/833",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2008 ?",
+      "choix": [
+        "Martti Ahtisaari",
+        "Al Gore",
+        "Barack H. Obama",
+        "Muhammad Yunus"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Ahtisaari"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2009",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2009 a été décerné à Barack H. Obama.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2009:laureat/845",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2009 ?",
+      "choix": [
+        "Barack H. Obama",
+        "Martti Ahtisaari",
+        "Liu Xiaobo",
+        "Al Gore"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Barack Hussein Obama",
+        "Obama"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2010",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2010 a été décerné à Liu Xiaobo.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2010:laureat/855",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2010 ?",
+      "choix": [
+        "Barack H. Obama",
+        "Ellen Johnson Sirleaf",
+        "Leymah Gbowee",
+        "Liu Xiaobo"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2011",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Ellen Johnson Sirleaf fait partie des 3 lauréats du prix Nobel de la paix 2011.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2011:laureat/869",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 2011 ?",
+      "choix": [
+        "Liu Xiaobo",
+        "Barack H. Obama",
+        "Ellen Johnson Sirleaf",
+        "Martti Ahtisaari"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2012",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 2012 : Union européenne.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2012:laureat/881",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2012 ?",
+      "choix": [
+        "Organisation pour l’interdiction des armes chimiques",
+        "Quartet du dialogue national",
+        "Union européenne",
+        "Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2013",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 2013 : Organisation pour l’interdiction des armes chimiques.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2013:laureat/893",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2013 ?",
+      "choix": [
+        "Union européenne",
+        "Quartet du dialogue national",
+        "Organisation pour l’interdiction des armes chimiques",
+        "Campagne internationale pour l’abolition des armes nucléaires"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2014",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Kailash Satyarthi fait partie des 2 lauréats du prix Nobel de la paix 2014.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2014:laureat/913",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 2014 ?",
+      "choix": [
+        "Kailash Satyarthi",
+        "Juan Manuel Santos",
+        "Ellen Johnson Sirleaf",
+        "Leymah Gbowee"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2015",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 2015 : Quartet du dialogue national.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2015:laureat/925",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2015 ?",
+      "choix": [
+        "Quartet du dialogue national",
+        "Organisation pour l’interdiction des armes chimiques",
+        "Campagne internationale pour l’abolition des armes nucléaires",
+        "Union européenne"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2016",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2016 a été décerné à Juan Manuel Santos.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2016:laureat/934",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2016 ?",
+      "choix": [
+        "Kailash Satyarthi",
+        "Malala Yousafzai",
+        "Denis Mukwege",
+        "Juan Manuel Santos"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Santos"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2017",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 2017 : Campagne internationale pour l’abolition des armes nucléaires.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2017:laureat/948",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2017 ?",
+      "choix": [
+        "Quartet du dialogue national",
+        "Campagne internationale pour l’abolition des armes nucléaires",
+        "Programme alimentaire mondial",
+        "Organisation pour l’interdiction des armes chimiques"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "ICAN"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2018",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Denis Mukwege fait partie des 2 lauréats du prix Nobel de la paix 2018.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2018:laureat/966",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 2018 ?",
+      "choix": [
+        "Denis Mukwege",
+        "Abiy Ahmed Ali",
+        "Juan Manuel Santos",
+        "Dmitri Mouratov"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2019",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2019 a été décerné à Abiy Ahmed Ali.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2019:laureat/981",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2019 ?",
+      "choix": [
+        "Denis Mukwege",
+        "Abiy Ahmed Ali",
+        "Nadia Murad",
+        "Dmitri Mouratov"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Abiy Ahmed"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2020",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Lauréat du prix Nobel de la paix 2020 : Programme alimentaire mondial.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2020:laureat/994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2020 ?",
+      "choix": [
+        "Programme alimentaire mondial",
+        "Centre pour les libertés civiles",
+        "Memorial",
+        "Campagne internationale pour l’abolition des armes nucléaires"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2021",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Maria Ressa fait partie des 2 lauréats du prix Nobel de la paix 2021.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2021:laureat/1005",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 2021 ?",
+      "choix": [
+        "Ales Bialiatski",
+        "Maria Ressa",
+        "Abiy Ahmed Ali",
+        "Narges Mohammadi"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2022",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Ales Bialiatski fait partie des 3 lauréats du prix Nobel de la paix 2022.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2022:laureat/1018",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "Qui figure parmi les lauréats du prix Nobel de la paix 2022 ?",
+      "choix": [
+        "Dmitri Mouratov",
+        "Maria Ressa",
+        "Ales Bialiatski",
+        "Narges Mohammadi"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2023",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2023 a été décerné à Narges Mohammadi.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2023:laureat/1033",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2023 ?",
+      "choix": [
+        "Ales Bialiatski",
+        "Dmitri Mouratov",
+        "Narges Mohammadi",
+        "Maria Ressa"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Mohammadi"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2024",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2024 a été décerné à Nihon Hidankyo.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2024:laureat/1043",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2024 ?",
+      "choix": [
+        "Centre pour les libertés civiles",
+        "Memorial",
+        "Nihon Hidankyo",
+        "Programme alimentaire mondial"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Hidankyo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2025",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2025 a été décerné à Maria Corina Machado.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2025:laureat/1057",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2025 ?",
+      "choix": [
+        "Navi Pillay",
+        "Maria Corina Machado",
+        "Narges Mohammadi",
+        "Ales Bialiatski"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Machado"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-pea-2026",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Nobel de la paix",
+      "explication": "Le prix Nobel de la paix 2026 a été décerné à Navi Pillay.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "nobel",
+        "ref": "pea/2026:laureat/1068",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-23",
+      "question": "À qui a été décerné le prix Nobel de la paix 2026 ?",
+      "choix": [
+        "Maria Corina Machado",
+        "Narges Mohammadi",
+        "Ales Bialiatski",
+        "Navi Pillay"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Navanethem Pillay",
+        "Pillay"
+      ],
+      "typeReponse": "personne"
+    }
+  ]
+}

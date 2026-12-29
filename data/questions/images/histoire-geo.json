@@ -1,0 +1,7900 @@
+{
+ "format": "quiz-party/questions",
+ "formatVersion": 1,
+ "paquet": {
+  "id": "images-histoire-geo",
+  "nom": "Images · lieux et drapeaux",
+  "langue": "fr",
+  "version": "1.0.0",
+  "prive": false,
+  "licence": "CC-BY-SA-4.0",
+  "attribution": "Quiz Party, questions originales rédigées avec assistance IA, à relire. Crédits des images : data/images/CREDITS.md. https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "importeLe": "2026-12-25"
+ },
+ "questions": [
+  {
+   "id": "qp-im-88dde992",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Corée du Sud",
+    "La Chine",
+    "Le Japon",
+    "Le Vietnam"
+   ],
+   "solution": 2,
+   "image": "im-a8b359e5",
+   "explication": "Le disque rouge représente le Soleil : le drapeau est surnommé Hinomaru, « disque solaire ».",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-afba6506",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Pérou",
+    "Le Danemark",
+    "L’Autriche",
+    "Le Canada"
+   ],
+   "solution": 3,
+   "image": "im-27730199",
+   "explication": "La feuille d’érable a remplacé en 1965 un drapeau rouge frappé de l’Union Jack.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e48a63a7",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Brésil",
+    "Le Portugal",
+    "La Colombie",
+    "L’Argentine"
+   ],
+   "solution": 0,
+   "image": "im-731182bf",
+   "explication": "La devise « Ordem e Progresso » traverse un ciel étoilé, celui de Rio en novembre 1889.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-bc9b9998",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Australie",
+    "La Norvège",
+    "Le Royaume-Uni",
+    "L’Islande"
+   ],
+   "solution": 2,
+   "image": "im-1ac69bc3",
+   "explication": "L’Union Jack superpose les croix de saint Georges, de saint André et de saint Patrick.",
+   "oralOk": true,
+   "variantes": [
+    "la Grande-Bretagne"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b48f0c9a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Belgique",
+    "L’Autriche",
+    "L’Allemagne",
+    "La Hongrie"
+   ],
+   "solution": 2,
+   "image": "im-2a007f05",
+   "explication": "Noir, rouge et or étaient déjà les couleurs des libéraux allemands au XIXe siècle.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6e093df1",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Italie",
+    "L’Irlande",
+    "La Hongrie",
+    "Le Portugal"
+   ],
+   "solution": 0,
+   "image": "im-e819f8b9",
+   "explication": "Le tricolore italien est né en 1797, dans la République cispadane, à Reggio d’Émilie.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-74a8bf37",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Allemagne",
+    "L’Italie",
+    "La France",
+    "La Belgique"
+   ],
+   "solution": 3,
+   "image": "im-3466db6e",
+   "explication": "Ses couleurs viennent des armoiries du Brabant : un lion d’or sur fond noir, griffes et langue rouges.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c0a1de24",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Danemark",
+    "La Suisse",
+    "La Géorgie",
+    "L’Autriche"
+   ],
+   "solution": 1,
+   "image": "im-d773eaf4",
+   "explication": "C’est l’un des deux seuls drapeaux nationaux carrés, avec celui du Vatican.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ce812d81",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Uruguay",
+    "La Grèce",
+    "Israël",
+    "La Finlande"
+   ],
+   "solution": 1,
+   "image": "im-01fedb53",
+   "explication": "Une tradition relie ses neuf bandes aux neuf syllabes de « la liberté ou la mort » en grec.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-538acea9",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Tunisie",
+    "Le Pakistan",
+    "La Turquie",
+    "L’Algérie"
+   ],
+   "solution": 2,
+   "image": "im-801587c2",
+   "explication": "Le croissant et l’étoile figuraient déjà sur les drapeaux de l’Empire ottoman.",
+   "oralOk": true,
+   "variantes": [
+    "Türkiye"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-78916b51",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Vietnam",
+    "La Corée du Nord",
+    "Le Maroc",
+    "La Chine"
+   ],
+   "solution": 3,
+   "image": "im-e266c009",
+   "explication": "La grande étoile représente le Parti communiste, les quatre petites le peuple uni autour de lui.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-eab26286",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Liberia",
+    "Le Chili",
+    "La Malaisie",
+    "Les États-Unis"
+   ],
+   "solution": 3,
+   "image": "im-4e7c1531",
+   "explication": "Les 13 bandes rappellent les colonies fondatrices, les 50 étoiles les États actuels.",
+   "oralOk": true,
+   "variantes": [
+    "USA",
+    "Amérique"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-da1fc7c2",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Nouvelle-Zélande",
+    "Le Royaume-Uni",
+    "Les Fidji",
+    "L’Australie"
+   ],
+   "solution": 3,
+   "image": "im-37e7c5bb",
+   "explication": "La Croix du Sud y côtoie la grande étoile de la Fédération, à sept branches.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c208a167",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Uruguay",
+    "Le Honduras",
+    "La Grèce",
+    "L’Argentine"
+   ],
+   "solution": 3,
+   "image": "im-421a5c23",
+   "explication": "Le « Soleil de mai » rappelle la révolution de mai 1810 à Buenos Aires.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e67da762",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Ukraine",
+    "La Finlande",
+    "La Suède",
+    "La Norvège"
+   ],
+   "solution": 2,
+   "image": "im-451c71ab",
+   "explication": "La croix décalée vers la hampe, dite croix nordique, se retrouve chez tous ses voisins scandinaves.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-229c0c1f",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Côte d’Ivoire",
+    "L’Irlande",
+    "L’Italie",
+    "L’Inde"
+   ],
+   "solution": 1,
+   "image": "im-969c2503",
+   "explication": "Le blanc symbolise la paix espérée entre catholiques, en vert, et protestants, en orange.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-164982e7",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Japon",
+    "La Corée du Nord",
+    "Taïwan",
+    "La Corée du Sud"
+   ],
+   "solution": 3,
+   "image": "im-57906bae",
+   "explication": "Au centre, un taegeuk rouge et bleu : l’équilibre du yin et du yang.",
+   "oralOk": true,
+   "variantes": [
+    "Corée"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-868382e3",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Afrique du Sud",
+    "La Tanzanie",
+    "La Jamaïque",
+    "Le Brésil"
+   ],
+   "solution": 2,
+   "image": "im-a79bc66d",
+   "explication": "C’est le seul drapeau national sans bleu, blanc ni rouge.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-eb1f3a26",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Tunisie",
+    "La Turquie",
+    "Le Maroc",
+    "Le Vietnam"
+   ],
+   "solution": 2,
+   "image": "im-3c35eb7e",
+   "explication": "L’étoile verte à cinq branches entrelacées, le sceau de Salomon, a été ajoutée en 1915.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5c01ed56",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Pakistan",
+    "La Tunisie",
+    "La Mauritanie",
+    "L’Algérie"
+   ],
+   "solution": 3,
+   "image": "im-704a213d",
+   "explication": "Il a été adopté officiellement en 1962, à l’indépendance.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a1f09937",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Afrique du Sud",
+    "La Jamaïque",
+    "Le Mozambique",
+    "Le Kenya"
+   ],
+   "solution": 0,
+   "image": "im-ae18966a",
+   "explication": "Ses six couleurs principales datent de 1994, année des premières élections multiraciales.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-420a6c09",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Inde",
+    "Le Niger",
+    "L’Irlande",
+    "Le Bangladesh"
+   ],
+   "solution": 0,
+   "image": "im-601ba685",
+   "explication": "La roue centrale, le chakra d’Ashoka, compte 24 rayons.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e7df15e5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Italie",
+    "L’Espagne",
+    "Le Brésil",
+    "Le Portugal"
+   ],
+   "solution": 3,
+   "image": "im-9d6e117a",
+   "explication": "La sphère armillaire, instrument de navigation, évoque les Grandes Découvertes.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-70a68c4b",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Ukraine",
+    "La Suède",
+    "Le Kazakhstan",
+    "Les Bahamas"
+   ],
+   "solution": 0,
+   "image": "im-3605d8df",
+   "explication": "Le bleu et le jaune évoquent le ciel au-dessus des champs de blé.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7ac04902",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Turquie",
+    "Le Maroc",
+    "Singapour",
+    "La Tunisie"
+   ],
+   "solution": 3,
+   "image": "im-8215d226",
+   "explication": "Le croissant et l’étoile y sont rouges, dans un disque blanc.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b87da156",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Islande",
+    "La Norvège",
+    "Le Danemark",
+    "La Finlande"
+   ],
+   "solution": 1,
+   "image": "im-6e37c0fc",
+   "explication": "Sa croix bleue bordée de blanc a été ajoutée au Danebrog danois en 1821.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1b895982",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Suisse",
+    "La Norvège",
+    "L’Autriche",
+    "Le Danemark"
+   ],
+   "solution": 3,
+   "image": "im-6abb26fe",
+   "explication": "Selon la légende, le Danebrog serait tombé du ciel en 1219, pendant une bataille en Estonie.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e201c707",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Islande",
+    "La Grèce",
+    "La Suède",
+    "La Finlande"
+   ],
+   "solution": 3,
+   "image": "im-62c7a2dc",
+   "explication": "Le bleu évoque les lacs du pays, le blanc sa neige.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f6ffda1f",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Norvège",
+    "La Finlande",
+    "L’Islande",
+    "Le Royaume-Uni"
+   ],
+   "solution": 2,
+   "image": "im-1694908b",
+   "explication": "Ses couleurs évoquent la mer, la glace et le feu des volcans.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-3a76dc30",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Autriche",
+    "La Lettonie",
+    "Le Pérou",
+    "Le Danemark"
+   ],
+   "solution": 0,
+   "image": "im-953d9d08",
+   "explication": "Une légende y voit la tunique ensanglantée du duc Léopold V, restée blanche sous la ceinture.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-714e5d42",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Italie",
+    "La Hongrie",
+    "La Bulgarie",
+    "L’Iran"
+   ],
+   "solution": 1,
+   "image": "im-84a4cad1",
+   "explication": "Pendant l’insurrection de 1956, les insurgés découpaient l’emblème communiste au centre du drapeau.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-57da6631",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Slovaquie",
+    "La Tchéquie",
+    "Cuba",
+    "Les Philippines"
+   ],
+   "solution": 1,
+   "image": "im-db4d029e",
+   "explication": "À la séparation de 1993, le pays a gardé le drapeau de l’ancienne Tchécoslovaquie.",
+   "oralOk": true,
+   "variantes": [
+    "République tchèque"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-3949ce79",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Cuba",
+    "Porto Rico",
+    "La Tchéquie",
+    "Le Chili"
+   ],
+   "solution": 0,
+   "image": "im-ee7c38bd",
+   "explication": "Son étoile est surnommée « l’étoile solitaire », La Estrella Solitaria.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-888a7931",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Sénégal",
+    "Le Mali",
+    "Le Cameroun",
+    "La Guinée"
+   ],
+   "solution": 0,
+   "image": "im-18fdc3c1",
+   "explication": "L’étoile verte le distingue du drapeau du Mali, dont les bandes sont identiques.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c07a700b",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Sénégal",
+    "Le Ghana",
+    "Le Cameroun",
+    "Le Bénin"
+   ],
+   "solution": 2,
+   "image": "im-9ebe8cf3",
+   "explication": "L’étoile unique date de 1975 ; il y en avait deux auparavant, pour l’ancienne fédération.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7027d673",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Irlande",
+    "La Côte d’Ivoire",
+    "Le Niger",
+    "L’Inde"
+   ],
+   "solution": 1,
+   "image": "im-6cca2fd3",
+   "explication": "Il évoque les savanes du nord, la paix et les forêts du sud.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-270b3ca4",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Grèce",
+    "L’Argentine",
+    "La Finlande",
+    "Israël"
+   ],
+   "solution": 3,
+   "image": "im-20077035",
+   "explication": "Les bandes bleues rappellent le talit, le châle de prière juif.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d118c6f5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Chine",
+    "Le Maroc",
+    "La Corée du Nord",
+    "Le Vietnam"
+   ],
+   "solution": 3,
+   "image": "im-2b595a3b",
+   "explication": "Les cinq branches de l’étoile représentent notamment ouvriers, paysans et soldats.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-48c188dc",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Nouvelle-Zélande",
+    "L’Australie",
+    "Les Fidji",
+    "Le Royaume-Uni"
+   ],
+   "solution": 0,
+   "image": "im-441a23cf",
+   "explication": "Les Néo-Zélandais ont voté en 2016 pour garder ce drapeau plutôt qu’une fougère argentée.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b8fafce8",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Cuba",
+    "Le Panama",
+    "La République tchèque",
+    "Le Chili"
+   ],
+   "solution": 3,
+   "image": "im-8d62e949",
+   "explication": "Il est surnommé La Estrella Solitaria et date de 1817.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7e24a025",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Colombie",
+    "L’Équateur",
+    "Le Venezuela",
+    "L’Arménie"
+   ],
+   "solution": 0,
+   "image": "im-4c7e422e",
+   "explication": "La bande jaune occupe la moitié du drapeau. L’Équateur a presque le même, avec des armoiries.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1ad2fc19",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Costa Rica",
+    "Le Cambodge",
+    "Le Laos",
+    "La Thaïlande"
+   ],
+   "solution": 3,
+   "image": "im-e6b516de",
+   "explication": "Le bleu central a été ajouté en 1917.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0f1153d6",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Chypre",
+    "L’Autriche",
+    "Le Canada",
+    "Le Liban"
+   ],
+   "solution": 3,
+   "image": "im-cf605f4e",
+   "explication": "L’arbre est un cèdre, déjà cité de nombreuses fois dans la Bible.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0e3be096",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Albanie",
+    "La Serbie",
+    "La Géorgie",
+    "Le Monténégro"
+   ],
+   "solution": 0,
+   "image": "im-d4bc61d7",
+   "explication": "L’aigle à deux têtes était l’emblème de Skanderbeg, héros du XVe siècle.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f5468c1a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Algérie",
+    "L’Arabie saoudite",
+    "Le Pakistan",
+    "La Mauritanie"
+   ],
+   "solution": 2,
+   "image": "im-377b119e",
+   "explication": "La bande blanche représente les minorités religieuses du pays.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4c528717",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Kenya",
+    "Le Malawi",
+    "Le Soudan du Sud",
+    "Le Zimbabwe"
+   ],
+   "solution": 0,
+   "image": "im-49e7a5e0",
+   "explication": "Au centre, un bouclier traditionnel massaï et deux lances croisées.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f0ee1ea5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Éthiopie",
+    "Le Cameroun",
+    "Le Ghana",
+    "La Guinée-Bissau"
+   ],
+   "solution": 2,
+   "image": "im-0f5f5526",
+   "explication": "L’étoile noire a donné leur surnom aux footballeurs du pays, les Black Stars.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-eb2e8954",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Turquie",
+    "La Pologne",
+    "La Tunisie",
+    "Singapour"
+   ],
+   "solution": 3,
+   "image": "im-1bbf9f16",
+   "explication": "Les cinq étoiles représentent la démocratie, la paix, le progrès, la justice et l’égalité.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-88874f12",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Kosovo",
+    "Malte",
+    "Le Liban",
+    "Chypre"
+   ],
+   "solution": 3,
+   "image": "im-43c2278c",
+   "explication": "Il montre la carte de l’île, couleur de cuivre, au-dessus de deux rameaux d’olivier.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-fe4289ee",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Suisse",
+    "L’Angleterre",
+    "Malte",
+    "La Géorgie"
+   ],
+   "solution": 3,
+   "image": "im-6441a5e2",
+   "explication": "Ce drapeau à cinq croix, d’origine médiévale, a été rétabli en 2004.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8a0b1dfb",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Estonie",
+    "Le Botswana",
+    "La Lituanie",
+    "La Finlande"
+   ],
+   "solution": 0,
+   "image": "im-2bfd9ca1",
+   "explication": "Ses couleurs étaient à l’origine celles d’une société d’étudiants, en 1881.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-023f4dc7",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Colombie",
+    "La Bolivie",
+    "La Lituanie",
+    "Le Ghana"
+   ],
+   "solution": 2,
+   "image": "im-f5620a57",
+   "explication": "Interdites sous l’occupation soviétique, ces couleurs sont revenues en 1988.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-94adfac4",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Autriche",
+    "Le Qatar",
+    "Le Danemark",
+    "La Lettonie"
+   ],
+   "solution": 3,
+   "image": "im-5a477206",
+   "explication": "Son rouge très sombre est souvent appelé « rouge letton ».",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8b5c5028",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Colombie",
+    "La Russie",
+    "L’Arménie",
+    "Le Venezuela"
+   ],
+   "solution": 2,
+   "image": "im-1ad78f70",
+   "explication": "La troisième couleur est officiellement l’abricot, fruit emblématique du pays.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7752ea76",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Ukraine",
+    "Les Palaos",
+    "Le Kazakhstan",
+    "La Mongolie"
+   ],
+   "solution": 2,
+   "image": "im-667be4f2",
+   "explication": "Sous le soleil à 32 rayons plane un aigle des steppes.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-90365e84",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Kazakhstan",
+    "La Mongolie",
+    "Le Tchad",
+    "Le Bhoutan"
+   ],
+   "solution": 1,
+   "image": "im-62d675da",
+   "explication": "Le symbole à gauche, le soyombo, réunit le feu, le Soleil, la Lune et le yin-yang.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8d214ec2",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Cambodge",
+    "Le Laos",
+    "La Thaïlande",
+    "La Birmanie"
+   ],
+   "solution": 0,
+   "image": "im-b03d2b85",
+   "explication": "On y voit les tours du temple d’Angkor Vat.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b58338bd",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Cambodge",
+    "Les Palaos",
+    "Le Bangladesh",
+    "Le Laos"
+   ],
+   "solution": 3,
+   "image": "im-569b0190",
+   "explication": "Le disque blanc représente la Lune au-dessus du Mékong.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4ff65183",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Japon",
+    "Les Palaos",
+    "La Zambie",
+    "Le Bangladesh"
+   ],
+   "solution": 3,
+   "image": "im-e16225d9",
+   "explication": "Le disque rouge est légèrement décalé vers la hampe, pour paraître centré quand le drapeau flotte.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ab2e2622",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Bhoutan",
+    "Le Monténégro",
+    "La Birmanie",
+    "Le Sri Lanka"
+   ],
+   "solution": 3,
+   "image": "im-03b807fa",
+   "explication": "Les feuilles aux quatre coins sont celles du figuier sacré du bouddhisme.",
+   "oralOk": true,
+   "variantes": [
+    "Ceylan"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-3768ef6a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Bahreïn",
+    "La Lettonie",
+    "Les Émirats arabes unis",
+    "Le Qatar"
+   ],
+   "solution": 3,
+   "image": "im-8b30a3ae",
+   "explication": "Ses neuf pointes rappellent le neuvième émirat lié aux Britanniques par traité, en 1916.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5b948153",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Qatar",
+    "La Pologne",
+    "Bahreïn",
+    "Singapour"
+   ],
+   "solution": 2,
+   "image": "im-52a99d05",
+   "explication": "Les cinq pointes blanches représentent les cinq piliers de l’islam.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-917f9403",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Éthiopie",
+    "Le Ghana",
+    "La Bolivie",
+    "Le Sénégal"
+   ],
+   "solution": 0,
+   "image": "im-41bd0a8f",
+   "explication": "Ses couleurs ont inspiré les drapeaux de nombreux pays africains.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-9209d7f1",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Zimbabwe",
+    "L’Angola",
+    "Le Mozambique",
+    "L’Afrique du Sud"
+   ],
+   "solution": 2,
+   "image": "im-242cc65c",
+   "explication": "C’est le seul drapeau national où figure un fusil d’assaut moderne, une AK-47.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b1d211ec",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Oman",
+    "La Bulgarie",
+    "Le Bénin",
+    "Madagascar"
+   ],
+   "solution": 3,
+   "image": "im-1e892956",
+   "explication": "Blanc et rouge étaient les couleurs du royaume merina, le vert celle des peuples côtiers.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-809b169c",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Les Seychelles",
+    "Les Comores",
+    "La Gambie",
+    "Maurice"
+   ],
+   "solution": 3,
+   "image": "im-cf3e7fe4",
+   "explication": "Ses quatre bandes évoquent l’indépendance, l’océan Indien, l’avenir et la végétation.",
+   "oralOk": true,
+   "variantes": [
+    "île Maurice"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ac44a7eb",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Maurice",
+    "Les Seychelles",
+    "Les Comores",
+    "La Dominique"
+   ],
+   "solution": 1,
+   "image": "im-6c6ee97e",
+   "explication": "Ses cinq rayons partent du même coin et évoquent un pays tourné vers l’avenir.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a86b17a2",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Botswana",
+    "L’Estonie",
+    "La Gambie",
+    "Le Lesotho"
+   ],
+   "solution": 0,
+   "image": "im-14fe1755",
+   "explication": "Le bleu clair symbolise la pluie, si précieuse que la monnaie s’appelle « pula », la pluie.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d13fb7d4",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Timor oriental",
+    "Les Îles Salomon",
+    "Le Vanuatu",
+    "La Papouasie-Nouvelle-Guinée"
+   ],
+   "solution": 3,
+   "image": "im-730d55b2",
+   "explication": "L’oiseau est un paradisier. Le dessin est l’œuvre d’une élève de 15 ans, Susan Karike.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ba8d02a2",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Kiribati",
+    "Tuvalu",
+    "Antigua-et-Barbuda",
+    "Les Îles Marshall"
+   ],
+   "solution": 0,
+   "image": "im-0dd2577b",
+   "explication": "Une frégate vole au-dessus du soleil levant et des vagues du Pacifique.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c51cb2b1",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Les Bahamas",
+    "La Barbade",
+    "Sainte-Lucie",
+    "L’Ukraine"
+   ],
+   "solution": 1,
+   "image": "im-7f1bae22",
+   "explication": "Le trident est brisé : le pays marque ainsi la rupture avec son passé colonial.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-750ebdf0",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Uruguay",
+    "L’Argentine",
+    "La Grèce",
+    "Le Honduras"
+   ],
+   "solution": 0,
+   "image": "im-ad704fea",
+   "explication": "Ses neuf bandes représentent les neuf départements d’origine du pays.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-08a96d2f",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Autriche",
+    "Le Danemark",
+    "La Lettonie",
+    "La Pologne"
+   ],
+   "solution": 3,
+   "image": "im-97ab4c05",
+   "explication": "Le blanc et le rouge viennent de ses armoiries, un aigle blanc sur fond rouge.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-164841d1",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Slovénie",
+    "La Serbie",
+    "La Bulgarie",
+    "La Russie"
+   ],
+   "solution": 3,
+   "image": "im-f6c6ca28",
+   "explication": "Ce tricolore aurait été inspiré à Pierre le Grand par le drapeau des Pays-Bas.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2c98eb0e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Syrie",
+    "L’Irak",
+    "Le Yémen",
+    "L’Égypte"
+   ],
+   "solution": 3,
+   "image": "im-22034dd8",
+   "explication": "Au centre, l’aigle de Saladin.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-55b3e0c4",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Pakistan",
+    "L’Arabie saoudite",
+    "Les Émirats arabes unis",
+    "La Mauritanie"
+   ],
+   "solution": 1,
+   "image": "im-1ca0c4e4",
+   "explication": "L’inscription est la profession de foi de l’islam ; c’est pourquoi il n’est jamais mis en berne.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a1d44490",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Les Émirats arabes unis",
+    "Le Koweït",
+    "La Jordanie",
+    "Oman"
+   ],
+   "solution": 0,
+   "image": "im-ee8d16d6",
+   "explication": "Rouge, vert, blanc et noir sont les couleurs dites panarabes.",
+   "oralOk": true,
+   "variantes": [
+    "Émirats"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f27c0b13",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Palestine",
+    "La Jordanie",
+    "Le Koweït",
+    "Le Soudan"
+   ],
+   "solution": 1,
+   "image": "im-39c5c8b8",
+   "explication": "L’étoile à sept branches le distingue du drapeau palestinien.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2561e511",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Tadjikistan",
+    "L’Iran",
+    "L’Italie",
+    "Le Koweït"
+   ],
+   "solution": 1,
+   "image": "im-cd724087",
+   "explication": "Une même formule religieuse est répétée 22 fois au bord des bandes.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-26f8811f",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Azerbaïdjan",
+    "L’Ouzbékistan",
+    "Le Turkménistan",
+    "La Gambie"
+   ],
+   "solution": 0,
+   "image": "im-0934120b",
+   "explication": "L’étoile a huit branches. Le bleu évoque l’identité turque du pays.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-db395395",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Azerbaïdjan",
+    "L’Ouzbékistan",
+    "Le Turkménistan",
+    "Le Tadjikistan"
+   ],
+   "solution": 1,
+   "image": "im-91c73114",
+   "explication": "Il porte un croissant et douze étoiles.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b41234ff",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Malaisie",
+    "Les États-Unis",
+    "Le Liberia",
+    "L’Indonésie"
+   ],
+   "solution": 0,
+   "image": "im-409607d0",
+   "explication": "Ses quatorze bandes et les quatorze branches de l’étoile évoquent les États et le gouvernement fédéral.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8db2dd68",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Les Philippines",
+    "La Tchéquie",
+    "Cuba",
+    "Porto Rico"
+   ],
+   "solution": 0,
+   "image": "im-59b21f12",
+   "explication": "En temps de guerre, on le hisse à l’envers, la bande rouge en haut.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-acc471f0",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Bhoutan",
+    "Le Népal",
+    "Le Qatar",
+    "Le Sri Lanka"
+   ],
+   "solution": 1,
+   "image": "im-84fc10f8",
+   "explication": "C’est le seul drapeau national qui ne soit pas un rectangle.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e866db1b",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Lituanie",
+    "L’Éthiopie",
+    "La Birmanie",
+    "Le Ghana"
+   ],
+   "solution": 2,
+   "image": "im-becc2b67",
+   "explication": "Ce drapeau a remplacé le précédent en 2010.",
+   "oralOk": true,
+   "variantes": [
+    "Myanmar"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0e16b95f",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Canada",
+    "L’Autriche",
+    "La Pologne",
+    "Le Pérou"
+   ],
+   "solution": 3,
+   "image": "im-97ca003a",
+   "explication": "Une légende l’attribue à San Martín, qui aurait vu s’envoler des oiseaux rouges et blancs.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ef905c9e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Colombie",
+    "Le Venezuela",
+    "L’Équateur",
+    "L’Arménie"
+   ],
+   "solution": 1,
+   "image": "im-77164f53",
+   "explication": "Une huitième étoile a été ajoutée en 2006.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-3653db79",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Thaïlande",
+    "Le Panama",
+    "Cuba",
+    "Le Costa Rica"
+   ],
+   "solution": 3,
+   "image": "im-1bf5f331",
+   "explication": "L’épouse du président l’aurait dessiné en 1848, en pensant au drapeau français.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b5bc609e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La République dominicaine",
+    "Le Chili",
+    "Le Panama",
+    "Le Paraguay"
+   ],
+   "solution": 2,
+   "image": "im-e7e650d7",
+   "explication": "Le bleu et le rouge représentaient les deux partis rivaux, le blanc la paix entre eux.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d291941a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Nicaragua",
+    "L’Argentine",
+    "Le Honduras",
+    "Le Guatemala"
+   ],
+   "solution": 2,
+   "image": "im-71cf3987",
+   "explication": "Les cinq étoiles rappellent l’ancienne fédération d’Amérique centrale.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-39969f14",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "L’Irlande",
+    "Le Nigeria",
+    "L’Arabie saoudite",
+    "Le Pakistan"
+   ],
+   "solution": 1,
+   "image": "im-96234339",
+   "explication": "Il a été dessiné par un étudiant, Michael Taiwo Akinkunmi, en 1959.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-071a7ed4",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Mali",
+    "Le Bénin",
+    "La Guinée",
+    "Le Congo"
+   ],
+   "solution": 2,
+   "image": "im-0cd6f1c9",
+   "explication": "Ce sont les couleurs du drapeau malien, dans l’ordre inverse.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1eded64e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Madagascar",
+    "La Guinée",
+    "Le Bénin",
+    "Le Cameroun"
+   ],
+   "solution": 2,
+   "image": "im-a8487279",
+   "explication": "Abandonné en 1975, il a été rétabli en 1990.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-bdefb310",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La République démocratique du Congo",
+    "Le Congo",
+    "La Tanzanie",
+    "La Namibie"
+   ],
+   "solution": 0,
+   "image": "im-187251d2",
+   "explication": "Le rouge évoque le sang des martyrs, le jaune la richesse du pays.",
+   "oralOk": true,
+   "variantes": [
+    "RDC",
+    "Congo-Kinshasa"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-bf6273de",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Namibie",
+    "La Jamaïque",
+    "Le Kenya",
+    "La Tanzanie"
+   ],
+   "solution": 3,
+   "image": "im-05488065",
+   "explication": "Il réunit les couleurs du Tanganyika et de Zanzibar, unis en 1964.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-503e084e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Zimbabwe",
+    "L’Allemagne",
+    "Le Kenya",
+    "L’Ouganda"
+   ],
+   "solution": 3,
+   "image": "im-098ed25e",
+   "explication": "L’oiseau est une grue royale, emblème du pays.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0b75c2cf",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Tanzanie",
+    "La Namibie",
+    "Les Seychelles",
+    "Le Congo"
+   ],
+   "solution": 1,
+   "image": "im-b3c8d8e7",
+   "explication": "Le Soleil y a douze rayons.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e4967778",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Mozambique",
+    "L’Albanie",
+    "La Papouasie-Nouvelle-Guinée",
+    "L’Angola"
+   ],
+   "solution": 3,
+   "image": "im-c4889dd3",
+   "explication": "Une demi-roue dentée et une machette évoquent ouvriers et paysans.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e4a277fc",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Hongrie",
+    "L’Italie",
+    "Madagascar",
+    "La Bulgarie"
+   ],
+   "solution": 3,
+   "image": "im-20a0227a",
+   "explication": "Il ressemble au drapeau russe, avec du vert à la place du bleu.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7bcaac1a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Slovaquie",
+    "La Croatie",
+    "La Slovénie",
+    "La Russie"
+   ],
+   "solution": 2,
+   "image": "im-4635f01a",
+   "explication": "Le blason montre le Triglav, point culminant du pays.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-fcbe1fe0",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "La Slovénie",
+    "La Russie",
+    "La Slovaquie",
+    "La Tchéquie"
+   ],
+   "solution": 2,
+   "image": "im-eb85589a",
+   "explication": "Le blason a été ajouté pour le distinguer du drapeau russe.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1e7376d5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Drapeaux en images",
+   "question": "Quel pays a ce drapeau ?",
+   "choix": [
+    "Le Kirghizistan",
+    "Le Monténégro",
+    "La Macédoine du Nord",
+    "L’Arménie"
+   ],
+   "solution": 2,
+   "image": "im-4f4391b1",
+   "explication": "Ce soleil à huit rayons a remplacé en 1995 le soleil de Vergina, contesté par la Grèce.",
+   "oralOk": true,
+   "variantes": [
+    "Macédoine"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:drapeau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-972063ef",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Grèce",
+    "Le Portugal",
+    "L’Italie",
+    "La Croatie"
+   ],
+   "solution": 2,
+   "image": "im-cdf9cd4f",
+   "explication": "La « botte » s’étire sur près de 1 200 kilomètres, des Alpes à la Sicile.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2b79d46a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "L’Allemagne",
+    "La France",
+    "L’Espagne",
+    "La Pologne"
+   ],
+   "solution": 1,
+   "image": "im-dd7fce82",
+   "explication": "On la surnomme l’Hexagone, un terme devenu courant dans les années 1960.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f713f427",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Turquie",
+    "La France",
+    "L’Espagne",
+    "Le Portugal"
+   ],
+   "solution": 2,
+   "image": "im-3c2a7906",
+   "explication": "Elle partage la péninsule Ibérique avec le Portugal et Andorre.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-bb4db0d2",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Danemark",
+    "L’Irlande",
+    "Le Royaume-Uni",
+    "L’Islande"
+   ],
+   "solution": 2,
+   "image": "im-e41ba310",
+   "explication": "La Grande-Bretagne, son île principale, est la plus grande d’Europe.",
+   "oralOk": true,
+   "variantes": [
+    "la Grande-Bretagne"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-98e3e55b",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Les Philippines",
+    "Le Japon",
+    "La Nouvelle-Zélande",
+    "L’Indonésie"
+   ],
+   "solution": 1,
+   "image": "im-1187b2e0",
+   "explication": "L’archipel compte quatre grandes îles : Hokkaido, Honshu, Shikoku et Kyushu.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-efafc36e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "L’Australie",
+    "Le Brésil",
+    "Le Groenland",
+    "L’Afrique du Sud"
+   ],
+   "solution": 0,
+   "image": "im-b8843429",
+   "explication": "En forme de cœur au sud-est, la Tasmanie est séparée du continent par le détroit de Bass.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4ccf8d2d",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Les États-Unis",
+    "Le Canada",
+    "La Chine",
+    "Le Brésil"
+   ],
+   "solution": 0,
+   "image": "im-2fbd5feb",
+   "explication": "Seuls les 48 États contigus sont dessinés ici : il manque l’Alaska et Hawaï.",
+   "oralOk": true,
+   "variantes": [
+    "USA"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-cb892cf5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "L’Argentine",
+    "L’Afrique du Sud",
+    "La Colombie",
+    "Le Brésil"
+   ],
+   "solution": 3,
+   "image": "im-f994289a",
+   "explication": "Il touche presque tous les pays d’Amérique du Sud, sauf le Chili et l’Équateur.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1c8b4a38",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Sri Lanka",
+    "Cuba",
+    "Madagascar",
+    "Taïwan"
+   ],
+   "solution": 2,
+   "image": "im-7c4ce13e",
+   "explication": "C’est la quatrième plus grande île du monde.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a5f2ff03",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "L’Argentine",
+    "Le Vietnam",
+    "La Norvège",
+    "Le Chili"
+   ],
+   "solution": 3,
+   "image": "im-916cd897",
+   "explication": "Il mesure plus de 4 200 kilomètres du nord au sud, pour moins de 200 de large en moyenne.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5eae485f",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "L’Irlande",
+    "Cuba",
+    "Le Sri Lanka",
+    "L’Islande"
+   ],
+   "solution": 3,
+   "image": "im-d9cbc21a",
+   "explication": "Elle chevauche la limite entre les plaques nord-américaine et eurasienne.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-9974ec57",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Mexique",
+    "La Colombie",
+    "L’Inde",
+    "La Thaïlande"
+   ],
+   "solution": 0,
+   "image": "im-293b3362",
+   "explication": "À l’ouest, la péninsule de Basse-Californie s’étire sur environ 1 200 kilomètres.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-fdb2cc89",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Turquie",
+    "L’Espagne",
+    "La Mongolie",
+    "L’Autriche"
+   ],
+   "solution": 0,
+   "image": "im-ab8a72fc",
+   "explication": "Le Bosphore y sépare l’Europe de l’Asie.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-eb700070",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Finlande",
+    "Le Vietnam",
+    "Le Portugal",
+    "La Suède"
+   ],
+   "solution": 3,
+   "image": "im-54563d6b",
+   "explication": "Son extrémité nord dépasse le cercle polaire arctique.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-13651a9b",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Portugal",
+    "La Tunisie",
+    "L’Irlande",
+    "Le Laos"
+   ],
+   "solution": 0,
+   "image": "im-a8df5693",
+   "explication": "Ses frontières terrestres ont peu changé depuis le XIIIe siècle.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-eb09c9b6",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "L’Islande",
+    "Le Portugal",
+    "L’Irlande",
+    "Le Danemark"
+   ],
+   "solution": 2,
+   "image": "im-21ab91f2",
+   "explication": "L’échancrure au nord-est correspond à l’Irlande du Nord, qui fait partie du Royaume-Uni.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-30de1cff",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Croatie",
+    "La Grèce",
+    "Le Danemark",
+    "L’Italie"
+   ],
+   "solution": 1,
+   "image": "im-14bb1c0d",
+   "explication": "Le Péloponnèse est séparé du continent par le canal de Corinthe, achevé en 1893.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-76877318",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Chili",
+    "La Suède",
+    "La Finlande",
+    "La Norvège"
+   ],
+   "solution": 3,
+   "image": "im-2eea23da",
+   "explication": "Ses fjords découpent l’une des côtes les plus longues du monde.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0ce62e1a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Suède",
+    "La Roumanie",
+    "La Finlande",
+    "L’Estonie"
+   ],
+   "solution": 2,
+   "image": "im-2828350f",
+   "explication": "Elle compte environ 188 000 lacs.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ed965762",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Danemark",
+    "Les Pays-Bas",
+    "La Grèce",
+    "L’Estonie"
+   ],
+   "solution": 0,
+   "image": "im-b51bdb5a",
+   "explication": "Copenhague se trouve sur l’île de Seeland, reliée au Jutland par des ponts et un tunnel.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1af88f7a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Pologne",
+    "La France",
+    "La Roumanie",
+    "L’Allemagne"
+   ],
+   "solution": 3,
+   "image": "im-9a9ed344",
+   "explication": "Elle compte neuf pays voisins.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5ff72f67",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Suisse",
+    "La Tchéquie",
+    "La Hongrie",
+    "L’Autriche"
+   ],
+   "solution": 3,
+   "image": "im-a8631907",
+   "explication": "Le Tyrol forme la partie étroite de l’ouest, entre l’Allemagne et l’Italie.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-67dee3fc",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "L’Allemagne",
+    "La Roumanie",
+    "La Pologne",
+    "La France"
+   ],
+   "solution": 2,
+   "image": "im-616364ab",
+   "explication": "Après 1945, son territoire a glissé d’environ 200 kilomètres vers l’ouest.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-73258677",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Croatie",
+    "La Grèce",
+    "La Slovénie",
+    "La Bosnie-Herzégovine"
+   ],
+   "solution": 0,
+   "image": "im-3652bf4e",
+   "explication": "Sa forme de croissant entoure la Bosnie-Herzégovine.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6ae83291",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Portugal",
+    "La Tunisie",
+    "Le Laos",
+    "Le Sénégal"
+   ],
+   "solution": 1,
+   "image": "im-ca6e50b8",
+   "explication": "Sa pointe nord, le cap Angela, est aussi celle de toute l’Afrique.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4fff416d",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "L’Australie",
+    "La Namibie",
+    "Le Brésil",
+    "L’Afrique du Sud"
+   ],
+   "solution": 3,
+   "image": "im-f217d273",
+   "explication": "Le trou dans la carte est le Lesotho, un pays entièrement enclavé.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7d1379b1",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Haïti",
+    "Le Panama",
+    "Cuba",
+    "Madagascar"
+   ],
+   "solution": 2,
+   "image": "im-82624b77",
+   "explication": "La forme de l’île lui vaut le surnom de « caïman vert ».",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-dc1596fa",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Vietnam",
+    "Le Chili",
+    "Le Laos",
+    "La Malaisie"
+   ],
+   "solution": 0,
+   "image": "im-96fcbf33",
+   "explication": "Il est étiré en forme de S ; au plus étroit, il ne mesure qu’une cinquantaine de kilomètres.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-43fd1d87",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Birmanie",
+    "Le Vietnam",
+    "La Thaïlande",
+    "Le Cambodge"
+   ],
+   "solution": 2,
+   "image": "im-745b6f6b",
+   "explication": "On compare souvent sa forme à une tête d’éléphant, dont la trompe serait la péninsule malaise.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d6673d80",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Japon",
+    "L’Indonésie",
+    "La Nouvelle-Zélande",
+    "Les Philippines"
+   ],
+   "solution": 3,
+   "image": "im-7bad3b6b",
+   "explication": "L’archipel compte plus de 7 000 îles.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8003d367",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Madagascar",
+    "Taïwan",
+    "Le Sri Lanka",
+    "L’Islande"
+   ],
+   "solution": 2,
+   "image": "im-01d3ce98",
+   "explication": "L’île est surnommée « la larme de l’Inde » ou « la perle de l’océan Indien ».",
+   "oralOk": true,
+   "variantes": [
+    "Ceylan"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2177da96",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Japon",
+    "Les Philippines",
+    "La Nouvelle-Zélande",
+    "Le Royaume-Uni"
+   ],
+   "solution": 2,
+   "image": "im-9f81e86b",
+   "explication": "Le détroit de Cook sépare l’île du Nord et l’île du Sud.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2f3cfb2c",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Pologne",
+    "La Bulgarie",
+    "La Roumanie",
+    "La Hongrie"
+   ],
+   "solution": 2,
+   "image": "im-e6706a06",
+   "explication": "Le Danube forme une grande partie de sa frontière sud, avec la Bulgarie.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f5663d5d",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Guinée",
+    "Le Ghana",
+    "Le Sénégal",
+    "La Tunisie"
+   ],
+   "solution": 2,
+   "image": "im-d026e314",
+   "explication": "L’entaille au sud-ouest est la Gambie, presque entièrement entourée par le pays.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6953075c",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Gambie",
+    "Le Togo",
+    "Le Liban",
+    "Le Panama"
+   ],
+   "solution": 0,
+   "image": "im-e223757e",
+   "explication": "Ce pays très étroit suit le cours du fleuve du même nom, jusqu’à l’Atlantique.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d5d8fcac",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Niger",
+    "Le Mali",
+    "Le Tchad",
+    "La Mauritanie"
+   ],
+   "solution": 1,
+   "image": "im-d6f2f8ac",
+   "explication": "Sa forme rappelle un papillon ; ses frontières sahariennes ont été tracées à la règle.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5cc18b34",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Nigeria",
+    "Le Gabon",
+    "Le Cameroun",
+    "Le Ghana"
+   ],
+   "solution": 2,
+   "image": "im-0a028549",
+   "explication": "Sa pointe nord atteint le lac Tchad.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5b5f723e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Mozambique",
+    "La Tanzanie",
+    "Le Vietnam",
+    "La Somalie"
+   ],
+   "solution": 0,
+   "image": "im-0d910e5d",
+   "explication": "Sa côte s’étire sur environ 2 500 kilomètres, face à Madagascar.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-07ab1dae",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Corée du Sud",
+    "Le Bangladesh",
+    "Le Portugal",
+    "Taïwan"
+   ],
+   "solution": 0,
+   "image": "im-88745878",
+   "explication": "Au large, l’île de Jeju est d’origine volcanique.",
+   "oralOk": true,
+   "variantes": [
+    "Corée"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2ca27aa9",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Kazakhstan",
+    "La Turquie",
+    "Le Tchad",
+    "La Mongolie"
+   ],
+   "solution": 3,
+   "image": "im-79eab334",
+   "explication": "C’est le pays indépendant le moins densément peuplé du monde.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f90e8822",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Vietnam",
+    "Le Cambodge",
+    "La Birmanie",
+    "Le Laos"
+   ],
+   "solution": 3,
+   "image": "im-79870d0b",
+   "explication": "C’est le seul pays d’Asie du Sud-Est sans accès à la mer.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-35225565",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Bolivie",
+    "L’Équateur",
+    "La Colombie",
+    "Le Pérou"
+   ],
+   "solution": 3,
+   "image": "im-f050cfb8",
+   "explication": "Près de 60 % de son territoire est couvert par la forêt amazonienne.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ffb3f6d6",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "La Bolivie",
+    "L’Uruguay",
+    "L’Équateur",
+    "Le Paraguay"
+   ],
+   "solution": 3,
+   "image": "im-65ee79c4",
+   "explication": "Il est coupé en deux par le fleuve du même nom.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ee99bbb9",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays en silhouette",
+   "question": "Quel pays a cette silhouette ?",
+   "choix": [
+    "Le Venezuela",
+    "La Colombie",
+    "Le Pérou",
+    "L’Équateur"
+   ],
+   "solution": 1,
+   "image": "im-e2d27690",
+   "explication": "C’est le seul pays d’Amérique du Sud bordé par le Pacifique et la mer des Caraïbes.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:silhouette",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f0940842",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "La Belgique",
+    "Le Danemark",
+    "Le Luxembourg",
+    "Les Pays-Bas"
+   ],
+   "solution": 3,
+   "image": "im-8f654afc",
+   "explication": "Environ un quart de son territoire se trouve sous le niveau de la mer.",
+   "oralOk": true,
+   "variantes": [
+    "Hollande"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8c800f21",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Les Pays-Bas",
+    "La Belgique",
+    "Le Luxembourg",
+    "La Suisse"
+   ],
+   "solution": 1,
+   "image": "im-40ceb6ea",
+   "explication": "Le pays a trois langues officielles : néerlandais, français et allemand.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8f88ca9d",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "La Hongrie",
+    "La Slovaquie",
+    "La Roumanie",
+    "L’Autriche"
+   ],
+   "solution": 0,
+   "image": "im-77e5dd76",
+   "explication": "Le lac Balaton est le plus grand d’Europe centrale.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-481d4831",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "La Bulgarie",
+    "La Roumanie",
+    "La Serbie",
+    "La Grèce"
+   ],
+   "solution": 0,
+   "image": "im-67005a3e",
+   "explication": "Ce pays borde la mer Noire. On y cultive des roses pour la parfumerie.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-125ef658",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "La Croatie",
+    "La Slovénie",
+    "La Slovaquie",
+    "L’Autriche"
+   ],
+   "solution": 1,
+   "image": "im-c3b5c1c9",
+   "explication": "Plus de la moitié du pays est couverte de forêts.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d0483dfd",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "L’Estonie",
+    "La Lettonie",
+    "La Lituanie",
+    "La Biélorussie"
+   ],
+   "solution": 1,
+   "image": "im-c3abc4c7",
+   "explication": "Des trois pays baltes, c’est celui du milieu.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-baaeb33c",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "L’Ukraine",
+    "La Lituanie",
+    "La Biélorussie",
+    "La Pologne"
+   ],
+   "solution": 2,
+   "image": "im-1bba0b25",
+   "explication": "Sa capitale est Minsk.",
+   "oralOk": true,
+   "variantes": [
+    "Bélarus"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-61704751",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "L’Irak",
+    "L’Iran",
+    "Le Pakistan",
+    "La Turquie"
+   ],
+   "solution": 1,
+   "image": "im-6e19cfd1",
+   "explication": "Le pays s’appelait officiellement la Perse, à l’étranger, jusqu’en 1935.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5e8905f9",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "L’Irak",
+    "La Syrie",
+    "L’Iran",
+    "La Jordanie"
+   ],
+   "solution": 0,
+   "image": "im-ccdd4cb9",
+   "explication": "Le Tigre et l’Euphrate le traversent : c’est l’ancienne Mésopotamie.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b0bc5602",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "L’Iran",
+    "Le Yémen",
+    "L’Arabie saoudite",
+    "L’Égypte"
+   ],
+   "solution": 2,
+   "image": "im-598afe4c",
+   "explication": "C’est le plus vaste pays du monde sans fleuve permanent.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4483a741",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Oman",
+    "Le Yémen",
+    "Le Qatar",
+    "Les Émirats arabes unis"
+   ],
+   "solution": 0,
+   "image": "im-ed8e8bdd",
+   "explication": "Une petite partie du pays, séparée du reste, domine le détroit d’Ormuz.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5850667d",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Kazakhstan",
+    "L’Ouzbékistan",
+    "Le Turkménistan",
+    "Le Tadjikistan"
+   ],
+   "solution": 1,
+   "image": "im-bb9aa987",
+   "explication": "Avec le Liechtenstein, c’est le seul pays entouré uniquement de pays sans accès à la mer.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2a0905df",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "La Thaïlande",
+    "La Birmanie",
+    "Le Bangladesh",
+    "Le Laos"
+   ],
+   "solution": 1,
+   "image": "im-e9d2ed01",
+   "explication": "Sa capitale est Naypyidaw, et non plus Rangoun, depuis 2005-2006.",
+   "oralOk": true,
+   "variantes": [
+    "Myanmar"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5312d0a9",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Cambodge",
+    "Le Laos",
+    "Le Vietnam",
+    "La Thaïlande"
+   ],
+   "solution": 0,
+   "image": "im-dfec6149",
+   "explication": "Le lac Tonlé Sap y change beaucoup de taille selon la saison.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e1739103",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "La Tanzanie",
+    "L’Éthiopie",
+    "L’Ouganda",
+    "Le Kenya"
+   ],
+   "solution": 3,
+   "image": "im-124181e4",
+   "explication": "L’équateur le traverse, tout près du mont Kenya.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-cb67d58e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Nigeria",
+    "Le Cameroun",
+    "Le Niger",
+    "Le Ghana"
+   ],
+   "solution": 0,
+   "image": "im-4f5b86c5",
+   "explication": "C’est le pays le plus peuplé d’Afrique.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8643efe6",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "L’Éthiopie",
+    "La Somalie",
+    "Le Soudan",
+    "Le Kenya"
+   ],
+   "solution": 0,
+   "image": "im-2d7cde8e",
+   "explication": "Le Nil Bleu y prend sa source, au lac Tana.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4925fe8d",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "L’Algérie",
+    "L’Égypte",
+    "La Libye",
+    "Le Tchad"
+   ],
+   "solution": 2,
+   "image": "im-37927fbb",
+   "explication": "Le désert couvre plus de 90 % du pays.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6794a99a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Tchad",
+    "Le Mali",
+    "Le Niger",
+    "Le Burkina Faso"
+   ],
+   "solution": 2,
+   "image": "im-b2542a68",
+   "explication": "Il tient son nom du fleuve, qui n’en traverse que le sud-ouest.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-3cfed52f",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "La Namibie",
+    "La Zambie",
+    "Le Gabon",
+    "L’Angola"
+   ],
+   "solution": 3,
+   "image": "im-e13bb0aa",
+   "explication": "Une partie du pays, le Cabinda, est séparée du reste par la RDC.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b829b5e8",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "La Namibie",
+    "L’Angola",
+    "Le Botswana",
+    "L’Afrique du Sud"
+   ],
+   "solution": 0,
+   "image": "im-d47c18c3",
+   "explication": "Il possède au nord-est un long couloir étroit, la bande de Caprivi.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ddf75828",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Zimbabwe",
+    "La Zambie",
+    "Le Malawi",
+    "L’Angola"
+   ],
+   "solution": 1,
+   "image": "im-e79d611e",
+   "explication": "Elle partage les chutes Victoria avec le Zimbabwe.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b58f4ff5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Ghana",
+    "Le Togo",
+    "Le Bénin",
+    "La Côte d’Ivoire"
+   ],
+   "solution": 0,
+   "image": "im-2a1deed8",
+   "explication": "Avant l’indépendance, en 1957, il s’appelait la Côte-de-l’Or.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2f7371cb",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Ghana",
+    "Le Liberia",
+    "La Guinée",
+    "La Côte d’Ivoire"
+   ],
+   "solution": 3,
+   "image": "im-15e729b4",
+   "explication": "C’est le premier producteur mondial de cacao.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b81797a6",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "La Bolivie",
+    "Le Paraguay",
+    "Le Pérou",
+    "L’Équateur"
+   ],
+   "solution": 0,
+   "image": "im-9f5a0004",
+   "explication": "Elle a perdu son accès à la mer après la guerre du Pacifique, au XIXe siècle.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-499721bb",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Pérou",
+    "L’Équateur",
+    "La Colombie",
+    "Le Guatemala"
+   ],
+   "solution": 1,
+   "image": "im-2c3d982e",
+   "explication": "Les îles Galápagos en font partie.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-affb9caf",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Paraguay",
+    "L’Argentine",
+    "La Bolivie",
+    "L’Uruguay"
+   ],
+   "solution": 3,
+   "image": "im-ebd4a52b",
+   "explication": "Il a accueilli et gagné la première Coupe du monde de football, en 1930.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-fdb6855a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Honduras",
+    "Le Salvador",
+    "Le Guatemala",
+    "Le Belize"
+   ],
+   "solution": 2,
+   "image": "im-4fb0c031",
+   "explication": "C’est l’un des cœurs de l’ancien monde maya, avec le site de Tikal.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-991c7b93",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Costa Rica",
+    "Le Nicaragua",
+    "Le Honduras",
+    "Le Panama"
+   ],
+   "solution": 1,
+   "image": "im-e12f60f2",
+   "explication": "Son grand lac est le plus vaste d’Amérique centrale.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-911f8bc0",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Pays sur la carte",
+   "question": "Quel pays est en rouge sur cette carte ?",
+   "choix": [
+    "Le Panama",
+    "Le Costa Rica",
+    "Le Nicaragua",
+    "La Colombie"
+   ],
+   "solution": 0,
+   "image": "im-7518ddc4",
+   "explication": "Son canal relie le Pacifique et l’Atlantique depuis 1914.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:carte",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-bd3c5aa8",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Morbihan",
+    "Les Côtes-d’Armor",
+    "Le Finistère",
+    "La Manche"
+   ],
+   "solution": 2,
+   "image": "im-9b33e5b3",
+   "explication": "Son nom vient du latin finis terrae, « la fin de la terre ».",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-08c55517",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Corse-du-Sud",
+    "La Haute-Corse",
+    "Le Var",
+    "Les Alpes-Maritimes"
+   ],
+   "solution": 0,
+   "image": "im-902bf8ee",
+   "explication": "Sa préfecture est Ajaccio, ville natale de Napoléon.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0ab4cb51",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Pas-de-Calais",
+    "L’Aisne",
+    "Le Nord",
+    "Les Ardennes"
+   ],
+   "solution": 2,
+   "image": "im-217c3cb3",
+   "explication": "C’est le département le plus peuplé de France.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ad3185d2",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Les Landes",
+    "La Charente-Maritime",
+    "La Dordogne",
+    "La Gironde"
+   ],
+   "solution": 3,
+   "image": "im-da28797d",
+   "explication": "C’est le plus vaste département de France métropolitaine.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b8551d02",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Var",
+    "Les Bouches-du-Rhône",
+    "Le Gard",
+    "L’Hérault"
+   ],
+   "solution": 1,
+   "image": "im-241af72b",
+   "explication": "Il abrite la Camargue, dans le delta du Rhône.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5cf4b208",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Var",
+    "Les Hautes-Alpes",
+    "Les Alpes-Maritimes",
+    "Les Alpes-de-Haute-Provence"
+   ],
+   "solution": 2,
+   "image": "im-46bd6d89",
+   "explication": "Le comté de Nice n’est devenu français qu’en 1860.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c4694700",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Haut-Rhin",
+    "Le Bas-Rhin",
+    "La Moselle",
+    "Les Vosges"
+   ],
+   "solution": 1,
+   "image": "im-6e0dee0a",
+   "explication": "« Bas » signifie en aval : il est pourtant au nord du Haut-Rhin.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0c174cbf",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Manche",
+    "Le Calvados",
+    "L’Ille-et-Vilaine",
+    "L’Orne"
+   ],
+   "solution": 0,
+   "image": "im-3cc70203",
+   "explication": "Il s’avance dans la mer avec la presqu’île du Cotentin.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-bae9dc42",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Loire-Atlantique",
+    "La Vendée",
+    "Les Deux-Sèvres",
+    "La Charente-Maritime"
+   ],
+   "solution": 1,
+   "image": "im-68b215dd",
+   "explication": "Le Vendée Globe part tous les quatre ans des Sables-d’Olonne.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7ba6cca9",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Haute-Savoie",
+    "La Savoie",
+    "L’Ain",
+    "L’Isère"
+   ],
+   "solution": 0,
+   "image": "im-fc27d40d",
+   "explication": "Le mont Blanc s’y dresse, au-dessus de Chamonix.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-eba23d14",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "L’Aude",
+    "L’Ariège",
+    "Les Hautes-Pyrénées",
+    "Les Pyrénées-Orientales"
+   ],
+   "solution": 3,
+   "image": "im-ddc50b60",
+   "explication": "On l’appelle aussi la Catalogne française ou Catalogne du Nord.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e22cec24",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Les Hautes-Pyrénées",
+    "Les Pyrénées-Atlantiques",
+    "Les Landes",
+    "Le Gers"
+   ],
+   "solution": 1,
+   "image": "im-24a0cf39",
+   "explication": "Jusqu’en 1969, il s’appelait les Basses-Pyrénées.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-fdedc47c",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Les Landes",
+    "La Gironde",
+    "Le Gers",
+    "Le Lot-et-Garonne"
+   ],
+   "solution": 0,
+   "image": "im-f9f3ac30",
+   "explication": "Sa forêt de pins a été plantée surtout au XIXe siècle.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c40e55ce",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Vendée",
+    "La Charente",
+    "La Charente-Maritime",
+    "La Gironde"
+   ],
+   "solution": 2,
+   "image": "im-32789d02",
+   "explication": "Fort Boyard se trouve au large, entre l’île d’Aix et l’île d’Oléron.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5c28b241",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Corrèze",
+    "La Dordogne",
+    "Le Lot",
+    "La Haute-Vienne"
+   ],
+   "solution": 1,
+   "image": "im-3698ab74",
+   "explication": "La grotte de Lascaux y a été découverte en 1940.",
+   "oralOk": true,
+   "variantes": [
+    "Périgord"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a8dfcee2",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Cantal",
+    "Le Puy-de-Dôme",
+    "L’Allier",
+    "La Loire"
+   ],
+   "solution": 1,
+   "image": "im-9d4d96b9",
+   "explication": "Son nom vient d’un volcan, au cœur de la chaîne des Puys.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b9c40e06",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "L’Aube",
+    "La Marne",
+    "La Meuse",
+    "Les Ardennes"
+   ],
+   "solution": 1,
+   "image": "im-1ade7a8c",
+   "explication": "Les taxis parisiens de septembre 1914 ont rendu son nom célèbre.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-073556bc",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Côte-d’Or",
+    "L’Yonne",
+    "La Saône-et-Loire",
+    "La Haute-Marne"
+   ],
+   "solution": 0,
+   "image": "im-d24e2212",
+   "explication": "Son nom évoque la couleur des vignes de Bourgogne en automne.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8070f5f8",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Drôme",
+    "La Savoie",
+    "Le Rhône",
+    "L’Isère"
+   ],
+   "solution": 3,
+   "image": "im-85f934cc",
+   "explication": "Grenoble, sa préfecture, a accueilli les Jeux olympiques d’hiver de 1968.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1f99b91c",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "L’Oise",
+    "La Somme",
+    "Le Pas-de-Calais",
+    "La Seine-Maritime"
+   ],
+   "solution": 1,
+   "image": "im-28651135",
+   "explication": "La cathédrale d’Amiens est la plus vaste de France par son volume.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c30bb8e5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "L’Eure",
+    "Le Calvados",
+    "L’Orne",
+    "La Manche"
+   ],
+   "solution": 1,
+   "image": "im-bb87478f",
+   "explication": "Il a donné son nom à une eau-de-vie de cidre.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-09a71825",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Finistère",
+    "La Loire-Atlantique",
+    "Le Morbihan",
+    "L’Ille-et-Vilaine"
+   ],
+   "solution": 2,
+   "image": "im-33d27969",
+   "explication": "Son nom breton signifie « petite mer ».",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c4c50f05",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Drôme",
+    "La Lozère",
+    "L’Ardèche",
+    "La Haute-Loire"
+   ],
+   "solution": 2,
+   "image": "im-b53449a4",
+   "explication": "Son nom vient d’une rivière, célèbre pour l’arche naturelle du Pont d’Arc.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c851b8df",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Seine-et-Marne",
+    "Les Yvelines",
+    "L’Essonne",
+    "L’Oise"
+   ],
+   "solution": 0,
+   "image": "im-6d741ed8",
+   "explication": "Il couvre à lui seul près de la moitié de l’Île-de-France.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-bf4a04b5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Lozère",
+    "L’Aveyron",
+    "Le Cantal",
+    "La Haute-Loire"
+   ],
+   "solution": 0,
+   "image": "im-030eff93",
+   "explication": "C’est le département le moins peuplé de France métropolitaine.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0c7603c7",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "L’Aveyron",
+    "Le Tarn",
+    "Le Lot",
+    "La Lozère"
+   ],
+   "solution": 0,
+   "image": "im-9ad10ce3",
+   "explication": "On y trouve le viaduc de Millau et les caves de Roquefort.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-925d846b",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "L’Indre",
+    "La Corrèze",
+    "La Creuse",
+    "L’Allier"
+   ],
+   "solution": 2,
+   "image": "im-7248d5da",
+   "explication": "Ses maçons ont travaillé en nombre sur les grands chantiers de Paris au XIXe siècle.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2919e524",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Cher",
+    "L’Yonne",
+    "L’Allier",
+    "La Nièvre"
+   ],
+   "solution": 3,
+   "image": "im-69987443",
+   "explication": "François Mitterrand en fut longtemps l’élu, à Château-Chinon.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-557890dd",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Doubs",
+    "Les Vosges",
+    "La Haute-Saône",
+    "La Haute-Marne"
+   ],
+   "solution": 2,
+   "image": "im-87c639c9",
+   "explication": "Sa préfecture est Vesoul, chantée par Jacques Brel.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a0d7e415",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Cher",
+    "La Vienne",
+    "L’Indre",
+    "La Creuse"
+   ],
+   "solution": 2,
+   "image": "im-31e6933b",
+   "explication": "George Sand vivait à Nohant, dans ce département.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ff3bbf15",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "Le Loiret",
+    "Le Loir-et-Cher",
+    "L’Indre-et-Loire",
+    "La Sarthe"
+   ],
+   "solution": 1,
+   "image": "im-b04aeefe",
+   "explication": "Chambord et Cheverny s’y trouvent. Michel Delpech l’a chanté en 1977.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-77875e6f",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Mayenne",
+    "La Sarthe",
+    "L’Orne",
+    "Le Maine-et-Loire"
+   ],
+   "solution": 0,
+   "image": "im-cec3cd8a",
+   "explication": "Sa préfecture est Laval, ville natale du Douanier Rousseau.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ba9601f5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "L’Orne",
+    "La Sarthe",
+    "L’Eure",
+    "La Mayenne"
+   ],
+   "solution": 0,
+   "image": "im-b19b293c",
+   "explication": "Le village de Camembert s’y trouve.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e72d9cbc",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Départements sur la carte",
+   "question": "Quel département est en rouge sur cette carte ?",
+   "choix": [
+    "La Meuse",
+    "La Marne",
+    "La Moselle",
+    "La Haute-Marne"
+   ],
+   "solution": 0,
+   "image": "im-a380511f",
+   "explication": "Verdun, théâtre de la bataille de 1916, s’y trouve.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:departement",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5b356257",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Lyon",
+    "À Bruxelles",
+    "À Paris",
+    "À Prague"
+   ],
+   "solution": 2,
+   "image": "ph-94129910",
+   "explication": "C’est la tour Eiffel, construite pour l’Exposition universelle de 1889. Elle devait être démontée après vingt ans.",
+   "oralOk": true,
+   "variantes": [
+    "France"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-19b68f35",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Rome",
+    "À Athènes",
+    "À Nîmes",
+    "À Vérone"
+   ],
+   "solution": 0,
+   "image": "ph-6287e52a",
+   "explication": "C’est le Colisée, inauguré en 80 après J.-C. Il pouvait accueillir au moins 50 000 spectateurs.",
+   "oralOk": true,
+   "variantes": [
+    "Italie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2f68ca60",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Florence",
+    "À Venise",
+    "À Bologne",
+    "À Pise"
+   ],
+   "solution": 3,
+   "image": "ph-a478371f",
+   "explication": "C’est la tour de Pise, le clocher de la cathédrale. Elle a commencé à pencher pendant sa construction.",
+   "oralOk": true,
+   "variantes": [
+    "Italie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-bf5b8c72",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Londres",
+    "À Édimbourg",
+    "À Dublin",
+    "À Ottawa"
+   ],
+   "solution": 0,
+   "image": "ph-234d8684",
+   "explication": "C’est la tour Elizabeth. Big Ben est en fait le nom de sa grosse cloche.",
+   "oralOk": true,
+   "variantes": [
+    "Angleterre",
+    "Royaume-Uni"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-05b78230",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À San Francisco",
+    "À Boston",
+    "À Chicago",
+    "À New York"
+   ],
+   "solution": 3,
+   "image": "ph-5a35ddb6",
+   "explication": "C’est la statue de la Liberté, de Bartholdi, avec une structure conçue par Gustave Eiffel.",
+   "oralOk": true,
+   "variantes": [
+    "États-Unis"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-01250916",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Iran",
+    "En Turquie",
+    "En Égypte",
+    "En Inde"
+   ],
+   "solution": 3,
+   "image": "ph-7fa150bf",
+   "explication": "C’est le Taj Mahal, à Agra, tombeau de Mumtaz Mahal, épouse de l’empereur Shah Jahan.",
+   "oralOk": true,
+   "variantes": [
+    "Agra"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a99589ab",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "Au Pérou",
+    "En Bolivie",
+    "Au Mexique",
+    "Au Guatemala"
+   ],
+   "solution": 0,
+   "image": "ph-715d9374",
+   "explication": "C’est le Machu Picchu, cité inca du XVe siècle, perchée à environ 2 400 mètres d’altitude.",
+   "oralOk": true,
+   "variantes": [
+    "Machu Picchu"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4523c8cc",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "Au Soudan",
+    "Au Mexique",
+    "En Égypte",
+    "En Jordanie"
+   ],
+   "solution": 2,
+   "image": "ph-6a23d1c7",
+   "explication": "Ce sont les pyramides de Gizeh. Celle de Khéops est la seule des Sept Merveilles encore debout.",
+   "oralOk": true,
+   "variantes": [
+    "Gizeh",
+    "Le Caire"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-82e5bbcc",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Bretagne",
+    "En Normandie",
+    "En Vendée",
+    "En Cornouailles"
+   ],
+   "solution": 1,
+   "image": "ph-44100200",
+   "explication": "C’est le Mont-Saint-Michel, dans la Manche. Sa baie connaît les plus grandes marées d’Europe continentale.",
+   "oralOk": true,
+   "variantes": [
+    "Manche",
+    "Mont-Saint-Michel"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-593200f6",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Rome",
+    "À Istanbul",
+    "À Syracuse",
+    "À Athènes"
+   ],
+   "solution": 3,
+   "image": "ph-e6e828c3",
+   "explication": "C’est le Parthénon, temple d’Athéna sur l’Acropole, bâti au Ve siècle avant J.-C.",
+   "oralOk": true,
+   "variantes": [
+    "Grèce"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-39e31f19",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Mongolie",
+    "Au Japon",
+    "En Corée du Sud",
+    "En Chine"
+   ],
+   "solution": 3,
+   "image": "ph-46d06513",
+   "explication": "C’est la Grande Muraille. Contrairement à la légende, elle n’est pas visible à l’œil nu depuis la Lune.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-79030f31",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Bretagne",
+    "En Irlande",
+    "En Angleterre",
+    "En Écosse"
+   ],
+   "solution": 2,
+   "image": "ph-b8a7edf4",
+   "explication": "C’est Stonehenge. Ses plus petites pierres viennent du pays de Galles, à plus de 200 kilomètres.",
+   "oralOk": true,
+   "variantes": [
+    "Royaume-Uni"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-896e3a2a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À New York",
+    "À San Francisco",
+    "À Sydney",
+    "À Vancouver"
+   ],
+   "solution": 1,
+   "image": "ph-e221f0fb",
+   "explication": "C’est le Golden Gate Bridge, ouvert en 1937. Sa couleur s’appelle « orange international ».",
+   "oralOk": true,
+   "variantes": [
+    "États-Unis",
+    "Californie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-094ce5ca",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Berlin",
+    "À Munich",
+    "À Vienne",
+    "À Varsovie"
+   ],
+   "solution": 0,
+   "image": "ph-c4fdfb03",
+   "explication": "C’est la porte de Brandebourg. Napoléon emporta à Paris son quadrige en 1806 ; il fut rendu en 1814.",
+   "oralOk": true,
+   "variantes": [
+    "Allemagne"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-cdcb5b51",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Transylvanie",
+    "En Bavière",
+    "En Alsace",
+    "Au Tyrol"
+   ],
+   "solution": 1,
+   "image": "ph-301a0632",
+   "explication": "C’est Neuschwanstein, rêvé par Louis II de Bavière, qui n’y a séjourné que quelques mois.",
+   "oralOk": true,
+   "variantes": [
+    "Allemagne"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d891e68c",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Kiev",
+    "À Moscou",
+    "À Saint-Pétersbourg",
+    "À Sofia"
+   ],
+   "solution": 1,
+   "image": "ph-3cc5b3a8",
+   "explication": "C’est la cathédrale Saint-Basile, sur la place Rouge, commandée par Ivan le Terrible.",
+   "oralOk": true,
+   "variantes": [
+    "Russie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-9002913b",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Égypte",
+    "En Jordanie",
+    "En Turquie",
+    "Au Liban"
+   ],
+   "solution": 1,
+   "image": "ph-84b6b4d2",
+   "explication": "C’est Pétra, capitale des Nabatéens. Sa façade du Khazneh est taillée dans le grès rose.",
+   "oralOk": true,
+   "variantes": [
+    "Pétra"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-285c2089",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Thaïlande",
+    "En Indonésie",
+    "Au Cambodge",
+    "Au Laos"
+   ],
+   "solution": 2,
+   "image": "ph-55f9c74d",
+   "explication": "C’est Angkor Vat, temple khmer du XIIe siècle, dédié à l’origine au dieu Vishnou.",
+   "oralOk": true,
+   "variantes": [
+    "Angkor"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-9ed9c89e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Istanbul",
+    "À Athènes",
+    "Au Caire",
+    "À Damas"
+   ],
+   "solution": 0,
+   "image": "ph-d667bcb8",
+   "explication": "C’est Sainte-Sophie, achevée en 537. Elle a été tour à tour basilique, mosquée et musée.",
+   "oralOk": true,
+   "variantes": [
+    "Turquie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e98a9e8d",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Florence",
+    "À Amsterdam",
+    "À Bruges",
+    "À Venise"
+   ],
+   "solution": 3,
+   "image": "ph-5794e839",
+   "explication": "C’est le pont du Rialto, terminé en 1591. Il fut longtemps le seul pont sur le Grand Canal.",
+   "oralOk": true,
+   "variantes": [
+    "Italie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6323b74e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Venise",
+    "À Florence",
+    "À Rome",
+    "À Vérone"
+   ],
+   "solution": 1,
+   "image": "ph-09f4163b",
+   "explication": "C’est le Ponte Vecchio, bordé de boutiques d’orfèvres depuis la fin du XVIe siècle.",
+   "oralOk": true,
+   "variantes": [
+    "Italie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d15088f0",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Marrakech",
+    "À Séville",
+    "À Tolède",
+    "À Grenade"
+   ],
+   "solution": 3,
+   "image": "ph-23645920",
+   "explication": "C’est l’Alhambra, palais et forteresse des sultans nasrides, prise par les Rois catholiques en 1492.",
+   "oralOk": true,
+   "variantes": [
+    "Espagne",
+    "Andalousie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2e7e9f7e",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "Dans le Gard",
+    "Dans l’Aude",
+    "À Ségovie",
+    "Dans les Pouilles"
+   ],
+   "solution": 0,
+   "image": "ph-f482eafa",
+   "explication": "C’est le pont du Gard, qui portait l’aqueduc romain alimentant Nîmes. Il mesure près de 49 mètres de haut.",
+   "oralOk": true,
+   "variantes": [
+    "près de Nîmes",
+    "France"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b22494ce",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "Au Pérou",
+    "Au Mexique",
+    "Au Guatemala",
+    "En Égypte"
+   ],
+   "solution": 1,
+   "image": "ph-142b0bfa",
+   "explication": "C’est la pyramide de Kukulcán, à Chichén Itzá. Avec la plateforme, elle compte 365 marches.",
+   "oralOk": true,
+   "variantes": [
+    "Yucatán"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1a80ab29",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "Sur l’île de Pâques",
+    "À Tahiti",
+    "À Hawaï",
+    "En Nouvelle-Zélande"
+   ],
+   "solution": 0,
+   "image": "ph-b21aeed3",
+   "explication": "Ce sont des moaï. L’île, chilienne, se trouve à plus de 3 500 kilomètres du continent.",
+   "oralOk": true,
+   "variantes": [
+    "Chili",
+    "Rapa Nui"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8715e325",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "Dans le Colorado",
+    "En Arizona",
+    "Au Texas",
+    "Dans le Dakota du Sud"
+   ],
+   "solution": 3,
+   "image": "ph-d6711fb5",
+   "explication": "C’est le mont Rushmore : Washington, Jefferson, Theodore Roosevelt et Lincoln, hauts de 18 mètres.",
+   "oralOk": true,
+   "variantes": [
+    "États-Unis"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4fea26e3",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Équateur",
+    "Au Japon",
+    "En Indonésie",
+    "En Tanzanie"
+   ],
+   "solution": 1,
+   "image": "ph-d59208aa",
+   "explication": "C’est le mont Fuji, volcan sacré de 3 776 mètres. Sa dernière éruption date de 1707.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4e8bd9de",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Irlande du Nord",
+    "En Islande",
+    "En Bretagne",
+    "En Norvège"
+   ],
+   "solution": 0,
+   "image": "ph-da586165",
+   "explication": "C’est la Chaussée des Géants : environ 40 000 colonnes de basalte, nées du refroidissement de la lave.",
+   "oralOk": true,
+   "variantes": [
+    "Royaume-Uni"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-74cfda21",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Lisbonne",
+    "À Valence",
+    "À Bruxelles",
+    "À Barcelone"
+   ],
+   "solution": 3,
+   "image": "ph-c8fa8383",
+   "explication": "C’est la Casa Batlló, remaniée par Antoni Gaudí. Son toit évoque le dos d’un dragon.",
+   "oralOk": true,
+   "variantes": [
+    "Espagne",
+    "Catalogne"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-809f499d",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Vienne",
+    "À Londres",
+    "À Prague",
+    "À Budapest"
+   ],
+   "solution": 3,
+   "image": "ph-ff02119e",
+   "explication": "C’est le Parlement hongrois, au bord du Danube, inauguré en 1902.",
+   "oralOk": true,
+   "variantes": [
+    "Hongrie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e459f2e5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Indre-et-Loire",
+    "En Seine-et-Marne",
+    "Dans le Loir-et-Cher",
+    "Dans les Yvelines"
+   ],
+   "solution": 2,
+   "image": "ph-6da4fb5d",
+   "explication": "C’est Chambord, voulu par François Ier, célèbre pour son escalier à double révolution.",
+   "oralOk": true,
+   "variantes": [
+    "Chambord",
+    "Val de Loire"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-fd7cac33",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Dublin",
+    "À Cardiff",
+    "À York",
+    "À Édimbourg"
+   ],
+   "solution": 3,
+   "image": "ph-19859ecf",
+   "explication": "C’est le château d’Édimbourg, bâti sur un ancien volcan. Un canon y tire à 13 heures.",
+   "oralOk": true,
+   "variantes": [
+    "Écosse"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-3fd65bbc",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Porto",
+    "À Lisbonne",
+    "À Séville",
+    "À Malte"
+   ],
+   "solution": 1,
+   "image": "ph-48edb829",
+   "explication": "C’est la tour de Belém, bâtie au début du XVIe siècle pour défendre l’entrée du Tage.",
+   "oralOk": true,
+   "variantes": [
+    "Portugal"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f7adbcaf",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Moscou",
+    "À Kiev",
+    "À Bucarest",
+    "À Saint-Pétersbourg"
+   ],
+   "solution": 3,
+   "image": "ph-fecfb31e",
+   "explication": "C’est Saint-Sauveur-sur-le-Sang-Versé, élevée où Alexandre II fut mortellement blessé en 1881.",
+   "oralOk": true,
+   "variantes": [
+    "Russie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4861e46b",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Turquie",
+    "En Jordanie",
+    "En Tunisie",
+    "En Iran"
+   ],
+   "solution": 0,
+   "image": "ph-b7cd802a",
+   "explication": "C’est Pamukkale, « château de coton » en turc : des vasques blanches formées par des sources chaudes.",
+   "oralOk": true,
+   "variantes": [
+    "Pamukkale"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-03041f9f",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Égypte",
+    "Au Soudan",
+    "En Arménie",
+    "En Éthiopie"
+   ],
+   "solution": 3,
+   "image": "ph-880768aa",
+   "explication": "C’est l’église Saint-Georges de Lalibela, creusée d’un seul bloc dans la roche, en forme de croix.",
+   "oralOk": true,
+   "variantes": [
+    "Lalibela"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-fb1df227",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Birmanie",
+    "Au Cambodge",
+    "En Thaïlande",
+    "Au Sri Lanka"
+   ],
+   "solution": 0,
+   "image": "ph-3ad535e5",
+   "explication": "C’est Bagan, plaine où subsistent plus de 2 000 temples et pagodes bouddhiques.",
+   "oralOk": true,
+   "variantes": [
+    "Myanmar",
+    "Bagan"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b4b06fa5",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Inde",
+    "En Birmanie",
+    "Au Népal",
+    "En Indonésie"
+   ],
+   "solution": 3,
+   "image": "ph-9cf7104a",
+   "explication": "C’est Borobudur, à Java, le plus grand monument bouddhiste du monde, bâti vers le IXe siècle.",
+   "oralOk": true,
+   "variantes": [
+    "Java"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7499c9c3",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Inde",
+    "En Birmanie",
+    "Au Sri Lanka",
+    "En Australie"
+   ],
+   "solution": 2,
+   "image": "ph-8df4ce7e",
+   "explication": "C’est Sigirîya, le « rocher du Lion » : une forteresse royale du Ve siècle au sommet d’un bloc de granite.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-80b324f7",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "Au Maroc",
+    "Au Niger",
+    "Au Mali",
+    "En Mauritanie"
+   ],
+   "solution": 2,
+   "image": "ph-2b97fc19",
+   "explication": "C’est la grande mosquée de Djenné, en terre crue, que les habitants recrépissent chaque année.",
+   "oralOk": true,
+   "variantes": [
+    "Djenné"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f1bcf8af",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Roumanie",
+    "En Slovaquie",
+    "En Pologne",
+    "En Autriche"
+   ],
+   "solution": 0,
+   "image": "ph-f7a82df9",
+   "explication": "C’est le château de Bran, vendu aux touristes comme celui de Dracula, sans lien établi avec Vlad l’Empaleur.",
+   "oralOk": true,
+   "variantes": [
+    "Transylvanie"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-931a3553",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "À Cracovie",
+    "À Ratisbonne",
+    "À Prague",
+    "À Budapest"
+   ],
+   "solution": 2,
+   "image": "ph-5ceeb027",
+   "explication": "C’est le pont Charles, commencé en 1357 et orné d’une trentaine de statues.",
+   "oralOk": true,
+   "variantes": [
+    "Tchéquie",
+    "République tchèque"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b8824dd2",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Croatie",
+    "À Malte",
+    "En Grèce",
+    "En Albanie"
+   ],
+   "solution": 0,
+   "image": "ph-f5fc2122",
+   "explication": "C’est Dubrovnik, l’ancienne Raguse, longtemps rivale de Venise.",
+   "oralOk": true,
+   "variantes": [
+    "Dubrovnik"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b5007578",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "Dans le Vaucluse",
+    "Dans l’Hérault",
+    "Dans l’Aude",
+    "En Dordogne"
+   ],
+   "solution": 2,
+   "image": "ph-89f172f6",
+   "explication": "C’est la cité de Carcassonne, restaurée au XIXe siècle par Viollet-le-Duc.",
+   "oralOk": true,
+   "variantes": [
+    "Carcassonne"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c2ed030a",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "Au Tibet",
+    "Au Népal",
+    "Au Bhoutan",
+    "En Mongolie"
+   ],
+   "solution": 0,
+   "image": "ph-c90a3645",
+   "explication": "C’est le Potala, à Lhassa, résidence des dalaï-lamas jusqu’en 1959.",
+   "oralOk": true,
+   "variantes": [
+    "Lhassa",
+    "Chine"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b3cdfbbb",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Italie",
+    "En Tunisie",
+    "En Libye",
+    "En Croatie"
+   ],
+   "solution": 1,
+   "image": "ph-b5a1cbe3",
+   "explication": "C’est l’amphithéâtre d’El Jem, l’un des plus grands du monde romain, bâti au IIIe siècle.",
+   "oralOk": true,
+   "variantes": [
+    "El Jem"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-abe235c2",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Italie, à Matera",
+    "En Grèce, à Santorin",
+    "En Espagne, à Ronda",
+    "En Turquie, à Göreme"
+   ],
+   "solution": 0,
+   "image": "ph-c16fbc1a",
+   "explication": "Ce sont les Sassi de Matera, quartiers troglodytiques habités depuis la préhistoire.",
+   "oralOk": true,
+   "variantes": [
+    "Matera",
+    "Basilicate"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-3cee3fcb",
+   "type": "qcm",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "sousTheme": "Où est-ce ?",
+   "question": "Où a été prise cette photographie ?",
+   "choix": [
+    "En Mongolie",
+    "En Bolivie",
+    "Au Botswana",
+    "Aux États-Unis"
+   ],
+   "solution": 1,
+   "image": "ph-ee4ad874",
+   "explication": "C’est le salar d’Uyuni, le plus grand désert de sel du monde, à plus de 3 600 mètres d’altitude.",
+   "oralOk": true,
+   "variantes": [
+    "Uyuni"
+   ],
+   "typeReponse": "lieu",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:photo",
+    "modifie": false
+   }
+  }
+ ]
+}

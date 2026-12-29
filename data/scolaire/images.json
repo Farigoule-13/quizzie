@@ -1,0 +1,4584 @@
+{
+ "format": "quiz-party/questions",
+ "formatVersion": 1,
+ "paquet": {
+  "id": "quiz-party-scolaire-images",
+  "nom": "Scolaire · équations et figures",
+  "langue": "fr",
+  "version": "1.0.0",
+  "prive": false,
+  "licence": "CC-BY-SA-4.0",
+  "attribution": "Quiz Party, questions originales rédigées avec assistance IA, à relire. Crédits des images : data/images/CREDITS.md. https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "importeLe": "2026-12-25"
+ },
+ "questions": [
+  {
+   "id": "qp-im-c676fbc3",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : calcul",
+   "question": "Quel nom porte cette formule ?",
+   "choix": [
+    "Formule de Moivre",
+    "Formule du binôme",
+    "Formule de Taylor",
+    "Formule d’Euler"
+   ],
+   "solution": 3,
+   "image": "im-2dc30a7f",
+   "explication": "Avec celle du sinus, elle sert à linéariser les puissances de cosinus.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Nombres complexes",
+   "notion": "Formules d’Euler et linéarisation",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0016",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-3b06e65a",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : calcul",
+   "question": "Quel nom porte cette formule ?",
+   "choix": [
+    "Formule de Moivre",
+    "Formule d’Euler",
+    "Formule de Stirling",
+    "Formule de Leibniz"
+   ],
+   "solution": 0,
+   "image": "im-59b9ffa3",
+   "explication": "Elle s’écrit aussi (e^iθ)^n = e^inθ et donne cos(nθ) en fonction de cos θ et sin θ.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Nombres complexes",
+   "notion": "Formule de Moivre",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0017",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-545c8181",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : calcul",
+   "question": "Quel nom porte cette formule ?",
+   "choix": [
+    "Formule du binôme de Newton",
+    "Formule de Pascal",
+    "Formule de Vandermonde",
+    "Formule de Leibniz"
+   ],
+   "solution": 0,
+   "image": "im-06499917",
+   "explication": "Pour des matrices, elle suppose que les deux matrices commutent.",
+   "oralOk": true,
+   "variantes": [
+    "binôme",
+    "binôme de Newton"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Calcul algébrique et trigonométrie",
+   "notion": "Coefficients binomiaux et formule du binôme",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0010",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-043e219a",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa maths : analyse",
+   "question": "Quel théorème donne ce résultat, pour f continue sur [a, b] et dérivable sur ]a, b[ ?",
+   "choix": [
+    "Théorème de Rolle",
+    "Théorème des valeurs intermédiaires",
+    "Théorème des accroissements finis",
+    "Théorème de Heine"
+   ],
+   "solution": 2,
+   "image": "im-c7744615",
+   "explication": "Il se déduit du théorème de Rolle, qui est le cas f(a) = f(b).",
+   "oralOk": true,
+   "variantes": [
+    "égalité des accroissements finis",
+    "accroissements finis"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Limites, continuité, dérivabilité",
+   "notion": "Théorème de Rolle et accroissements finis",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0041",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-a30f7bc2",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa maths : analyse",
+   "question": "Quelle formule de Taylor reconnaissez-vous ?",
+   "choix": [
+    "Taylor-Lagrange",
+    "Taylor-Young",
+    "Taylor avec reste intégral",
+    "Taylor-Cauchy"
+   ],
+   "solution": 1,
+   "image": "im-3aa32ada",
+   "explication": "Le reste en petit o en fait un résultat local, au voisinage de a.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Analyse asymptotique",
+   "notion": "Développements limités usuels et formule de Taylor-Young",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0067",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-0b9dd100",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Prépa maths : MP",
+   "question": "Quelle formule de Taylor reconnaissez-vous ?",
+   "choix": [
+    "Taylor-Young",
+    "Taylor-Lagrange",
+    "Taylor-Cauchy",
+    "Taylor avec reste intégral"
+   ],
+   "solution": 3,
+   "image": "im-679aa3b4",
+   "explication": "Elle est globale et se démontre par récurrence, avec des intégrations par parties.",
+   "oralOk": true,
+   "variantes": [
+    "reste intégral",
+    "Taylor reste intégral"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Intégration sur un segment",
+   "notion": "Formule de Taylor avec reste intégral",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2111702A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0098",
+   "filieres": [
+    "MPSI:2021-",
+    "MP:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-32b029b3",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Prépa maths : analyse",
+   "question": "Quelle inégalité reconnaissez-vous, avec M un majorant de la dérivée d’ordre n + 1 ?",
+   "choix": [
+    "Inégalité de Taylor-Lagrange",
+    "Inégalité de Cauchy-Schwarz",
+    "Inégalité de Jensen",
+    "Inégalité de Minkowski"
+   ],
+   "solution": 0,
+   "image": "im-25c2198c",
+   "explication": "Elle fournit une majoration explicite de l’erreur commise par le polynôme de Taylor.",
+   "oralOk": true,
+   "variantes": [
+    "Taylor-Lagrange"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Intégration sur un segment",
+   "notion": "Inégalité de Taylor-Lagrange",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2111702A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0099",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "MP:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-0f1d7c8a",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : analyse",
+   "question": "Comment s’appellent les sommes de gauche ?",
+   "choix": [
+    "Sommes de Cesàro",
+    "Sommes de Riemann",
+    "Sommes de Fourier",
+    "Sommes télescopiques"
+   ],
+   "solution": 1,
+   "image": "im-81bc254b",
+   "explication": "Pour f continue, cette limite traduit la méthode des rectangles.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Intégration sur un segment",
+   "notion": "Sommes de Riemann",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0095",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-6d1284f4",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : suites",
+   "question": "Quelle technique de calcul cette formule résume-t-elle ?",
+   "choix": [
+    "Le changement de variable",
+    "La méthode des trapèzes",
+    "L’intégration par parties",
+    "La variation de la constante"
+   ],
+   "solution": 2,
+   "image": "im-7f0a51c3",
+   "explication": "Elle vient de la dérivée d’un produit, intégrée entre a et b.",
+   "oralOk": true,
+   "variantes": [
+    "IPP"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Fonctions usuelles, primitives et équations différentielles",
+   "notion": "Intégration par parties et changement de variable",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0025",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-03c784cc",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : vecteurs",
+   "question": "Quelle inégalité reconnaissez-vous ?",
+   "choix": [
+    "Inégalité triangulaire",
+    "Inégalité de Cauchy-Schwarz",
+    "Inégalité de Markov",
+    "Inégalité de Jensen"
+   ],
+   "solution": 1,
+   "image": "im-e5e83358",
+   "explication": "Il y a égalité si et seulement si les deux vecteurs sont colinéaires.",
+   "oralOk": true,
+   "variantes": [
+    "Cauchy-Schwarz"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Espaces préhilbertiens et euclidiens",
+   "notion": "Produit scalaire et inégalité de Cauchy-Schwarz",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0112",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-b2e4e5b1",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : normes, limites",
+   "question": "Quelle formule reconnaissez-vous ?",
+   "choix": [
+    "Formule de Wallis",
+    "Formule de Leibniz",
+    "Formule de Stirling",
+    "Formule de Moivre"
+   ],
+   "solution": 2,
+   "image": "im-e7f16cf9",
+   "explication": "Pour n = 10, elle donne déjà 10! à moins de 1 % près.",
+   "oralOk": true,
+   "variantes": [
+    "Stirling"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Analyse asymptotique",
+   "notion": "Formule de Stirling",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2111703A, ESRS2111748A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0069",
+   "filieres": [
+    "MPSI:2021-",
+    "PC:2022-",
+    "PSI:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-0f786a1f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa maths : normes, limites",
+   "question": "Quel nom porte ce déterminant ?",
+   "choix": [
+    "Déterminant de Gram",
+    "Déterminant de Vandermonde",
+    "Déterminant circulant",
+    "Déterminant de Cauchy"
+   ],
+   "solution": 1,
+   "image": "im-b8943b7c",
+   "explication": "Il est non nul si et seulement si les nombres sont deux à deux distincts.",
+   "oralOk": true,
+   "variantes": [
+    "Vandermonde"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Déterminants",
+   "notion": "Déterminant de Vandermonde",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2111703A, ESRS2111748A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0089",
+   "filieres": [
+    "MPSI:2021-",
+    "PC:2022-",
+    "PSI:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-d64444c6",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa maths : normes, limites",
+   "question": "Quel théorème affirme cette égalité, où figure le polynôme caractéristique de A ?",
+   "choix": [
+    "Théorème spectral",
+    "Théorème de Cayley-Hamilton",
+    "Théorème du rang",
+    "Théorème de d’Alembert-Gauss"
+   ],
+   "solution": 1,
+   "image": "im-8299134c",
+   "explication": "Il en résulte que le polynôme minimal divise le polynôme caractéristique.",
+   "oralOk": true,
+   "variantes": [
+    "Cayley-Hamilton"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Réduction des endomorphismes",
+   "notion": "Théorème de Cayley-Hamilton",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "maths-0128",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-c3949636",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa maths : séries, probas",
+   "question": "Quelle inégalité reconnaissez-vous ?",
+   "choix": [
+    "Inégalité de Markov",
+    "Inégalité de Cauchy-Schwarz",
+    "Inégalité de Taylor-Lagrange",
+    "Inégalité de Bienaymé-Tchebychev"
+   ],
+   "solution": 3,
+   "image": "im-37adcb4f",
+   "explication": "On l’obtient en appliquant l’inégalité de Markov à (X − E(X))².",
+   "oralOk": true,
+   "variantes": [
+    "Bienaymé-Tchebychev",
+    "Tchebychev"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Probabilités",
+   "notion": "Inégalités de Markov et de Bienaymé-Tchebychev",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0176",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST2:2022-",
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-b44fcc47",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : séries, probas",
+   "question": "Quelle inégalité reconnaissez-vous ?",
+   "choix": [
+    "Inégalité de Bienaymé-Tchebychev",
+    "Inégalité de Jensen",
+    "Inégalité triangulaire",
+    "Inégalité de Markov"
+   ],
+   "solution": 3,
+   "image": "im-86eabba4",
+   "explication": "Elle suppose que la variable aléatoire est positive.",
+   "oralOk": true,
+   "variantes": [
+    "Markov"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Probabilités",
+   "notion": "Inégalités de Markov et de Bienaymé-Tchebychev",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0176",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST2:2022-",
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-a122dd90",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : séries, probas",
+   "question": "Quelle loi suit la variable X ?",
+   "choix": [
+    "Loi géométrique",
+    "Loi uniforme",
+    "Loi de Poisson",
+    "Loi binomiale"
+   ],
+   "solution": 3,
+   "image": "im-581e4d1a",
+   "explication": "Elle compte les succès de n épreuves de Bernoulli indépendantes de même paramètre p.",
+   "oralOk": true,
+   "variantes": [
+    "binomiale"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Probabilités",
+   "notion": "Lois uniforme, de Bernoulli et binomiale",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0172",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-ea79dc2d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa maths : séries, calcul",
+   "question": "Quelle règle permet de conclure ainsi ?",
+   "choix": [
+    "Règle de Riemann",
+    "Critère des séries alternées",
+    "Règle de d’Alembert",
+    "Règle de L’Hôpital"
+   ],
+   "solution": 2,
+   "image": "im-adb6e647",
+   "explication": "Elle ne permet pas de conclure quand la limite vaut 1.",
+   "oralOk": true,
+   "variantes": [
+    "d’Alembert",
+    "critère de d’Alembert"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Séries numériques",
+   "notion": "Règle de d’Alembert",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "maths-0108",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-f17787f1",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : structures",
+   "question": "Quel résultat d’arithmétique reconnaissez-vous ?",
+   "choix": [
+    "Lemme de Gauss",
+    "Relation de Bézout",
+    "Lemme d’Euclide",
+    "Petit théorème de Fermat"
+   ],
+   "solution": 1,
+   "image": "im-c6f46728",
+   "explication": "L’algorithme d’Euclide étendu fournit un couple (u, v).",
+   "oralOk": true,
+   "variantes": [
+    "Bézout",
+    "identité de Bézout"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Arithmétique et structures algébriques",
+   "notion": "Relation de Bézout et lemme de Gauss",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0046",
+   "filieres": [
+    "MPSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-6fec42aa",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : séries, probas",
+   "question": "Quel nom portent ces séries de référence ?",
+   "choix": [
+    "Séries géométriques",
+    "Séries télescopiques",
+    "Séries de Riemann",
+    "Séries de Taylor"
+   ],
+   "solution": 2,
+   "image": "im-425efb38",
+   "explication": "Elles convergent si et seulement si α > 1.",
+   "oralOk": true,
+   "variantes": [
+    "Riemann"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Séries numériques",
+   "notion": "Séries à termes positifs, équivalents et séries de Riemann",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0103",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-016f8155",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa maths : analyse",
+   "question": "Quel théorème, valable pour f continue, reconnaissez-vous ?",
+   "choix": [
+    "Théorème de la moyenne",
+    "Théorème fondamental de l’analyse",
+    "Théorème de Rolle",
+    "Théorème de Heine"
+   ],
+   "solution": 1,
+   "image": "im-2c840b33",
+   "explication": "Toute fonction continue sur un intervalle y admet donc des primitives.",
+   "oralOk": true,
+   "variantes": [
+    "théorème fondamental du calcul intégral"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Intégration sur un segment",
+   "notion": "Théorème fondamental de l’analyse",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "maths-0094",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-481235ee",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa maths : normes, limites",
+   "question": "Quel théorème, énoncé ici pour des fonctions continues par morceaux, reconnaissez-vous ?",
+   "choix": [
+    "Théorème de convergence dominée",
+    "Théorème de la double limite",
+    "Théorème de Fubini",
+    "Théorème de Heine"
+   ],
+   "solution": 0,
+   "image": "im-5fab7117",
+   "explication": "La domination par une fonction intégrable indépendante de n est l’hypothèse clé.",
+   "oralOk": true,
+   "variantes": [
+    "convergence dominée"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "maths",
+   "chapitre": "Intégration sur un intervalle quelconque",
+   "notion": "Théorème de convergence dominée",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "maths-0147",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-7554aa41",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : ondes",
+   "question": "Quelle loi reconnaissez-vous ?",
+   "choix": [
+    "Loi de Malus",
+    "Relation de conjugaison",
+    "Loi de Bragg",
+    "Loi de Snell-Descartes"
+   ],
+   "solution": 3,
+   "image": "im-c60412bc",
+   "explication": "Si n₁ > n₂, il existe un angle limite au-delà duquel la réflexion est totale.",
+   "oralOk": true,
+   "variantes": [
+    "Descartes",
+    "loi de Descartes",
+    "loi de la réfraction"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Optique géométrique",
+   "notion": "Lois de Snell-Descartes et réflexion totale",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0001",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-4a1b7e54",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa chimie : solutions",
+   "question": "Quelle loi reconnaissez-vous ?",
+   "choix": [
+    "Loi de Van ’t Hoff",
+    "Loi de Beer-Lambert",
+    "Loi d’Arrhenius",
+    "Loi de Boltzmann"
+   ],
+   "solution": 2,
+   "image": "im-ef060c45",
+   "explication": "Le tracé de ln k en fonction de 1/T est une droite de pente −Ea/R.",
+   "oralOk": true,
+   "variantes": [
+    "Arrhenius"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie : cinétique",
+   "notion": "Loi d’Arrhenius et énergie d’activation",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0168",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-5b67715b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa chimie : solutions",
+   "question": "Quelle relation reconnaissez-vous ?",
+   "choix": [
+    "Relation de Van ’t Hoff",
+    "Loi d’Arrhenius",
+    "Relation de Gibbs-Helmholtz",
+    "Relation de Nernst"
+   ],
+   "solution": 3,
+   "image": "im-5e77401d",
+   "explication": "À 25 °C, le facteur devant le logarithme décimal vaut environ 0,06/n volt.",
+   "oralOk": true,
+   "variantes": [
+    "Nernst",
+    "formule de Nernst"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie : équilibres et solutions aqueuses",
+   "notion": "Relation de Nernst et piles",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0165",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-641bf2ba",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : circuits",
+   "question": "Quel système physique obéit à cette équation ?",
+   "choix": [
+    "L’oscillateur amorti",
+    "Le circuit RC",
+    "L’oscillateur harmonique",
+    "La chute avec frottement"
+   ],
+   "solution": 2,
+   "image": "im-1b9c7766",
+   "explication": "Les solutions sont sinusoïdales, de période 2π/ω₀, quelle que soit l’amplitude.",
+   "oralOk": true,
+   "variantes": [
+    "oscillateur harmonique non amorti"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Électricité et circuits",
+   "notion": "Oscillateur harmonique : circuit LC et masse-ressort",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0016",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-1a6380eb",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : circuits",
+   "question": "Dans cette équation d’oscillateur amorti, que désigne Q ?",
+   "choix": [
+    "Le facteur de qualité",
+    "La charge électrique",
+    "La chaleur reçue",
+    "Le coefficient de frottement"
+   ],
+   "solution": 0,
+   "image": "im-7acd0d05",
+   "explication": "Le régime est pseudo-périodique quand Q est supérieur à 1/2.",
+   "oralOk": true,
+   "variantes": [
+    "qualité"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Électricité et circuits",
+   "notion": "Oscillateur amorti et facteur de qualité",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0017",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST2:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-184c7bfe",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : mécanique",
+   "question": "Quelle loi reconnaissez-vous ?",
+   "choix": [
+    "Deuxième loi de Kepler",
+    "Troisième loi de Kepler",
+    "Loi de Coulomb",
+    "Première loi de Kepler"
+   ],
+   "solution": 1,
+   "image": "im-3774ef68",
+   "explication": "Le rapport ne dépend que de la masse de l’astre attracteur.",
+   "oralOk": true,
+   "variantes": [
+    "loi des périodes",
+    "3e loi de Kepler"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Mécanique du point",
+   "notion": "Lois de Kepler et satellites",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0067",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-d4bfe7ac",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : thermo",
+   "question": "Quel principe cette égalité traduit-elle, pour un système fermé au repos ?",
+   "choix": [
+    "Le deuxième principe",
+    "Le principe d’inertie",
+    "Le premier principe",
+    "Le principe zéro"
+   ],
+   "solution": 2,
+   "image": "im-e41dee41",
+   "explication": "C’est un bilan de conservation de l’énergie.",
+   "oralOk": true,
+   "variantes": [
+    "premier principe de la thermodynamique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Thermodynamique",
+   "notion": "Premier principe et énergie interne",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0092",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-254607fb",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : thermo",
+   "question": "Pour un gaz parfait, à quel type de transformation s’applique cette loi de Laplace ?",
+   "choix": [
+    "Isotherme réversible",
+    "Isobare",
+    "Adiabatique réversible",
+    "Isochore"
+   ],
+   "solution": 2,
+   "image": "im-e774cbdd",
+   "explication": "Il faut aussi que le rapport γ des capacités thermiques soit constant.",
+   "oralOk": true,
+   "variantes": [
+    "isentropique",
+    "adiabatique et réversible"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Thermodynamique",
+   "notion": "Loi de Laplace pour un gaz parfait",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0095",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-abc1adfb",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : thermo",
+   "question": "Quelle loi reconnaissez-vous ?",
+   "choix": [
+    "Loi de Fourier",
+    "Loi d’Ohm locale",
+    "Loi de Fick",
+    "Loi de Darcy"
+   ],
+   "solution": 2,
+   "image": "im-ba0aba6d",
+   "explication": "Le signe moins traduit un flux allant des zones concentrées vers les zones diluées.",
+   "oralOk": true,
+   "variantes": [
+    "Fick"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Phénomènes de transport",
+   "notion": "Diffusion de particules et loi de Fick",
+   "programme": "BO n° 26 du 01/07/2021, ESRS2108111A, ESRS2111703A, ESRS2111748A",
+   "source": "https://cache.media.education.gouv.fr/file/20/94/8/ensecsup111_annexes_1407948.pdf",
+   "item": "pc-0109",
+   "filieres": [
+    "BCPST1:2021-",
+    "PC:2022-",
+    "PSI:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-c563236f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : thermo",
+   "question": "Quelle loi du rayonnement reconnaissez-vous ?",
+   "choix": [
+    "Loi de Stefan",
+    "Loi de Planck",
+    "Loi de Bragg",
+    "Loi du déplacement de Wien"
+   ],
+   "solution": 3,
+   "image": "im-3aa57101",
+   "explication": "Pour le Soleil, à environ 5 800 K, le maximum tombe vers 0,5 µm, dans le visible.",
+   "oralOk": true,
+   "variantes": [
+    "Wien",
+    "loi de Wien"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Phénomènes de transport",
+   "notion": "Rayonnement thermique : lois de Wien et de Stefan",
+   "programme": "BO n° 26 du 01/07/2021, ESRS2108111A, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/20/94/8/ensecsup111_annexes_1407948.pdf",
+   "item": "pc-0111",
+   "filieres": [
+    "BCPST1:2021-",
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-c3d5d5f8",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : écoulements",
+   "question": "Quelle loi reconnaissez-vous ?",
+   "choix": [
+    "Loi de Fick",
+    "Loi de Fourier",
+    "Loi de Newton",
+    "Loi de Stefan"
+   ],
+   "solution": 1,
+   "image": "im-88186e38",
+   "explication": "λ est la conductivité thermique, en W·m⁻¹·K⁻¹.",
+   "oralOk": true,
+   "variantes": [
+    "Fourier"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Phénomènes de transport",
+   "notion": "Loi de Fourier et résistance thermique",
+   "programme": "BO n° 26 du 01/07/2021, ESRS2108111A, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/20/94/8/ensecsup111_annexes_1407948.pdf",
+   "item": "pc-0106",
+   "filieres": [
+    "BCPST2:2022-",
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-5458064b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : écoulements",
+   "question": "Quel phénomène cette équation décrit-elle ?",
+   "choix": [
+    "La diffusion thermique",
+    "La propagation d’une onde",
+    "Le rayonnement thermique",
+    "La convection forcée"
+   ],
+   "solution": 0,
+   "image": "im-52fc692e",
+   "explication": "Elle n’est pas invariante par renversement du temps : le phénomène est irréversible.",
+   "oralOk": true,
+   "variantes": [
+    "équation de la chaleur",
+    "conduction thermique",
+    "diffusion"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Phénomènes de transport",
+   "notion": "Équation de diffusion thermique et loi d’échelle",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0108",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-626712f7",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : écoulements",
+   "question": "Quelle loi reconnaissez-vous, dans un conducteur immobile ?",
+   "choix": [
+    "Loi d’Ohm locale",
+    "Loi de Fourier",
+    "Loi de Faraday",
+    "Loi de Coulomb"
+   ],
+   "solution": 0,
+   "image": "im-e99cf4bb",
+   "explication": "γ est la conductivité électrique, en siemens par mètre.",
+   "oralOk": true,
+   "variantes": [
+    "loi d’Ohm"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Phénomènes de transport",
+   "notion": "Loi d’Ohm locale et effet Joule",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0112",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-a63c6f00",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : champs, atome",
+   "question": "Quelle force élémentaire reconnaissez-vous ?",
+   "choix": [
+    "La force de Lorentz",
+    "La force de Coulomb",
+    "La force de Coriolis",
+    "La force de Laplace"
+   ],
+   "solution": 3,
+   "image": "im-e61a1899",
+   "explication": "Elle met en mouvement les moteurs électriques.",
+   "oralOk": true,
+   "variantes": [
+    "Laplace"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Induction et électromagnétisme",
+   "notion": "Forces de Laplace",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0115",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-b9bb1214",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : champs, atome",
+   "question": "Quelle loi reconnaissez-vous ?",
+   "choix": [
+    "Loi de Faraday",
+    "Loi de Laplace",
+    "Loi d’Ampère",
+    "Loi de Joule"
+   ],
+   "solution": 0,
+   "image": "im-e00cbd0f",
+   "explication": "Le signe moins traduit la loi de modération de Lenz.",
+   "oralOk": true,
+   "variantes": [
+    "Faraday",
+    "loi de l’induction"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Induction et électromagnétisme",
+   "notion": "Lois de Faraday et de Lenz",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0116",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-279c64ee",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : champs, atome",
+   "question": "Quel nom porte cette longueur d’onde ?",
+   "choix": [
+    "Longueur d’onde de Planck",
+    "Longueur d’onde de Bohr",
+    "Longueur d’onde de Bragg",
+    "Longueur d’onde de de Broglie"
+   ],
+   "solution": 3,
+   "image": "im-08180c98",
+   "explication": "Elle associe une onde à toute particule de quantité de mouvement p.",
+   "oralOk": true,
+   "variantes": [
+    "de Broglie"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Physique quantique",
+   "notion": "Dualité onde-particule et longueur d’onde de de Broglie",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0138",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-9b358d62",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : champs, atome",
+   "question": "Quelle relation reconnaissez-vous ?",
+   "choix": [
+    "Relation de de Broglie",
+    "Relation de Bohr",
+    "Relation de Heisenberg",
+    "Relation de Planck-Einstein"
+   ],
+   "solution": 3,
+   "image": "im-57b7f63d",
+   "explication": "Elle donne l’énergie d’un photon de fréquence ν.",
+   "oralOk": true,
+   "variantes": [
+    "Planck-Einstein",
+    "Planck",
+    "Einstein"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Physique quantique",
+   "notion": "Photon et relation de Planck-Einstein",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0136",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-eb1a58db",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : champs, atome",
+   "question": "Quelle inégalité reconnaissez-vous ?",
+   "choix": [
+    "Inégalité de Heisenberg",
+    "Inégalité de Bell",
+    "Inégalité de Cauchy-Schwarz",
+    "Inégalité de Clausius"
+   ],
+   "solution": 0,
+   "image": "im-d469fffa",
+   "explication": "Confiner une particule lui impose une énergie cinétique minimale.",
+   "oralOk": true,
+   "variantes": [
+    "Heisenberg",
+    "principe d’incertitude"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Physique quantique",
+   "notion": "Inégalité de Heisenberg spatiale",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2111702A, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0139",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "MP:2022-",
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-a07f42a4",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : électromag.",
+   "question": "Quel théorème reconnaissez-vous ?",
+   "choix": [
+    "Théorème d’Ampère",
+    "Théorème de Stokes",
+    "Théorème de Gauss",
+    "Théorème de Poynting"
+   ],
+   "solution": 2,
+   "image": "im-98e5642d",
+   "explication": "La surface est fermée et sa normale orientée vers l’extérieur.",
+   "oralOk": true,
+   "variantes": [
+    "Gauss"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Induction et électromagnétisme",
+   "notion": "Théorème de Gauss",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0121",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-6e4ff23d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : électromag.",
+   "question": "Quel théorème, valable en magnétostatique, reconnaissez-vous ?",
+   "choix": [
+    "Théorème de Gauss",
+    "Théorème de Faraday",
+    "Théorème de Larmor",
+    "Théorème d’Ampère"
+   ],
+   "solution": 3,
+   "image": "im-79ae24f4",
+   "explication": "Le sens positif du courant suit la règle de la main droite, selon l’orientation du contour.",
+   "oralOk": true,
+   "variantes": [
+    "Ampère"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Induction et électromagnétisme",
+   "notion": "Théorème d’Ampère",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0125",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-73209ab1",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : électromag.",
+   "question": "Laquelle des équations de Maxwell est-ce ?",
+   "choix": [
+    "Maxwell-Faraday",
+    "Maxwell-Ampère",
+    "Maxwell-Gauss",
+    "Maxwell-Thomson"
+   ],
+   "solution": 2,
+   "image": "im-e2d15e10",
+   "explication": "Sa forme intégrale est le théorème de Gauss.",
+   "oralOk": true,
+   "variantes": [
+    "Gauss"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Induction et électromagnétisme",
+   "notion": "Équations de Maxwell",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0126",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-60845d21",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : électromag.",
+   "question": "Laquelle des équations de Maxwell est-ce ?",
+   "choix": [
+    "Maxwell-Faraday",
+    "Maxwell-Gauss",
+    "Maxwell-Ampère",
+    "Maxwell-Thomson"
+   ],
+   "solution": 0,
+   "image": "im-f3e7c541",
+   "explication": "Elle décrit l’induction : un champ magnétique variable crée un champ électrique.",
+   "oralOk": true,
+   "variantes": [
+    "Faraday"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Induction et électromagnétisme",
+   "notion": "Équations de Maxwell",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0126",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-884b7ae9",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : électromag.",
+   "question": "Laquelle des équations de Maxwell est-ce ?",
+   "choix": [
+    "Maxwell-Faraday",
+    "Maxwell-Gauss",
+    "Maxwell-Ampère",
+    "Maxwell-Thomson"
+   ],
+   "solution": 2,
+   "image": "im-ae9661b0",
+   "explication": "Le second terme, dit courant de déplacement, est l’apport de Maxwell.",
+   "oralOk": true,
+   "variantes": [
+    "Ampère"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Induction et électromagnétisme",
+   "notion": "Équations de Maxwell",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0126",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-a0a0c6b7",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Prépa physique : électromag.",
+   "question": "Que traduit cette équation de Maxwell ?",
+   "choix": [
+    "La conservation de la charge",
+    "L’absence de courant",
+    "L’absence de charge magnétique",
+    "La loi de modération de Lenz"
+   ],
+   "solution": 2,
+   "image": "im-a7d879b3",
+   "explication": "Le flux de B à travers toute surface fermée est nul : c’est l’équation de Maxwell-Thomson.",
+   "oralOk": true,
+   "variantes": [
+    "pas de monopôle magnétique",
+    "flux conservatif",
+    "conservation du flux magnétique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Induction et électromagnétisme",
+   "notion": "Équations de Maxwell",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0126",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-83f24c55",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : électromag.",
+   "question": "Quel vecteur reconnaissez-vous ?",
+   "choix": [
+    "Le vecteur d’onde",
+    "Le vecteur polarisation",
+    "Le vecteur de Poynting",
+    "Le vecteur densité de courant"
+   ],
+   "solution": 2,
+   "image": "im-a92b9f9b",
+   "explication": "Son flux à travers une surface est la puissance électromagnétique qui la traverse.",
+   "oralOk": true,
+   "variantes": [
+    "Poynting"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Induction et électromagnétisme",
+   "notion": "Vecteur de Poynting et énergie électromagnétique",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0127",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-5d0bbbb5",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : la lumière",
+   "question": "Quelle équation reconnaissez-vous ?",
+   "choix": [
+    "Équation de la chaleur",
+    "Équation de Laplace",
+    "Équation de Poisson",
+    "Équation de d’Alembert"
+   ],
+   "solution": 3,
+   "image": "im-a755a559",
+   "explication": "Ses solutions s’écrivent f(x − ct) + g(x + ct).",
+   "oralOk": true,
+   "variantes": [
+    "d’Alembert",
+    "équation d’onde",
+    "équation des ondes"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Ondes : propagation et interférences",
+   "notion": "Équation de d’Alembert et célérité",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0040",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-84ae120b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : écoulements",
+   "question": "Quelle relation de mécanique des fluides reconnaissez-vous ?",
+   "choix": [
+    "Relation de Bernoulli",
+    "Relation de Poiseuille",
+    "Loi de Pascal",
+    "Loi de Jurin"
+   ],
+   "solution": 0,
+   "image": "im-79af3675",
+   "explication": "Elle suppose un écoulement parfait, stationnaire, incompressible et homogène, le long d’une ligne de courant.",
+   "oralOk": true,
+   "variantes": [
+    "Bernoulli",
+    "théorème de Bernoulli"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Mécanique des fluides",
+   "notion": "Relation de Bernoulli",
+   "programme": "BO n° 26 du 01/07/2021, ESRS2108111A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/20/94/8/ensecsup111_annexes_1407948.pdf",
+   "item": "pc-0080",
+   "filieres": [
+    "BCPST2:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-aad0bf3d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : écoulements",
+   "question": "Quelle équation reconnaissez-vous ?",
+   "choix": [
+    "Équation d’Euler",
+    "Équation de Bernoulli",
+    "Équation de diffusion",
+    "Équation de Navier-Stokes"
+   ],
+   "solution": 3,
+   "image": "im-4a3a9fbf",
+   "explication": "Sans le terme de viscosité, on retrouve l’équation d’Euler.",
+   "oralOk": true,
+   "variantes": [
+    "Navier-Stokes"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Mécanique des fluides",
+   "notion": "Équation de Navier-Stokes",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/31/23/0/ensecsup703_annexes_1417230.pdf",
+   "item": "pc-0083",
+   "filieres": [
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-c383a334",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Prépa physique : écoulements",
+   "question": "Comment s’appelle ce terme, dans la dérivée particulaire de la vitesse ?",
+   "choix": [
+    "L’accélération locale",
+    "L’accélération de Coriolis",
+    "L’accélération convective",
+    "La force de viscosité"
+   ],
+   "solution": 2,
+   "image": "im-7e4a9c2f",
+   "explication": "Il peut être non nul même en écoulement stationnaire, par exemple dans un convergent.",
+   "oralOk": true,
+   "variantes": [
+    "terme convectif",
+    "convective"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Mécanique des fluides",
+   "notion": "Équation de Navier-Stokes",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/31/23/0/ensecsup703_annexes_1417230.pdf",
+   "item": "pc-0083",
+   "filieres": [
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-bf81f0d5",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : l’infime",
+   "question": "Quelle équation reconnaissez-vous ?",
+   "choix": [
+    "Équation de d’Alembert",
+    "Équation de Maxwell",
+    "Équation de Schrödinger",
+    "Équation de Klein-Gordon"
+   ],
+   "solution": 2,
+   "image": "im-1df2cf41",
+   "explication": "Elle est linéaire : on peut superposer ses solutions.",
+   "oralOk": true,
+   "variantes": [
+    "Schrödinger"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Physique quantique",
+   "notion": "Équation de Schrödinger et états stationnaires",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0141",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-421c9c03",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : énergie, piles",
+   "question": "Quelle relation reconnaissez-vous ?",
+   "choix": [
+    "Relation de Nernst",
+    "Loi d’Arrhenius",
+    "Relation de Van ’t Hoff",
+    "Relation de Mayer"
+   ],
+   "solution": 2,
+   "image": "im-ca147052",
+   "explication": "Pour une réaction endothermique, K° augmente avec la température.",
+   "oralOk": true,
+   "variantes": [
+    "Van ’t Hoff"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie : thermodynamique et procédés",
+   "notion": "Relation de Van ’t Hoff et déplacement d’équilibre",
+   "programme": "BO n° 26 du 01/07/2021, ESRS2108111A, ESRS2111702A, ESRS2111703A, ESRS2111748A, ESRS2111735A",
+   "source": "https://cache.media.education.gouv.fr/file/20/94/8/ensecsup111_annexes_1407948.pdf",
+   "item": "pc-0178",
+   "filieres": [
+    "BCPST2:2022-",
+    "MP:2022-",
+    "PC:2022-",
+    "PSI:2022-",
+    "PT:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-32bfb460",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa physique : mécanique",
+   "question": "Quelle loi, valable dans un référentiel galiléen, reconnaissez-vous ?",
+   "choix": [
+    "Première loi de Newton",
+    "Troisième loi de Newton",
+    "Théorème du moment cinétique",
+    "Deuxième loi de Newton"
+   ],
+   "solution": 3,
+   "image": "im-46567944",
+   "explication": "À masse constante, elle s’écrit : somme des forces = m × accélération.",
+   "oralOk": true,
+   "variantes": [
+    "principe fondamental de la dynamique",
+    "PFD",
+    "théorème de la quantité de mouvement"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Mécanique du point",
+   "notion": "Deuxième loi de Newton et principe des actions réciproques",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035779A, ESRS2035780A, ESRS2035781A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/8/spe779_annexe_1373648.pdf",
+   "item": "pc-0057",
+   "filieres": [
+    "MPSI:2021-",
+    "PCSI:2021-",
+    "PTSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-46a501a8",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : écoulements",
+   "question": "Quelle loi donne ainsi la montée d’un liquide dans un tube fin ?",
+   "choix": [
+    "Loi de Laplace",
+    "Loi de Poiseuille",
+    "Loi de Jurin",
+    "Loi de Stokes"
+   ],
+   "solution": 2,
+   "image": "im-9385b46d",
+   "explication": "Plus le tube est fin, plus le liquide monte haut.",
+   "oralOk": true,
+   "variantes": [
+    "Jurin"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Mécanique des fluides",
+   "notion": "Tension superficielle, lois de Laplace et de Jurin",
+   "programme": "BO n° 26 du 01/07/2021, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/20/94/8/ensecsup111_annexes_1407948.pdf",
+   "item": "pc-0086",
+   "filieres": [
+    "BCPST2:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-5200cfbb",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa physique : l’infime",
+   "question": "Quelle force d’inertie reconnaissez-vous ?",
+   "choix": [
+    "La force centrifuge",
+    "La force de Coriolis",
+    "La force d’entraînement",
+    "La force de Lorentz"
+   ],
+   "solution": 1,
+   "image": "im-7de2d5cc",
+   "explication": "Orthogonale à la vitesse relative, elle ne travaille pas.",
+   "oralOk": true,
+   "variantes": [
+    "Coriolis"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:prepa",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Mécanique du point",
+   "notion": "Forces d’inertie d’entraînement et de Coriolis",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111702A, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/31/08/5/ensecsup702_annexes_1417085.pdf",
+   "item": "pc-0071",
+   "filieres": [
+    "MP:2022-",
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-9f19bc7d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quel est le nom de cette molécule ?",
+   "choix": [
+    "(E)-but-2-ène",
+    "(Z)-but-2-ène",
+    "But-1-ène",
+    "(E)-but-1-ène"
+   ],
+   "solution": 0,
+   "image": "im-d80d66a8",
+   "explication": "Les deux groupes méthyle sont de part et d’autre de la double liaison.",
+   "oralOk": true,
+   "variantes": [
+    "E-but-2-ène"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Stéréoisomérie : R/S, Z/E, énantiomérie et diastéréoisomérie",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0189",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-a395908d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quel est le nom de cette molécule ?",
+   "choix": [
+    "(E)-but-2-ène",
+    "But-1-ène",
+    "(Z)-but-2-ène",
+    "(Z)-but-1-ène"
+   ],
+   "solution": 2,
+   "image": "im-961c3c9e",
+   "explication": "Les groupes prioritaires, ici les méthyles, sont du même côté de la double liaison.",
+   "oralOk": true,
+   "variantes": [
+    "Z-but-2-ène"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Stéréoisomérie : R/S, Z/E, énantiomérie et diastéréoisomérie",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0189",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-40c8845c",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quel est le nom de cette molécule ?",
+   "choix": [
+    "(S)-butan-2-ol",
+    "(R)-butan-1-ol",
+    "(R)-butan-2-ol",
+    "(S)-butan-1-ol"
+   ],
+   "solution": 2,
+   "image": "im-4335d7cd",
+   "explication": "Ordre de priorité autour du carbone 2 : OH, éthyle, méthyle, H.",
+   "oralOk": true,
+   "variantes": [
+    "R-butan-2-ol"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Stéréoisomérie : R/S, Z/E, énantiomérie et diastéréoisomérie",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0189",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-5a7f5873",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quel est le nom de cette molécule ?",
+   "choix": [
+    "Acide (R)-2-hydroxypropanoïque",
+    "Acide (S)-2-hydroxypropanoïque",
+    "Acide (S)-3-hydroxypropanoïque",
+    "Acide (R)-3-hydroxypropanoïque"
+   ],
+   "solution": 1,
+   "image": "im-b0b915a2",
+   "explication": "C’est l’acide (S)-lactique. Priorités : OH, COOH, CH₃, H.",
+   "oralOk": true,
+   "variantes": [
+    "acide S-lactique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Stéréoisomérie : R/S, Z/E, énantiomérie et diastéréoisomérie",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0189",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-b4ecb547",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Combien d’atomes de carbone asymétriques cette molécule possède-t-elle ?",
+   "choix": [
+    "Aucun",
+    "Un",
+    "Deux",
+    "Quatre"
+   ],
+   "solution": 2,
+   "image": "im-31771eea",
+   "explication": "Le butane-2,3-diol n’a pourtant que trois stéréoisomères, car l’un d’eux est méso.",
+   "oralOk": true,
+   "variantes": [
+    "2"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Stéréoisomérie : R/S, Z/E, énantiomérie et diastéréoisomérie",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0189",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-7f1a4436",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Combien de signaux donne cette molécule en RMN du proton ?",
+   "choix": [
+    "Deux",
+    "Trois",
+    "Six",
+    "Un seul"
+   ],
+   "solution": 3,
+   "image": "im-b9227c82",
+   "explication": "Les six protons de la propanone sont équivalents : un singulet vers 2,1 ppm.",
+   "oralOk": true,
+   "variantes": [
+    "1"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Spectroscopies UV-visible, infrarouge et RMN du proton",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0191",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-a5689341",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Combien de signaux donne cette molécule en RMN du proton ?",
+   "choix": [
+    "Deux",
+    "Trois",
+    "Quatre",
+    "Huit"
+   ],
+   "solution": 1,
+   "image": "im-8548a938",
+   "explication": "Pour l’éthanoate d’éthyle : un triplet, un quadruplet et un singulet.",
+   "oralOk": true,
+   "variantes": [
+    "3"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Spectroscopies UV-visible, infrarouge et RMN du proton",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0191",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-c8d60b6f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Que donne l’oxydation de cet alcool ?",
+   "choix": [
+    "Le propanal",
+    "La propanone",
+    "L’acide propanoïque",
+    "Le propène"
+   ],
+   "solution": 1,
+   "image": "im-e5be5e0f",
+   "explication": "Le propan-2-ol est un alcool secondaire : son oxydation s’arrête à la cétone.",
+   "oralOk": true,
+   "variantes": [
+    "acétone"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Oxydation des alcools et réduction par NaBH₄",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0199",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-9db35d50",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quel alcool obtient-on en réduisant cette molécule par NaBH₄ ?",
+   "choix": [
+    "Le butan-1-ol",
+    "Le 2-méthylpropan-2-ol",
+    "Le butan-2-ol",
+    "Le propan-2-ol"
+   ],
+   "solution": 2,
+   "image": "im-81cd0687",
+   "explication": "La butanone donne un mélange racémique des deux énantiomères.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Oxydation des alcools et réduction par NaBH₄",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0199",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-4889e48d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quel atome de cette molécule est électrophile ?",
+   "choix": [
+    "Le carbone du groupe C=O",
+    "L’oxygène",
+    "Le carbone du CH₃",
+    "Aucun"
+   ],
+   "solution": 0,
+   "image": "im-27353d8e",
+   "explication": "L’oxygène, plus électronégatif, appauvrit ce carbone en électrons.",
+   "oralOk": true,
+   "variantes": [
+    "carbone du carbonyle"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Nucléophile, électrophile et flèches courbes",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0192",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-d0e91473",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Par quel mécanisme cette molécule subit-elle une substitution nucléophile ?",
+   "choix": [
+    "SN2",
+    "SN1",
+    "E2",
+    "Addition électrophile"
+   ],
+   "solution": 1,
+   "image": "im-51e2fb45",
+   "explication": "Le carbocation tertiaire est stabilisé et l’encombrement gêne l’attaque directe d’une SN2.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Substitutions nucléophiles SN1 et SN2",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0193",
+   "filieres": [
+    "PCSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-f06b151a",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Par quel mécanisme cette molécule subit-elle une substitution nucléophile ?",
+   "choix": [
+    "SN1",
+    "E1",
+    "SN2",
+    "E2"
+   ],
+   "solution": 2,
+   "image": "im-c56cbe35",
+   "explication": "Le carbone est très peu encombré et le carbocation méthyle serait trop instable.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Substitutions nucléophiles SN1 et SN2",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0193",
+   "filieres": [
+    "PCSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-8e1e5084",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quel composé carbonylé donne cet alcool avec CH₃MgBr, après hydrolyse acide ?",
+   "choix": [
+    "La propanone",
+    "Le propanal",
+    "L’éthanal",
+    "Le méthanal"
+   ],
+   "solution": 0,
+   "image": "im-f969bd9b",
+   "explication": "Un organomagnésien et une cétone donnent un alcool tertiaire.",
+   "oralOk": true,
+   "variantes": [
+    "acétone"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Organomagnésiens mixtes : préparation et additions",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0195",
+   "filieres": [
+    "PCSI:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-2ff10da3",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quel est le produit majoritaire de l’addition de HCl sur cet alcène ?",
+   "choix": [
+    "1-chloro-2-méthylpropane",
+    "2-chlorobutane",
+    "2-chloro-2-méthylpropane",
+    "1-chlorobutane"
+   ],
+   "solution": 2,
+   "image": "im-3f0b7044",
+   "explication": "La réaction passe par le carbocation le plus stable, ici tertiaire : règle de Markovnikov.",
+   "oralOk": true,
+   "variantes": [
+    "chlorure de tertiobutyle"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Additions électrophiles sur les alcènes",
+   "programme": "BO n° 26 du 01/07/2021, ESRS2108111A, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/20/94/8/ensecsup111_annexes_1407948.pdf",
+   "item": "pc-0196",
+   "filieres": [
+    "BCPST1:2021-",
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-6b35e320",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quelle fonction protégée cette molécule porte-t-elle ?",
+   "choix": [
+    "Un ester",
+    "Un époxyde",
+    "Un alcool",
+    "Un acétal"
+   ],
+   "solution": 3,
+   "image": "im-537679e4",
+   "explication": "C’est l’acétal de la propanone et de l’éthane-1,2-diol. L’eau acide régénère la cétone.",
+   "oralOk": true,
+   "variantes": [
+    "cétal"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Acétalisation et protection des carbonyles",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0197",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST2:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-cd46306f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quelle fonction porte cette molécule ?",
+   "choix": [
+    "Une fonction ester",
+    "Une fonction éther",
+    "Une fonction alcool",
+    "Une fonction cétone"
+   ],
+   "solution": 1,
+   "image": "im-b65b7e6c",
+   "explication": "C’est l’éthoxyéthane, l’éther usuel des laboratoires, très inflammable.",
+   "oralOk": true,
+   "variantes": [
+    "étheroxyde"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Synthèse de Williamson et activation des alcools",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0198",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST2:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-b7c5a5fd",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : option PC",
+   "question": "Quelle famille de composés cette molécule représente-t-elle ?",
+   "choix": [
+    "Les acétals",
+    "Les esters",
+    "Les lactones",
+    "Les époxydes"
+   ],
+   "solution": 3,
+   "image": "im-ef5ba034",
+   "explication": "Son cycle à trois atomes est très tendu : il s’ouvre facilement sous l’action d’un nucléophile.",
+   "oralOk": true,
+   "variantes": [
+    "époxyde"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Hydroboration et époxydation des alcènes",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/31/23/0/ensecsup703_annexes_1417230.pdf",
+   "item": "pc-0201",
+   "filieres": [
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-7e67aa6d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa chimie : option PC",
+   "question": "Quelle famille de composés cette molécule représente-t-elle ?",
+   "choix": [
+    "Les halogénoalcanes",
+    "Les chlorures d’acyle",
+    "Les amides",
+    "Les anhydrides"
+   ],
+   "solution": 1,
+   "image": "im-5436c734",
+   "explication": "Le chlorure d’éthanoyle est un dérivé d’acide très réactif, utile pour faire esters et amides.",
+   "oralOk": true,
+   "variantes": [
+    "chlorure d’acide"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Synthèse d’esters et d’amides, activation du carboxyle",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/31/23/0/ensecsup703_annexes_1417230.pdf",
+   "item": "pc-0202",
+   "filieres": [
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-f8bf994f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa chimie : option PC",
+   "question": "Quelle fonction porte cette molécule ?",
+   "choix": [
+    "Une fonction amine",
+    "Une fonction amide",
+    "Une fonction ester",
+    "Une fonction cétone"
+   ],
+   "solution": 1,
+   "image": "im-c785d0b2",
+   "explication": "La liaison peptidique des protéines est de ce type.",
+   "oralOk": true,
+   "variantes": [
+    "amide"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Synthèse d’esters et d’amides, activation du carboxyle",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/31/23/0/ensecsup703_annexes_1417230.pdf",
+   "item": "pc-0202",
+   "filieres": [
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-c952c84b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa chimie : organique",
+   "question": "Quel est le nom de cette molécule ?",
+   "choix": [
+    "Le méthanoate d’éthyle",
+    "L’éthanoate d’éthyle",
+    "L’éthanoate de méthyle",
+    "Le propanoate d’éthyle"
+   ],
+   "solution": 1,
+   "image": "im-b8a01861",
+   "explication": "On l’obtient à partir d’acide éthanoïque et d’éthanol.",
+   "oralOk": true,
+   "variantes": [
+    "acétate d’éthyle"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Estérification et hydrolyse acides",
+   "programme": "BO n° 26 du 01/07/2021, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/20/94/8/ensecsup111_annexes_1407948.pdf",
+   "item": "pc-0203",
+   "filieres": [
+    "BCPST2:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-0636de7f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : option PC",
+   "question": "Quelle réaction de la propanone sur elle-même donne ce produit ?",
+   "choix": [
+    "L’acétalisation",
+    "L’estérification",
+    "La réaction de Diels-Alder",
+    "L’aldolisation"
+   ],
+   "solution": 3,
+   "image": "im-c6ac4c36",
+   "explication": "C’est un cétol, une β-hydroxycétone. Sa déshydratation donne une énone.",
+   "oralOk": true,
+   "variantes": [
+    "cétolisation"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Énolates, C-alkylation et aldolisation",
+   "programme": "BO n° 26 du 01/07/2021, ESRS2108111A, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/20/94/8/ensecsup111_annexes_1407948.pdf",
+   "item": "pc-0204",
+   "filieres": [
+    "BCPST2:2022-",
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-be13c8c2",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : option PC",
+   "question": "Quelle famille de composés, accepteurs de Michael, cette molécule représente-t-elle ?",
+   "choix": [
+    "Les énones",
+    "Les énols",
+    "Les acétals",
+    "Les diènes"
+   ],
+   "solution": 0,
+   "image": "im-8a65734f",
+   "explication": "La double liaison conjuguée rend électrophile le carbone situé en bout de chaîne.",
+   "oralOk": true,
+   "variantes": [
+    "α-énone",
+    "énone"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Addition de Michael",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/31/23/0/ensecsup703_annexes_1417230.pdf",
+   "item": "pc-0206",
+   "filieres": [
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-93642f8b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Prépa chimie : option PC",
+   "question": "Quel rôle joue cette molécule dans une réaction de Diels-Alder ?",
+   "choix": [
+    "Le diénophile",
+    "Le catalyseur",
+    "Le diène",
+    "Le solvant"
+   ],
+   "solution": 2,
+   "image": "im-41836aed",
+   "explication": "Le buta-1,3-diène doit adopter la conformation s-cis pour réagir.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Réaction de Diels-Alder",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/31/23/0/ensecsup703_annexes_1417230.pdf",
+   "item": "pc-0207",
+   "filieres": [
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-1a69e435",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : option PC",
+   "question": "Quel diénophile donne cette molécule avec le buta-1,3-diène ?",
+   "choix": [
+    "L’éthyne",
+    "Le propène",
+    "L’éthane",
+    "L’éthène"
+   ],
+   "solution": 3,
+   "image": "im-5b8c626d",
+   "explication": "Une cycloaddition [4+2] forme deux liaisons σ et une nouvelle double liaison.",
+   "oralOk": true,
+   "variantes": [
+    "éthylène"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie organique",
+   "notion": "Réaction de Diels-Alder",
+   "programme": "BO n° 31 du 26/08/2021, ESRS2111703A",
+   "source": "https://cache.media.education.gouv.fr/file/31/23/0/ensecsup703_annexes_1417230.pdf",
+   "item": "pc-0207",
+   "filieres": [
+    "PC:2022-"
+   ]
+  },
+  {
+   "id": "qp-im-685cd76a",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Prépa chimie : la matière",
+   "question": "Comment qualifie-t-on cette espèce, présente dans les savons ?",
+   "choix": [
+    "Amphiphile",
+    "Hydrophile",
+    "Apolaire",
+    "Chirale"
+   ],
+   "solution": 0,
+   "image": "im-5dc3767b",
+   "explication": "Sa tête chargée aime l’eau, sa longue chaîne la fuit : elle forme des micelles.",
+   "oralOk": true,
+   "variantes": [
+    "tensioactif"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:chimie",
+    "modifie": false
+   },
+   "classe": "prepa",
+   "matiere": "physique-chimie",
+   "chapitre": "Chimie : structure de la matière",
+   "notion": "Amphiphiles, micelles et émulsions",
+   "programme": "BO spécial n° 1 du 11/02/2021, ESRS2035780A, ESRS2108111A",
+   "source": "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/65/0/spe780_annexe_1373650.pdf",
+   "item": "pc-0149",
+   "filieres": [
+    "PCSI:2021-",
+    "BCPST1:2021-"
+   ]
+  },
+  {
+   "id": "qp-im-62f5ec78",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Maths de 3e : espace, données",
+   "question": "Les droites (MN) et (BC) sont parallèles. Quel théorème permet de calculer des longueurs ici ?",
+   "choix": [
+    "Le théorème de Thalès",
+    "Le théorème de Pythagore",
+    "La réciproque de Pythagore",
+    "La propriété de la médiatrice"
+   ],
+   "solution": 0,
+   "image": "im-c46bf463",
+   "explication": "Il donne l’égalité des rapports AM/AB, AN/AC et MN/BC.",
+   "oralOk": true,
+   "variantes": [
+    "Thalès"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Espace et géométrie",
+   "notion": "Théorème de Thalès et sa réciproque",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-4ec60f86",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Maths de 3e : espace, données",
+   "question": "Quel surnom donne-t-on à cette configuration de Thalès ?",
+   "choix": [
+    "L’escalier",
+    "Le cerf-volant",
+    "Le papillon",
+    "L’éventail"
+   ],
+   "solution": 2,
+   "image": "im-0f780999",
+   "explication": "Les points A, M, B et A, N, C sont alignés, avec A entre les deux parallèles.",
+   "oralOk": true,
+   "variantes": [
+    "sablier",
+    "nœud papillon"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Espace et géométrie",
+   "notion": "Théorème de Thalès et sa réciproque",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-51e158bc",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Maths de 3e : espace, données",
+   "question": "Pour l’angle marqué, quel rapport vaut côté bleu ÷ côté rouge ?",
+   "choix": [
+    "Le cosinus",
+    "Le sinus",
+    "La tangente",
+    "Le périmètre"
+   ],
+   "solution": 0,
+   "image": "im-1eb81e6e",
+   "explication": "Le côté bleu est adjacent à l’angle, le côté rouge est l’hypoténuse.",
+   "oralOk": true,
+   "variantes": [
+    "cos"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Espace et géométrie",
+   "notion": "Cosinus, sinus et tangente dans un triangle rectangle",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-89d76f16",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Maths de 3e : espace, données",
+   "question": "Pour l’angle marqué, quel rapport vaut côté bleu ÷ côté rouge ?",
+   "choix": [
+    "Le cosinus",
+    "Le sinus",
+    "La tangente",
+    "Le diamètre"
+   ],
+   "solution": 1,
+   "image": "im-5814d619",
+   "explication": "Le côté bleu est opposé à l’angle, le côté rouge est l’hypoténuse.",
+   "oralOk": true,
+   "variantes": [
+    "sin"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Espace et géométrie",
+   "notion": "Cosinus, sinus et tangente dans un triangle rectangle",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-3bd22f08",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Maths de 3e : espace, données",
+   "question": "Pour l’angle marqué, quel rapport vaut côté bleu ÷ côté rouge ?",
+   "choix": [
+    "Le sinus",
+    "Le cosinus",
+    "L’aire",
+    "La tangente"
+   ],
+   "solution": 3,
+   "image": "im-c18a9b22",
+   "explication": "Le côté bleu est opposé à l’angle, le côté rouge lui est adjacent.",
+   "oralOk": true,
+   "variantes": [
+    "tan"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Espace et géométrie",
+   "notion": "Cosinus, sinus et tangente dans un triangle rectangle",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-a4357f9f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Maths de 3e : nombres, calcul",
+   "question": "Quel type de fonction cette droite représente-t-elle, le plus précisément possible ?",
+   "choix": [
+    "Une fonction constante",
+    "Une fonction linéaire",
+    "Une fonction carré",
+    "Une fonction inverse"
+   ],
+   "solution": 1,
+   "image": "im-bc415875",
+   "explication": "Sa droite passe par l’origine : elle traduit une situation de proportionnalité.",
+   "oralOk": true,
+   "variantes": [
+    "linéaire"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Fonctions, données et probabilités",
+   "notion": "Fonctions linéaires et affines",
+   "programme": "Programme du cycle 4, BO n° 31 du 30/07/2020"
+  },
+  {
+   "id": "qp-im-cc84b04d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Maths de 3e : nombres, calcul",
+   "question": "Quelle est l’ordonnée à l’origine de cette droite ?",
+   "choix": [
+    "3",
+    "0",
+    "−1",
+    "4"
+   ],
+   "solution": 0,
+   "image": "im-c121e585",
+   "explication": "C’est l’ordonnée du point où la droite coupe l’axe vertical.",
+   "oralOk": true,
+   "variantes": [
+    "trois"
+   ],
+   "typeReponse": "nombre",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Fonctions, données et probabilités",
+   "notion": "Fonctions linéaires et affines",
+   "programme": "Programme du cycle 4, BO n° 31 du 30/07/2020"
+  },
+  {
+   "id": "qp-im-1a7d0436",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Maths de 3e : nombres, calcul",
+   "question": "Quel est le coefficient directeur de cette droite ?",
+   "choix": [
+    "1",
+    "−2",
+    "1/2",
+    "2"
+   ],
+   "solution": 3,
+   "image": "im-86467185",
+   "explication": "Quand on avance d’une unité vers la droite, on monte de deux unités.",
+   "oralOk": true,
+   "variantes": [
+    "deux"
+   ],
+   "typeReponse": "nombre",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Fonctions, données et probabilités",
+   "notion": "Fonctions linéaires et affines",
+   "programme": "Programme du cycle 4, BO n° 31 du 30/07/2020"
+  },
+  {
+   "id": "qp-im-8fa55759",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Maths de 3e : nombres, calcul",
+   "question": "D’après cette courbe, quelle est l’image de 2 par la fonction ?",
+   "choix": [
+    "4",
+    "2",
+    "0",
+    "1"
+   ],
+   "solution": 0,
+   "image": "im-6081a587",
+   "explication": "On part de 2 sur l’axe horizontal et on lit la hauteur du point de la courbe.",
+   "oralOk": true,
+   "variantes": [
+    "quatre"
+   ],
+   "typeReponse": "nombre",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Fonctions, données et probabilités",
+   "notion": "Image et antécédent",
+   "programme": "Programme du cycle 4, BO n° 31 du 30/07/2020"
+  },
+  {
+   "id": "qp-im-8b64d6bb",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Maths de 3e : nombres, calcul",
+   "question": "D’après cette courbe, combien 1 a-t-il d’antécédents entre −2 et 2 ?",
+   "choix": [
+    "Deux",
+    "Aucun",
+    "Un seul",
+    "Quatre"
+   ],
+   "solution": 0,
+   "image": "im-6081a587",
+   "explication": "Ce sont −1 et 1 : la droite horizontale de hauteur 1 coupe la courbe deux fois.",
+   "oralOk": true,
+   "variantes": [
+    "2"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Fonctions, données et probabilités",
+   "notion": "Image et antécédent",
+   "programme": "Programme du cycle 4, BO n° 31 du 30/07/2020"
+  },
+  {
+   "id": "qp-im-2f8ea415",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Maths de 3e : espace, données",
+   "question": "Quelle transformation de centre O fait passer de la figure bleue à la figure rouge ?",
+   "choix": [
+    "Une rotation",
+    "Une translation",
+    "Une symétrie axiale",
+    "Une homothétie"
+   ],
+   "solution": 0,
+   "image": "im-649ec323",
+   "explication": "La figure tourne autour de O sans changer de forme ni de taille.",
+   "oralOk": true,
+   "variantes": [
+    "rotation"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Espace et géométrie",
+   "notion": "Rotation",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-403df087",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Maths de 3e : espace, données",
+   "question": "Quelle transformation de centre O fait passer de la petite figure à la grande ?",
+   "choix": [
+    "Une rotation",
+    "Une homothétie",
+    "Une translation",
+    "Une symétrie centrale"
+   ],
+   "solution": 1,
+   "image": "im-3bc10d81",
+   "explication": "Son rapport est 2 : les longueurs doublent et l’aire est multipliée par 4.",
+   "oralOk": true,
+   "variantes": [
+    "agrandissement"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Espace et géométrie",
+   "notion": "Homothétie",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-8bf9cccf",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Maths de 3e : espace, données",
+   "question": "De quel solide cette formule donne-t-elle le volume ?",
+   "choix": [
+    "Le cône",
+    "Le cylindre",
+    "La boule",
+    "La pyramide"
+   ],
+   "solution": 2,
+   "image": "im-fba60599",
+   "explication": "Attention : r est le rayon, pas le diamètre.",
+   "oralOk": true,
+   "variantes": [
+    "sphère"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Grandeurs et mesures",
+   "notion": "Volume de la boule",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-922f71ae",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Maths de 3e : nombres, calcul",
+   "question": "Que fait-on quand on passe du membre de gauche à celui de droite ?",
+   "choix": [
+    "On développe",
+    "On simplifie une fraction",
+    "On factorise",
+    "On résout une équation"
+   ],
+   "solution": 2,
+   "image": "im-2acd933e",
+   "explication": "On transforme une différence de deux carrés en un produit.",
+   "oralOk": true,
+   "variantes": [
+    "factoriser",
+    "factorisation"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Nombres et calculs",
+   "notion": "Développer et factoriser, différence de deux carrés",
+   "programme": "Programme du cycle 4, BO n° 31 du 30/07/2020"
+  },
+  {
+   "id": "qp-im-77087ca8",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Maths de 3e : nombres, calcul",
+   "question": "Quelles sont les solutions de cette équation ?",
+   "choix": [
+    "−3 et 5",
+    "3 et 5",
+    "−3 et −5",
+    "3 et −5"
+   ],
+   "solution": 3,
+   "image": "im-4578ff57",
+   "explication": "Un produit est nul si et seulement si l’un de ses facteurs est nul.",
+   "oralOk": true,
+   "variantes": [
+    "-5 et 3"
+   ],
+   "typeReponse": "nombre",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Nombres et calculs",
+   "notion": "Équation produit nul",
+   "programme": "Programme du cycle 4, BO n° 31 du 30/07/2020"
+  },
+  {
+   "id": "qp-im-e8a96daf",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Maths de 3e : nombres, calcul",
+   "question": "Combien cette équation a-t-elle de solutions ?",
+   "choix": [
+    "Une seule",
+    "Aucune",
+    "Seize",
+    "Deux"
+   ],
+   "solution": 3,
+   "image": "im-9d2c5fd8",
+   "explication": "Ce sont 4 et −4, car (−4)² vaut aussi 16.",
+   "oralOk": true,
+   "variantes": [
+    "2"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Nombres et calculs",
+   "notion": "Racine carrée et équations x² = a",
+   "programme": "Programme du cycle 4, BO n° 31 du 30/07/2020"
+  },
+  {
+   "id": "qp-im-6d6210aa",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Maths de 3e : nombres, calcul",
+   "question": "Comment s’appelle cette écriture d’un nombre ?",
+   "choix": [
+    "L’écriture fractionnaire",
+    "L’écriture décimale",
+    "La forme irréductible",
+    "La notation scientifique"
+   ],
+   "solution": 3,
+   "image": "im-f1306bf2",
+   "explication": "Elle vaut 0,0045. Le premier facteur est toujours entre 1 inclus et 10 exclu.",
+   "oralOk": true,
+   "variantes": [
+    "écriture scientifique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Nombres et calculs",
+   "notion": "Puissances de 10 et notation scientifique",
+   "programme": "Programme du cycle 4, BO n° 31 du 30/07/2020"
+  },
+  {
+   "id": "qp-im-f2a353d9",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Maths de 3e : nombres, calcul",
+   "question": "À quoi ce nombre est-il égal ?",
+   "choix": [
+    "−8",
+    "1/8",
+    "−6",
+    "1/6"
+   ],
+   "solution": 1,
+   "image": "im-26c970e6",
+   "explication": "Un exposant négatif donne l’inverse : 1 divisé par 2 × 2 × 2.",
+   "oralOk": true,
+   "variantes": [
+    "0,125",
+    "un huitième"
+   ],
+   "typeReponse": "nombre",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "maths",
+   "chapitre": "Nombres et calculs",
+   "notion": "Puissances d’un nombre",
+   "programme": "Programme du cycle 4, BO n° 31 du 30/07/2020"
+  },
+  {
+   "id": "qp-im-cd80bce5",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Physique 3e : énergie, signaux",
+   "question": "Dans cette relation, en quelle unité s’exprime P ?",
+   "choix": [
+    "Le newton",
+    "Le kilogramme",
+    "Le joule",
+    "Le watt"
+   ],
+   "solution": 0,
+   "image": "im-88b32e98",
+   "explication": "P est le poids, une force ; m est la masse, en kilogrammes.",
+   "oralOk": true,
+   "variantes": [
+    "newtons",
+    "N"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "physique-chimie",
+   "chapitre": "Mouvements et interactions",
+   "notion": "Poids et masse, relation P = mg",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-3f1c1e80",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Physique 3e : énergie, signaux",
+   "question": "Si la vitesse double, par combien cette énergie est-elle multipliée ?",
+   "choix": [
+    "Par deux",
+    "Par huit",
+    "Par la moitié",
+    "Par quatre"
+   ],
+   "solution": 3,
+   "image": "im-99273e76",
+   "explication": "La vitesse est au carré : 2² = 4. L’énergie cinétique s’exprime en joules.",
+   "oralOk": true,
+   "variantes": [
+    "4"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "physique-chimie",
+   "chapitre": "L'énergie, ses transferts et ses conversions",
+   "notion": "Énergie cinétique, relation Ec = ½mv²",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-823a60c2",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Physique 3e : énergie, signaux",
+   "question": "Que calcule-t-on avec cette relation ?",
+   "choix": [
+    "Une puissance électrique",
+    "Une résistance",
+    "Un poids",
+    "Une énergie potentielle"
+   ],
+   "solution": 0,
+   "image": "im-cfa70930",
+   "explication": "U s’exprime en volts, I en ampères et P en watts.",
+   "oralOk": true,
+   "variantes": [
+    "puissance"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "physique-chimie",
+   "chapitre": "L'énergie, ses transferts et ses conversions",
+   "notion": "Puissance électrique, relation P = U.I",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-abc6516a",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Physique 3e : énergie, signaux",
+   "question": "Que calcule-t-on en multipliant ainsi une puissance par une durée ?",
+   "choix": [
+    "Une tension",
+    "Une vitesse",
+    "Une énergie",
+    "Une force"
+   ],
+   "solution": 2,
+   "image": "im-ca6031d6",
+   "explication": "En watts et en secondes, on obtient des joules ; en kilowatts et en heures, des kilowattheures.",
+   "oralOk": true,
+   "variantes": [
+    "énergie"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "physique-chimie",
+   "chapitre": "L'énergie, ses transferts et ses conversions",
+   "notion": "Relation entre puissance, énergie et durée",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-886d1441",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Physique 3e : énergie, signaux",
+   "question": "Si la distance d double, que devient cette force d’attraction ?",
+   "choix": [
+    "Elle est divisée par deux",
+    "Elle double",
+    "Elle ne change pas",
+    "Elle est divisée par quatre"
+   ],
+   "solution": 3,
+   "image": "im-5b9f9720",
+   "explication": "La distance est au carré, au dénominateur.",
+   "oralOk": true,
+   "variantes": [
+    "quatre fois plus faible",
+    "divisée par 4"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "physique-chimie",
+   "chapitre": "Mouvements et interactions",
+   "notion": "Gravitation universelle",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-1bbed04b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Physique-chimie 3e : matière",
+   "question": "Sur ce modèle d’atome, qu’y a-t-il au centre ?",
+   "choix": [
+    "Un électron",
+    "Une molécule",
+    "Un ion",
+    "Le noyau"
+   ],
+   "solution": 3,
+   "image": "im-bb376360",
+   "explication": "Il contient les protons et les neutrons, presque toute la masse de l’atome. Le schéma n’est pas à l’échelle.",
+   "oralOk": true,
+   "variantes": [
+    "noyau atomique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "physique-chimie",
+   "chapitre": "Organisation et transformations de la matière",
+   "notion": "Structure de l'atome : noyau, nucléons, électrons",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-fe651224",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Physique-chimie 3e : matière",
+   "question": "Sur ce modèle d’atome, quelle charge portent les particules bleues ?",
+   "choix": [
+    "Une charge positive",
+    "Aucune charge",
+    "Une charge qui change de signe",
+    "Une charge négative"
+   ],
+   "solution": 3,
+   "image": "im-bb376360",
+   "explication": "Ce sont des électrons. Le schéma n’est pas à l’échelle.",
+   "oralOk": true,
+   "variantes": [
+    "négative"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "physique-chimie",
+   "chapitre": "Organisation et transformations de la matière",
+   "notion": "Structure de l'atome : noyau, nucléons, électrons",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-c14d6816",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Physique 3e : énergie, signaux",
+   "question": "De quel type est ce signal, qui ne prend que deux valeurs ?",
+   "choix": [
+    "Analogique",
+    "Sonore",
+    "Numérique",
+    "Lumineux"
+   ],
+   "solution": 2,
+   "image": "im-1c045561",
+   "explication": "Un signal analogique, lui, varie de façon continue.",
+   "oralOk": true,
+   "variantes": [
+    "numérique",
+    "binaire"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "physique-chimie",
+   "chapitre": "Des signaux pour observer et communiquer",
+   "notion": "Signal analogique et signal numérique",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-529d9430",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Physique 3e : énergie, signaux",
+   "question": "De quel type est ce signal, qui varie de façon continue ?",
+   "choix": [
+    "Numérique",
+    "Binaire",
+    "Analogique",
+    "Constant"
+   ],
+   "solution": 2,
+   "image": "im-23f434ee",
+   "explication": "Un signal numérique, lui, ne prend qu’un nombre limité de valeurs.",
+   "oralOk": true,
+   "variantes": [
+    "analogique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "physique-chimie",
+   "chapitre": "Des signaux pour observer et communiquer",
+   "notion": "Signal analogique et signal numérique",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  },
+  {
+   "id": "qp-im-f87102bc",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Physique 3e : énergie, signaux",
+   "question": "Un micro enregistre ce son. Quelle est sa fréquence ?",
+   "choix": [
+    "2 Hz",
+    "500 Hz",
+    "50 Hz",
+    "2 000 Hz"
+   ],
+   "solution": 1,
+   "image": "im-f32a2716",
+   "explication": "Un motif dure 2 ms, soit 0,002 s : 1 ÷ 0,002 = 500.",
+   "oralOk": true,
+   "variantes": [
+    "500 hertz"
+   ],
+   "typeReponse": "nombre",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:3e",
+    "modifie": false
+   },
+   "classe": "3e",
+   "matiere": "physique-chimie",
+   "chapitre": "Des signaux pour observer et communiquer",
+   "notion": "Fréquence d'un son",
+   "programme": "BO n° 31 du 30/07/2020, cycle 4"
+  }
+ ]
+}

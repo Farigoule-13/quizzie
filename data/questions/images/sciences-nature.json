@@ -1,0 +1,4268 @@
+{
+ "format": "quiz-party/questions",
+ "formatVersion": 1,
+ "paquet": {
+  "id": "images-sciences-nature",
+  "nom": "Images · sciences",
+  "langue": "fr",
+  "version": "1.0.0",
+  "prive": false,
+  "licence": "CC-BY-SA-4.0",
+  "attribution": "Quiz Party, questions originales rédigées avec assistance IA, à relire. Crédits des images : data/images/CREDITS.md. https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "importeLe": "2026-12-25"
+ },
+ "questions": [
+  {
+   "id": "qp-im-4b1f33a1",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Orion",
+    "Le Scorpion",
+    "Pégase",
+    "Le Taureau"
+   ],
+   "solution": 0,
+   "image": "im-73b540bb",
+   "explication": "Trois étoiles alignées forment sa ceinture. Bételgeuse est rouge, Rigel est bleutée.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-389e9511",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "La Grande Ourse",
+    "La Petite Ourse",
+    "Le Lion",
+    "Le Dragon"
+   ],
+   "solution": 0,
+   "image": "im-5b67932b",
+   "explication": "Sept de ses étoiles dessinent la « Grande Casserole », qui aide à trouver l’étoile Polaire.",
+   "oralOk": true,
+   "variantes": [
+    "Grande Casserole"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-3d1fb267",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Céphée",
+    "Andromède",
+    "Cassiopée",
+    "La Lyre"
+   ],
+   "solution": 2,
+   "image": "im-8cd70a42",
+   "explication": "Elle dessine un W ou un M selon la saison. C’est une reine de la mythologie grecque.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0da68c4f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "La Croix du Sud",
+    "Le Cygne",
+    "La Balance",
+    "Le Triangle"
+   ],
+   "solution": 0,
+   "image": "im-bd93ec87",
+   "explication": "C’est la plus petite des 88 constellations. Elle figure sur le drapeau australien.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7770a5f7",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "La Grande Ourse",
+    "Le Petit Chien",
+    "Le Dauphin",
+    "La Petite Ourse"
+   ],
+   "solution": 3,
+   "image": "im-5e3135b1",
+   "explication": "L’étoile Polaire se trouve au bout de sa queue.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d259583a",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "L’Aigle",
+    "La Croix du Sud",
+    "Pégase",
+    "Le Cygne"
+   ],
+   "solution": 3,
+   "image": "im-00972c24",
+   "explication": "Son étoile principale, Deneb, est l’un des sommets du Triangle d’été.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-926bce1a",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Le Scorpion",
+    "Le Serpent",
+    "L’Hydre",
+    "Le Dragon"
+   ],
+   "solution": 0,
+   "image": "im-b6702fd7",
+   "explication": "Antarès, son étoile rouge, tire son nom de sa ressemblance avec Mars (Arès).",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-95b5c6b2",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Le Lion",
+    "Le Taureau",
+    "La Grande Ourse",
+    "Le Bélier"
+   ],
+   "solution": 0,
+   "image": "im-de27e4af",
+   "explication": "Son étoile la plus brillante s’appelle Régulus, « le petit roi ».",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-38d078ac",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Les Poissons",
+    "La Vierge",
+    "Les Gémeaux",
+    "Orion"
+   ],
+   "solution": 2,
+   "image": "im-3fc8328b",
+   "explication": "Ses deux étoiles brillantes portent les noms des jumeaux Castor et Pollux.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0b2ea6fa",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Le Taureau",
+    "Le Bélier",
+    "Le Capricorne",
+    "Le Lion"
+   ],
+   "solution": 0,
+   "image": "im-805b7617",
+   "explication": "Il abrite l’amas des Pléiades et l’étoile rouge Aldébaran.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f3b06871",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "La Lyre",
+    "L’Aigle",
+    "Le Dauphin",
+    "La Balance"
+   ],
+   "solution": 0,
+   "image": "im-ab68ea42",
+   "explication": "Véga, son étoile principale, est l’une des plus brillantes du ciel.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f5db954b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Andromède",
+    "Pégase",
+    "Le Centaure",
+    "Persée"
+   ],
+   "solution": 1,
+   "image": "im-6e0adb3d",
+   "explication": "Son corps est un grand carré, bien visible les soirs d’automne.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-34cf160b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Le Cygne",
+    "La Lyre",
+    "L’Aigle",
+    "Le Corbeau"
+   ],
+   "solution": 2,
+   "image": "im-479f8536",
+   "explication": "Son étoile Altaïr forme le Triangle d’été avec Véga et Deneb.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b72a0350",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Cassiopée",
+    "Andromède",
+    "Persée",
+    "La Vierge"
+   ],
+   "solution": 1,
+   "image": "im-58b6e22e",
+   "explication": "On y trouve la grande galaxie la plus proche de la nôtre, à 2,5 millions d’années-lumière.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-deaa55d2",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Le Capricorne",
+    "Le Centaure",
+    "Le Sagittaire",
+    "Le Scorpion"
+   ],
+   "solution": 2,
+   "image": "im-2f7d5131",
+   "explication": "Le centre de notre galaxie se trouve dans sa direction. Ses étoiles dessinent une théière.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e32289a7",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Hercule",
+    "La Couronne boréale",
+    "Ophiuchus",
+    "Le Bouvier"
+   ],
+   "solution": 3,
+   "image": "im-46602b13",
+   "explication": "En forme de cerf-volant, il contient Arcturus, l’étoile la plus brillante du ciel boréal.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f4367b64",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "Le Cocher",
+    "Céphée",
+    "Persée",
+    "Andromède"
+   ],
+   "solution": 2,
+   "image": "im-4143048d",
+   "explication": "Les étoiles filantes du mois d’août, les Perséides, semblent en venir.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f9f4646b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Constellations en images",
+   "question": "Quelle constellation reconnaissez-vous ?",
+   "choix": [
+    "La Flèche",
+    "Le Dauphin",
+    "Le Petit Cheval",
+    "La Lyre"
+   ],
+   "solution": 1,
+   "image": "im-dbfb59e7",
+   "explication": "Petite mais facile à voir, elle ressemble à un losange avec une queue.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:constellation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-21f037ca",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "Sans elle, pas de vie. Quelle est cette molécule ?",
+   "choix": [
+    "Le méthane",
+    "Le dioxygène",
+    "L’ammoniac",
+    "L’eau"
+   ],
+   "solution": 3,
+   "image": "im-534daf89",
+   "explication": "Elle est coudée, et non droite : c’est en partie ce qui en fait un si bon solvant.",
+   "oralOk": true,
+   "variantes": [
+    "H2O"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f10f6a6a",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "Elle fait pétiller les sodas et réchauffe la planète. Laquelle est-ce ?",
+   "choix": [
+    "Le dioxygène",
+    "L’hélium",
+    "Le méthane",
+    "Le dioxyde de carbone"
+   ],
+   "solution": 3,
+   "image": "im-0ed9aec4",
+   "explication": "Ses trois atomes sont alignés, avec le carbone au centre.",
+   "oralOk": true,
+   "variantes": [
+    "CO2",
+    "gaz carbonique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6960888f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "C’est le constituant principal du gaz naturel. Quelle est cette molécule ?",
+   "choix": [
+    "Le butane",
+    "L’ammoniac",
+    "Le dioxyde de carbone",
+    "Le méthane"
+   ],
+   "solution": 3,
+   "image": "im-4ccfd1f3",
+   "explication": "En réalité, ses quatre hydrogènes pointent vers les sommets d’un tétraèdre.",
+   "oralOk": true,
+   "variantes": [
+    "CH4"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a634c4bd",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "On la trouve dans le vin, la bière et les gels désinfectants. Laquelle est-ce ?",
+   "choix": [
+    "L’acétone",
+    "Le méthanol",
+    "L’éthanol",
+    "Le glycérol"
+   ],
+   "solution": 2,
+   "image": "im-ca7d221b",
+   "explication": "Le dessin ne montre que le squelette : chaque angle est un atome de carbone.",
+   "oralOk": true,
+   "variantes": [
+    "alcool",
+    "alcool éthylique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-363ad2ad",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "Elle donne son goût piquant au vinaigre. Quelle est cette molécule ?",
+   "choix": [
+    "L’acide citrique",
+    "L’acide acétique",
+    "L’acide lactique",
+    "L’acide formique"
+   ],
+   "solution": 1,
+   "image": "im-d6d6864e",
+   "explication": "Des bactéries la fabriquent à partir de l’alcool du vin.",
+   "oralOk": true,
+   "variantes": [
+    "acide éthanoïque"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f06ded45",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "On la trouve dans des dissolvants pour vernis à ongles. Laquelle est-ce ?",
+   "choix": [
+    "L’éthanol",
+    "Le chloroforme",
+    "L’acétone",
+    "L’ammoniac"
+   ],
+   "solution": 2,
+   "image": "im-b9227c82",
+   "explication": "Son nom officiel est propanone. Le corps en produit aussi un peu pendant le jeûne.",
+   "oralOk": true,
+   "variantes": [
+    "propanone"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-bf3aad15",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "Elle vous tient éveillé le matin. Quelle est cette molécule ?",
+   "choix": [
+    "La mélatonine",
+    "La nicotine",
+    "La vanilline",
+    "La caféine"
+   ],
+   "solution": 3,
+   "image": "im-0f2de23d",
+   "explication": "La théine du thé est exactement la même molécule.",
+   "oralOk": true,
+   "variantes": [
+    "théine"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-456d6238",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "Ce médicament a été mis au point chez Bayer en 1897. Quelle est cette molécule ?",
+   "choix": [
+    "La pénicilline",
+    "Le paracétamol",
+    "La morphine",
+    "L’aspirine"
+   ],
+   "solution": 3,
+   "image": "im-ee04d38b",
+   "explication": "Son ancêtre, la salicyline, vient de l’écorce de saule.",
+   "oralOk": true,
+   "variantes": [
+    "acide acétylsalicylique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-66ddf732",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "C’est le carburant de nos cellules, celui de la glycémie. Quelle est cette molécule ?",
+   "choix": [
+    "Le cholestérol",
+    "Le glucose",
+    "Le glycérol",
+    "L’urée"
+   ],
+   "solution": 1,
+   "image": "im-7142298b",
+   "explication": "Sa formule brute est C6H12O6, la même que celle du fructose.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-494ba415",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "Une prise de sang mesure souvent son taux. Quelle est cette molécule à quatre cycles ?",
+   "choix": [
+    "Le glucose",
+    "L’insuline",
+    "La vitamine C",
+    "Le cholestérol"
+   ],
+   "solution": 3,
+   "image": "im-0d4051fb",
+   "explication": "Le corps en a besoin pour ses membranes et pour fabriquer plusieurs hormones.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-fe194293",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "Elle parfume glaces et gâteaux. Quelle est cette molécule ?",
+   "choix": [
+    "La vanilline",
+    "Le menthol",
+    "La capsaïcine",
+    "Le limonène"
+   ],
+   "solution": 0,
+   "image": "im-8f9e595a",
+   "explication": "La vanille naturelle vient d’une orchidée, mais la vanilline est surtout synthétisée.",
+   "oralOk": true,
+   "variantes": [
+    "vanille"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-54f5bd51",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "C’est elle qui rend le tabac si addictif. Laquelle est-ce ?",
+   "choix": [
+    "La nicotine",
+    "La caféine",
+    "Le menthol",
+    "La dopamine"
+   ],
+   "solution": 0,
+   "image": "im-0c0d231a",
+   "explication": "Elle doit son nom à Jean Nicot, qui fit connaître le tabac à la cour de France.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f931ee37",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "C’est l’antidouleur le plus vendu en France. Quelle est cette molécule ?",
+   "choix": [
+    "L’aspirine",
+    "L’ibuprofène",
+    "La morphine",
+    "Le paracétamol"
+   ],
+   "solution": 3,
+   "image": "im-a7e0678b",
+   "explication": "Son nom vient de para-acétylaminophénol. En excès, il est dangereux pour le foie.",
+   "oralOk": true,
+   "variantes": [
+    "Doliprane"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d8e6fe09",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "Quel anti-inflammatoire reconnaissez-vous ?",
+   "choix": [
+    "L’aspirine",
+    "L’ibuprofène",
+    "Le paracétamol",
+    "La cortisone"
+   ],
+   "solution": 1,
+   "image": "im-aaf35cb9",
+   "explication": "Il a été mis au point au Royaume-Uni dans les années 1960.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ad3fb832",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Elle donne une sensation de froid sans refroidir. Quelle est cette molécule ?",
+   "choix": [
+    "Le camphre",
+    "La vanilline",
+    "La capsaïcine",
+    "Le menthol"
+   ],
+   "solution": 3,
+   "image": "im-c6aeff3c",
+   "explication": "Elle active les mêmes capteurs nerveux que le froid.",
+   "oralOk": true,
+   "variantes": [
+    "menthe"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-97cd067e",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Elle fait brûler le piment. Quelle est cette molécule ?",
+   "choix": [
+    "Le menthol",
+    "La vanilline",
+    "La capsaïcine",
+    "La pipérine"
+   ],
+   "solution": 2,
+   "image": "im-f63b0eb7",
+   "explication": "L’échelle de Scoville mesure sa teneur. Le lait la calme mieux que l’eau.",
+   "oralOk": true,
+   "variantes": [
+    "piment"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-719f5d51",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "Cousine de la caféine, elle est toxique pour les chiens. Quelle est cette molécule du cacao ?",
+   "choix": [
+    "La théobromine",
+    "La nicotine",
+    "La vanilline",
+    "La tyramine"
+   ],
+   "solution": 0,
+   "image": "im-f044c6ef",
+   "explication": "Son nom vient du cacaoyer, Theobroma : « nourriture des dieux ».",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-efee4af4",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Quelle épice doit son odeur à cette molécule ?",
+   "choix": [
+    "Le clou de girofle",
+    "Le cumin",
+    "Le safran",
+    "La cannelle"
+   ],
+   "solution": 3,
+   "image": "im-dbd1ba67",
+   "explication": "Elle s’appelle cinnamaldéhyde. On reconnaît un cycle benzénique et un aldéhyde.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8c559efe",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "Quelle épice, à l’odeur de dentiste, doit son arôme à cette molécule ?",
+   "choix": [
+    "Le clou de girofle",
+    "La cannelle",
+    "Le gingembre",
+    "Le poivre"
+   ],
+   "solution": 0,
+   "image": "im-ab1ae72e",
+   "explication": "Elle s’appelle eugénol. Les dentistes l’utilisent pour calmer et désinfecter.",
+   "oralOk": true,
+   "variantes": [
+    "girofle"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-eaecbc39",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Elle rend les citrons acides. Quelle est cette molécule ?",
+   "choix": [
+    "L’acide lactique",
+    "L’acide acétique",
+    "L’acide formique",
+    "L’acide citrique"
+   ],
+   "solution": 3,
+   "image": "im-8c79a367",
+   "explication": "Elle porte trois fonctions acide. Sur les étiquettes, c’est l’additif E330.",
+   "oralOk": true,
+   "variantes": [
+    "E330"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1cae01a6",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Son absence provoquait le scorbut chez les marins. Quelle est cette molécule ?",
+   "choix": [
+    "La vitamine D",
+    "Le glucose",
+    "La vitamine A",
+    "La vitamine C"
+   ],
+   "solution": 3,
+   "image": "im-9970964a",
+   "explication": "Le mot ascorbique signifie « contre le scorbut ».",
+   "oralOk": true,
+   "variantes": [
+    "acide ascorbique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-074b2d7a",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Elle apparaît quand le lait devient yaourt. Quelle est cette molécule ?",
+   "choix": [
+    "L’acide lactique",
+    "L’acide citrique",
+    "L’acide acétique",
+    "Le lactose"
+   ],
+   "solution": 0,
+   "image": "im-625d9ce3",
+   "explication": "Des bactéries la produisent à partir du sucre du lait.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0ad9d612",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Certaines fourmis la projettent pour se défendre. Quelle est cette molécule ?",
+   "choix": [
+    "L’acide formique",
+    "L’acide acétique",
+    "L’acide lactique",
+    "L’ammoniac"
+   ],
+   "solution": 0,
+   "image": "im-152aa3ce",
+   "explication": "Son nom vient du latin formica, la fourmi. C’est le plus simple des acides carboxyliques.",
+   "oralOk": true,
+   "variantes": [
+    "acide méthanoïque"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a786908d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Notre corps l’élimine dans l’urine. Quelle est cette molécule ?",
+   "choix": [
+    "L’urée",
+    "Le glucose",
+    "Le glycérol",
+    "L’adrénaline"
+   ],
+   "solution": 0,
+   "image": "im-cfd81b13",
+   "explication": "En 1828, Friedrich Wöhler l’a obtenue en laboratoire, sans l’aide d’un être vivant.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e5916d6f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Le cœur s’emballe, les mains tremblent. Quelle est cette hormone ?",
+   "choix": [
+    "La mélatonine",
+    "La testostérone",
+    "L’adrénaline",
+    "L’insuline"
+   ],
+   "solution": 2,
+   "image": "im-f73bb262",
+   "explication": "Elle est sécrétée par les glandes surrénales en cas de danger ou d’émotion forte.",
+   "oralOk": true,
+   "variantes": [
+    "épinéphrine"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8ea50732",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Quel messager du cerveau, lié à la motivation, reconnaissez-vous ?",
+   "choix": [
+    "La dopamine",
+    "L’histamine",
+    "La mélatonine",
+    "La cortisone"
+   ],
+   "solution": 0,
+   "image": "im-c616791c",
+   "explication": "Elle ne diffère de l’adrénaline que par quelques atomes.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a699cafe",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Des antidépresseurs agissent sur elle. Quelle est cette molécule ?",
+   "choix": [
+    "La caféine",
+    "L’histamine",
+    "La testostérone",
+    "La sérotonine"
+   ],
+   "solution": 3,
+   "image": "im-7ae760fc",
+   "explication": "Environ 90 % de celle du corps se trouve dans l’intestin.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b6beb3a2",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "La nuit tombe, le corps en produit. Quelle est cette hormone ?",
+   "choix": [
+    "La mélatonine",
+    "L’adrénaline",
+    "La testostérone",
+    "La dopamine"
+   ],
+   "solution": 0,
+   "image": "im-930794f9",
+   "explication": "La lumière du soir, celle des écrans comprise, freine sa production.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-91902a59",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "Elle provoque les éternuements et les démangeaisons d’allergie. Quelle est cette molécule ?",
+   "choix": [
+    "La dopamine",
+    "L’histamine",
+    "La sérotonine",
+    "L’adrénaline"
+   ],
+   "solution": 1,
+   "image": "im-0500ae12",
+   "explication": "Les médicaments contre les allergies bloquent ses récepteurs.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4a6c5bcb",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Quelle hormone, plus abondante chez les hommes, reconnaissez-vous ?",
+   "choix": [
+    "L’insuline",
+    "La mélatonine",
+    "La testostérone",
+    "L’adrénaline"
+   ],
+   "solution": 2,
+   "image": "im-589d11ac",
+   "explication": "C’est un stéroïde : le corps la fabrique à partir du cholestérol.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-86a4922f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Kekulé aurait rêvé d’un serpent qui se mord la queue. Quelle est cette molécule ?",
+   "choix": [
+    "Le cyclohexane",
+    "Le benzène",
+    "Le glucose",
+    "Le toluène"
+   ],
+   "solution": 1,
+   "image": "im-183f2034",
+   "explication": "Les six liaisons sont en fait identiques, à mi-chemin entre simples et doubles.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ef325aad",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "On en faisait autrefois des boules antimites. Quelle est cette molécule ?",
+   "choix": [
+    "Le benzène",
+    "Le camphre",
+    "Le naphtalène",
+    "Le styrène"
+   ],
+   "solution": 2,
+   "image": "im-b6eab33a",
+   "explication": "Le produit vendu s’appelait naphtaline. Il est aujourd’hui interdit en France pour cet usage.",
+   "oralOk": true,
+   "variantes": [
+    "naphtaline"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8c788d24",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Molécules en images",
+   "question": "On l’achète en bouteille pour la cuisinière ou le barbecue. Quelle est cette molécule ?",
+   "choix": [
+    "Le méthane",
+    "Le butane",
+    "L’éthanol",
+    "L’hélium"
+   ],
+   "solution": 1,
+   "image": "im-0f99f0ac",
+   "explication": "Quatre carbones. Il ne se vaporise plus vers 0 °C, contrairement au propane.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-9cd65000",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Elle parfume l’écorce des oranges. Quelle est cette molécule ?",
+   "choix": [
+    "Le menthol",
+    "Le limonène",
+    "La vanilline",
+    "Le camphre"
+   ],
+   "solution": 1,
+   "image": "im-6dac9f63",
+   "explication": "On en tire des nettoyants et des dissolvants d’origine végétale.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-da9dd053",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "Quel anesthésique du XIXe siècle, cliché des enlèvements au cinéma, reconnaissez-vous ?",
+   "choix": [
+    "Le chloroforme",
+    "L’éther",
+    "Le protoxyde d’azote",
+    "L’acétone"
+   ],
+   "solution": 0,
+   "image": "im-c3cfc805",
+   "explication": "La reine Victoria en a respiré lors d’un accouchement, en 1853.",
+   "oralOk": true,
+   "variantes": [
+    "trichlorométhane"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-39a58dd6",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "On la trouve dans les savons et les sirops. Quelle est cette molécule aux trois groupes OH ?",
+   "choix": [
+    "L’éthanol",
+    "Le glucose",
+    "L’éthylène glycol",
+    "Le glycérol"
+   ],
+   "solution": 3,
+   "image": "im-672a602c",
+   "explication": "Elle est aussi appelée glycérine. Les graisses en contiennent le squelette.",
+   "oralOk": true,
+   "variantes": [
+    "glycérine"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a952d430",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "C’est le colorant historique des jeans. Quelle est cette molécule ?",
+   "choix": [
+    "Le carmin",
+    "La chlorophylle",
+    "Le curcuma",
+    "L’indigo"
+   ],
+   "solution": 3,
+   "image": "im-0bac124c",
+   "explication": "Elle se fixe surtout en surface du fil, d’où le délavage des jeans.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-bb598de6",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Quel pigment orangé, à la longue chaîne symétrique, reconnaissez-vous ?",
+   "choix": [
+    "La chlorophylle",
+    "L’indigo",
+    "Le bêta-carotène",
+    "Le cholestérol"
+   ],
+   "solution": 2,
+   "image": "im-13faaaf8",
+   "explication": "Il colore les carottes. Le corps le coupe en deux pour faire de la vitamine A.",
+   "oralOk": true,
+   "variantes": [
+    "carotène"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-9fafbc60",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "Elle sucre des sodas « zéro ». Quelle est cette molécule ?",
+   "choix": [
+    "Le saccharose",
+    "Le glucose",
+    "La vanilline",
+    "L’aspartame"
+   ],
+   "solution": 3,
+   "image": "im-a784e4e2",
+   "explication": "Découverte par hasard en 1965, elle sucre environ 200 fois plus que le sucre.",
+   "oralOk": true,
+   "variantes": [
+    "E951"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0bbc0d90",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "Un de ses sels donne le goût umami. Quelle est cette molécule ?",
+   "choix": [
+    "L’acide glutamique",
+    "L’acide citrique",
+    "L’acide lactique",
+    "L’acide ascorbique"
+   ],
+   "solution": 0,
+   "image": "im-c99e2a22",
+   "explication": "Kikunae Ikeda l’a isolée d’un bouillon d’algue en 1908.",
+   "oralOk": true,
+   "variantes": [
+    "glutamate"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-99816f08",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "En l’enchaînant des milliers de fois, on obtient un plastique d’emballage. Quelle est cette molécule ?",
+   "choix": [
+    "Le toluène",
+    "Le benzène",
+    "Le styrène",
+    "Le phénol"
+   ],
+   "solution": 2,
+   "image": "im-3bebc5d1",
+   "explication": "Le polystyrène en vient, y compris sa version expansée, blanche et légère.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-9e6ea810",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Molécules en images",
+   "question": "Huit atomes de carbone et des angles droits partout : comment s’appelle cette molécule ?",
+   "choix": [
+    "Le prismane",
+    "Le cubane",
+    "L’octane",
+    "Le basketane"
+   ],
+   "solution": 1,
+   "image": "im-6af5833d",
+   "explication": "Philip Eaton et Thomas Cole l’ont synthétisée en 1964, alors qu’on la croyait trop instable.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-20a68f59",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Molécules en images",
+   "question": "Contre le paludisme, et dans les sodas amers. Quelle est cette molécule ?",
+   "choix": [
+    "La morphine",
+    "La caféine",
+    "La quinine",
+    "La pénicilline"
+   ],
+   "solution": 2,
+   "image": "im-3ef45051",
+   "explication": "Extraite de l’écorce de quinquina, elle brille en bleu sous une lampe à ultraviolets.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:molecule",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-df1d8a54",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Comment s’appelle cet objet de bureau ?",
+   "choix": [
+    "Le pendule de Newton",
+    "Le pendule de Foucault",
+    "Le métronome",
+    "Le gyroscope"
+   ],
+   "solution": 0,
+   "image": "im-cd612f96",
+   "explication": "Il montre la conservation de la quantité de mouvement et de l’énergie.",
+   "oralOk": true,
+   "variantes": [
+    "berceau de Newton"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-9589f8e6",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Pendant que la grande roue fait un tour, combien la petite en fait-elle ?",
+   "choix": [
+    "Un",
+    "Deux",
+    "Trois",
+    "Un demi"
+   ],
+   "solution": 1,
+   "image": "im-7175d60d",
+   "explication": "La grande a deux fois plus de dents : 24 contre 12. La petite tourne aussi en sens inverse.",
+   "oralOk": true,
+   "variantes": [
+    "2"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c9ea6320",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quelle forme a la trajectoire de cette planète ?",
+   "choix": [
+    "Un cercle",
+    "Une parabole",
+    "Une ellipse",
+    "Une spirale"
+   ],
+   "solution": 2,
+   "image": "im-93581fa6",
+   "explication": "Kepler l’a établi en 1609. La planète va plus vite quand elle est près de son étoile.",
+   "oralOk": true,
+   "variantes": [
+    "ovale"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-25648d53",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Ce phénomène change le son d’une ambulance qui passe. Comment s’appelle-t-il ?",
+   "choix": [
+    "L’effet Doppler",
+    "L’effet Larsen",
+    "L’écho",
+    "La résonance"
+   ],
+   "solution": 0,
+   "image": "im-349c3fcb",
+   "explication": "Les ondes se resserrent à l’avant, d’où un son plus aigu quand la source approche.",
+   "oralOk": true,
+   "variantes": [
+    "Doppler"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5f40c755",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Sciences en mouvement",
+   "question": "La Lune traverse l’ombre de la Terre. Comment s’appelle ce phénomène ?",
+   "choix": [
+    "Une éclipse de Lune",
+    "Une éclipse de Soleil",
+    "Une nouvelle Lune",
+    "Un transit"
+   ],
+   "solution": 0,
+   "image": "im-9a573cc7",
+   "explication": "La Lune prend souvent une teinte rouge, éclairée par la lumière que dévie l’atmosphère.",
+   "oralOk": true,
+   "variantes": [
+    "éclipse lunaire"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-404414a9",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Cette corde vibre sur place. Quel type d’onde est-ce ?",
+   "choix": [
+    "Une onde de choc",
+    "Une onde progressive",
+    "Une onde stationnaire",
+    "Une onde radio"
+   ],
+   "solution": 2,
+   "image": "im-e6e6f46e",
+   "explication": "Les points immobiles s’appellent des nœuds. Une corde de guitare vibre ainsi.",
+   "oralOk": true,
+   "variantes": [
+    "stationnaire"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-23155013",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quel mécanisme transforme ici une rotation en va-et-vient ?",
+   "choix": [
+    "La vis sans fin",
+    "Le différentiel",
+    "Le système bielle-manivelle",
+    "La poulie"
+   ],
+   "solution": 2,
+   "image": "im-aeff6660",
+   "explication": "Dans un moteur de voiture, il fonctionne dans l’autre sens : le piston fait tourner l’arbre.",
+   "oralOk": true,
+   "variantes": [
+    "bielle-manivelle",
+    "bielle"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c3e7fe8d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Une poussière s’agite sous le choc des molécules. Comment s’appelle ce phénomène ?",
+   "choix": [
+    "Le mouvement brownien",
+    "La convection",
+    "L’effet tunnel",
+    "L’osmose"
+   ],
+   "solution": 0,
+   "image": "im-6c362952",
+   "explication": "Einstein l’a expliqué en 1905, ce qui a aidé à prouver l’existence des atomes.",
+   "oralOk": true,
+   "variantes": [
+    "brownien"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-9f429708",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Les grandes barres remontent peu à peu. Quel algorithme de tri est-ce ?",
+   "choix": [
+    "Le tri rapide",
+    "Le tri à bulles",
+    "Le tri fusion",
+    "Le tri par tas"
+   ],
+   "solution": 1,
+   "image": "im-92ef95d8",
+   "explication": "Il compare des voisins et les échange. Simple, mais très lent sur de longues listes.",
+   "oralOk": true,
+   "variantes": [
+    "bulles"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-02ec6ca9",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quelle courbe trace ce point d’une roue qui roule ?",
+   "choix": [
+    "Une sinusoïde",
+    "Une chaînette",
+    "Une parabole",
+    "Une cycloïde"
+   ],
+   "solution": 3,
+   "image": "im-851d61d6",
+   "explication": "Retournée, c’est la courbe de descente la plus rapide entre deux points.",
+   "oralOk": true,
+   "variantes": [
+    "cycloïde"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-9bf0b979",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Son mouvement est chaotique. Comment s’appelle ce dispositif ?",
+   "choix": [
+    "Le pendule de Foucault",
+    "Le pendule double",
+    "Le gyroscope",
+    "Le trébuchet"
+   ],
+   "solution": 1,
+   "image": "im-957f8b72",
+   "explication": "Un écart infime au départ suffit à changer complètement la suite du mouvement.",
+   "oralOk": true,
+   "variantes": [
+    "double pendule"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c5acaefd",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Deux oscillations combinées dessinent cette figure. Quel nom porte-t-elle ?",
+   "choix": [
+    "Une courbe de Bézier",
+    "Une courbe de Gauss",
+    "Une spirale d’Archimède",
+    "Une courbe de Lissajous"
+   ],
+   "solution": 3,
+   "image": "im-bc3d4944",
+   "explication": "Jules Lissajous les produisait au XIXe siècle avec des miroirs et des diapasons.",
+   "oralOk": true,
+   "variantes": [
+    "Lissajous"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-97a770b6",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel savant est à l’origine de cette équation ?",
+   "choix": [
+    "Albert Einstein",
+    "Isaac Newton",
+    "Marie Curie",
+    "Galilée"
+   ],
+   "solution": 0,
+   "image": "im-0e839878",
+   "explication": "En 1905, il montre ainsi qu’une masse au repos équivaut à une énergie considérable.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8d3d2720",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel théorème reconnaissez-vous ?",
+   "choix": [
+    "Le théorème de Thalès",
+    "Le théorème de Fermat",
+    "Le théorème de Pythagore",
+    "Le théorème de Bézout"
+   ],
+   "solution": 2,
+   "image": "im-469a4f87",
+   "explication": "Il relie les trois côtés d’un triangle rectangle ; c est l’hypoténuse.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a7be2bc0",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Équations célèbres",
+   "question": "Que permet de calculer cette formule ?",
+   "choix": [
+    "L’aire d’un disque",
+    "Le périmètre d’un cercle",
+    "Le volume d’une boule",
+    "L’aire d’une sphère"
+   ],
+   "solution": 0,
+   "image": "im-bfe971fd",
+   "explication": "Doubler le rayon multiplie l’aire par quatre : une pizza de 40 cm en vaut quatre de 20 cm.",
+   "oralOk": true,
+   "variantes": [
+    "surface d’un disque",
+    "aire d’un cercle"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2ff261ba",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Équations célèbres",
+   "question": "Que permet de calculer cette formule ?",
+   "choix": [
+    "L’aire d’un disque",
+    "Le volume d’un cylindre",
+    "Le périmètre d’un cercle",
+    "L’aire d’une sphère"
+   ],
+   "solution": 2,
+   "image": "im-82fe07e5",
+   "explication": "Dès l’Antiquité, Ératosthène a estimé le tour de la Terre en comparant des ombres.",
+   "oralOk": true,
+   "variantes": [
+    "circonférence"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-21a73d69",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Équations célèbres",
+   "question": "Quelle loi de l’électricité reconnaissez-vous ?",
+   "choix": [
+    "La loi d’Ohm",
+    "La loi de Coulomb",
+    "La loi des nœuds",
+    "La loi de Joule"
+   ],
+   "solution": 0,
+   "image": "im-ea11cebd",
+   "explication": "Elle porte le nom du physicien allemand Georg Ohm, comme l’unité de résistance.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-72e06110",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Équations célèbres",
+   "question": "Que calcule-t-on avec cette relation, où m est une masse ?",
+   "choix": [
+    "Le poids",
+    "La pression",
+    "La puissance",
+    "La vitesse"
+   ],
+   "solution": 0,
+   "image": "im-88b32e98",
+   "explication": "Le poids est une force, en newtons. Sur la Lune, il est environ six fois plus faible.",
+   "oralOk": true,
+   "variantes": [
+    "poids d’un objet"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-06c6aa16",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Équations célèbres",
+   "question": "Que calcule-t-on en divisant ainsi une distance par une durée ?",
+   "choix": [
+    "Une accélération",
+    "Une force",
+    "Une vitesse moyenne",
+    "Une énergie"
+   ],
+   "solution": 2,
+   "image": "im-9bda86d9",
+   "explication": "Un radar tronçon applique cette formule entre deux points de la route.",
+   "oralOk": true,
+   "variantes": [
+    "vitesse"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-13f17fb5",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Équations célèbres",
+   "question": "De quelle figure obtient-on ainsi l’aire ?",
+   "choix": [
+    "Le triangle",
+    "Le losange",
+    "Le trapèze",
+    "Le disque"
+   ],
+   "solution": 0,
+   "image": "im-961c9bb4",
+   "explication": "Un triangle occupe la moitié du rectangle de même base et de même hauteur.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8d260c04",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel phénomène du vivant résume cette équation ?",
+   "choix": [
+    "La photosynthèse",
+    "La digestion",
+    "La fermentation",
+    "La respiration"
+   ],
+   "solution": 0,
+   "image": "im-eb50add8",
+   "explication": "Grâce à la lumière, les plantes fabriquent du glucose et rejettent du dioxygène.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-93844d4c",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Équations célèbres",
+   "question": "Quelle grandeur, en kilogrammes par mètre cube, calcule-t-on ainsi ?",
+   "choix": [
+    "La vitesse",
+    "La concentration",
+    "La pression",
+    "La masse volumique"
+   ],
+   "solution": 3,
+   "image": "im-fcdc43b7",
+   "explication": "Celle de l’eau liquide vaut environ 1 kilogramme par litre.",
+   "oralOk": true,
+   "variantes": [
+    "densité"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-54e621d7",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel mathématicien suisse a donné son nom à cette identité ?",
+   "choix": [
+    "Jacques Bernoulli",
+    "Gabriel Cramer",
+    "Leonhard Euler",
+    "Jean-Robert Argand"
+   ],
+   "solution": 2,
+   "image": "im-21e259ff",
+   "explication": "Elle réunit cinq nombres essentiels : 0, 1, e, i et pi.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-eaff7bdf",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "Quelle loi reconnaissez-vous ?",
+   "choix": [
+    "La loi de Coulomb",
+    "La gravitation universelle",
+    "La poussée d’Archimède",
+    "La loi de Hooke"
+   ],
+   "solution": 1,
+   "image": "im-9c2392c6",
+   "explication": "Newton l’a publiée en 1687 : deux corps s’attirent, quatre fois moins fort à distance double.",
+   "oralOk": true,
+   "variantes": [
+    "loi de la gravitation",
+    "attraction universelle"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0b3a60f8",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "À quel savant doit-on cette loi du mouvement ?",
+   "choix": [
+    "Isaac Newton",
+    "Johannes Kepler",
+    "Blaise Pascal",
+    "Galilée"
+   ],
+   "solution": 0,
+   "image": "im-54596950",
+   "explication": "Une force modifie la vitesse d’un corps, d’autant moins qu’il est lourd.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-3c10eb27",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "Quelle loi relie ainsi pression, volume et température ?",
+   "choix": [
+    "La loi de Pascal",
+    "La loi des gaz parfaits",
+    "La loi de Dalton",
+    "Le principe d’Archimède"
+   ],
+   "solution": 1,
+   "image": "im-bd29e569",
+   "explication": "Elle décrit bien les gaz réels tant que la pression reste modérée.",
+   "oralOk": true,
+   "variantes": [
+    "équation d’état des gaz parfaits"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-59694a0e",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "Quelle énergie calcule-t-on ainsi ?",
+   "choix": [
+    "L’énergie potentielle",
+    "L’énergie cinétique",
+    "L’énergie thermique",
+    "L’énergie nucléaire"
+   ],
+   "solution": 1,
+   "image": "im-e05ffb2c",
+   "explication": "Rouler deux fois plus vite multiplie cette énergie par quatre, d’où des freinages plus longs.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-796ee0ff",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "De quel type d’équation cette formule donne-t-elle les solutions ?",
+   "choix": [
+    "Une équation du premier degré",
+    "Une équation du second degré",
+    "Une équation différentielle",
+    "Un système linéaire"
+   ],
+   "solution": 1,
+   "image": "im-5af4a694",
+   "explication": "La quantité sous la racine s’appelle le discriminant.",
+   "oralOk": true,
+   "variantes": [
+    "équation du deuxième degré",
+    "équation quadratique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-0fd36ef8",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "Que permet de calculer cette formule ?",
+   "choix": [
+    "Le volume d’une boule",
+    "L’aire d’une sphère",
+    "Le volume d’un cône",
+    "L’aire d’un disque"
+   ],
+   "solution": 0,
+   "image": "im-63aff2b5",
+   "explication": "Archimède l’avait démontrée : c’est les deux tiers du cylindre qui entoure la boule.",
+   "oralOk": true,
+   "variantes": [
+    "volume d’une sphère"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-4c98df40",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "Qui a affirmé au XVIIe siècle que cette équation n’a pas de solution entière non nulle ?",
+   "choix": [
+    "Pierre de Fermat",
+    "René Descartes",
+    "Blaise Pascal",
+    "Marin Mersenne"
+   ],
+   "solution": 0,
+   "image": "im-3fb05b94",
+   "explication": "La preuve a attendu plus de 350 ans : Andrew Wiles l’a publiée en 1995.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-54bb22fe",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "Quelle suite de nombres peut-on fabriquer avec cette règle, en partant de 1 et 1 ?",
+   "choix": [
+    "La suite de Syracuse",
+    "Les nombres premiers",
+    "Les carrés parfaits",
+    "La suite de Fibonacci"
+   ],
+   "solution": 3,
+   "image": "im-c8bb43e7",
+   "explication": "Elle commence par 1, 1, 2, 3, 5, 8, 13. Fibonacci l’illustrait avec des lapins.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7bdd5d42",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel nombre célèbre s’écrit ainsi ?",
+   "choix": [
+    "Le nombre pi",
+    "Le nombre e",
+    "La racine de 2",
+    "Le nombre d’or"
+   ],
+   "solution": 3,
+   "image": "im-8936f0a1",
+   "explication": "Il vaut environ 1,618 et se note avec la lettre grecque phi.",
+   "oralOk": true,
+   "variantes": [
+    "phi"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-da9f134f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "Quelle transformation, utile aux vignerons, cette équation décrit-elle ?",
+   "choix": [
+    "La fermentation alcoolique",
+    "La distillation",
+    "La photosynthèse",
+    "La combustion"
+   ],
+   "solution": 0,
+   "image": "im-69a25287",
+   "explication": "Des levures transforment le sucre en alcool et en gaz carbonique.",
+   "oralOk": true,
+   "variantes": [
+    "fermentation"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-872795ab",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel phénomène de la lumière cette loi décrit-elle ?",
+   "choix": [
+    "La réfraction",
+    "La diffraction",
+    "La dispersion",
+    "L’interférence"
+   ],
+   "solution": 0,
+   "image": "im-c60412bc",
+   "explication": "C’est elle qui fait paraître brisée une paille plongée dans un verre d’eau.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-778fe8b6",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel physicien autrichien a donné son nom à cette équation ?",
+   "choix": [
+    "Erwin Schrödinger",
+    "Wolfgang Pauli",
+    "Ludwig Boltzmann",
+    "Ernst Mach"
+   ],
+   "solution": 0,
+   "image": "im-d2bcf5e7",
+   "explication": "Publiée en 1926, elle décrit l’évolution d’une particule quantique.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c039b1a3",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "Sur la tombe de quel physicien cette formule est-elle gravée, à Vienne ?",
+   "choix": [
+    "Ludwig Boltzmann",
+    "Max Planck",
+    "Erwin Schrödinger",
+    "Christian Doppler"
+   ],
+   "solution": 0,
+   "image": "im-2654ac9c",
+   "explication": "Elle relie l’entropie S au nombre W de configurations microscopiques.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c7b87e94",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "De quoi cette relation donne-t-elle l’énergie ?",
+   "choix": [
+    "D’un proton",
+    "D’un photon",
+    "D’un ressort",
+    "D’un séisme"
+   ],
+   "solution": 1,
+   "image": "im-57b7f63d",
+   "explication": "Plus la fréquence est élevée, plus le grain de lumière est énergétique.",
+   "oralOk": true,
+   "variantes": [
+    "photon",
+    "grain de lumière",
+    "quantum de lumière"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-8490e198",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "Quelle théorie cette équation résume-t-elle ?",
+   "choix": [
+    "La relativité restreinte",
+    "La relativité générale",
+    "La mécanique quantique",
+    "La théorie des cordes"
+   ],
+   "solution": 1,
+   "image": "im-a79d482c",
+   "explication": "À gauche, la géométrie de l’espace-temps ; à droite, la matière et l’énergie. Einstein, 1915.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-860608fe",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel mathématicien a donné son nom à cette fonction ?",
+   "choix": [
+    "Bernhard Riemann",
+    "Carl Friedrich Gauss",
+    "David Hilbert",
+    "Georg Cantor"
+   ],
+   "solution": 0,
+   "image": "im-c1829648",
+   "explication": "Son hypothèse de 1859 sur les zéros de cette fonction est mise à prix un million de dollars.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ecf0f458",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel principe reconnaissez-vous ?",
+   "choix": [
+    "Le principe d’exclusion",
+    "Le principe d’incertitude",
+    "Le principe d’inertie",
+    "Le principe d’équivalence"
+   ],
+   "solution": 1,
+   "image": "im-4c5f0e61",
+   "explication": "Heisenberg l’a énoncé en 1927 : on ne peut connaître à la fois position et vitesse avec précision.",
+   "oralOk": true,
+   "variantes": [
+    "principe de Heisenberg",
+    "principe d’indétermination"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-a4ca2d1c",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel astronome a découvert la loi que traduit cette relation ?",
+   "choix": [
+    "Nicolas Copernic",
+    "Johannes Kepler",
+    "Tycho Brahe",
+    "Edmond Halley"
+   ],
+   "solution": 1,
+   "image": "im-a277cddb",
+   "explication": "T est la période de révolution d’une planète, a le demi-grand axe de son orbite.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6f2265ef",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "À quels objets cette relation d’Euler s’applique-t-elle ?",
+   "choix": [
+    "Aux triangles rectangles",
+    "Aux polyèdres convexes",
+    "Aux nombres premiers",
+    "Aux carrés magiques"
+   ],
+   "solution": 1,
+   "image": "im-38c62c19",
+   "explication": "S compte les sommets, A les arêtes et F les faces. Pour un cube : 8 − 12 + 6 = 2.",
+   "oralOk": true,
+   "variantes": [
+    "polyèdres"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-b156032f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel physicien français a eu le prix Nobel pour cette idée ?",
+   "choix": [
+    "Jean Perrin",
+    "Louis de Broglie",
+    "Paul Langevin",
+    "Pierre Curie"
+   ],
+   "solution": 1,
+   "image": "im-08180c98",
+   "explication": "Il associe une onde à toute particule. Le prix Nobel de physique lui a été remis en 1929.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e18b4aad",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "Elles sont quatre à résumer l’électromagnétisme. De qui portent-elles le nom ?",
+   "choix": [
+    "James Clerk Maxwell",
+    "Michael Faraday",
+    "Nikola Tesla",
+    "Heinrich Hertz"
+   ],
+   "solution": 0,
+   "image": "im-a609cfb9",
+   "explication": "Ses équations, publiées dans les années 1860, prédisaient l’existence des ondes radio.",
+   "oralOk": true,
+   "variantes": [
+    "équations de Maxwell"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-324acde8",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Équations célèbres",
+   "question": "Quel théorème des probabilités reconnaissez-vous ?",
+   "choix": [
+    "Le théorème de Markov",
+    "Le théorème central limite",
+    "Le théorème de Bayes",
+    "Le théorème de Rolle"
+   ],
+   "solution": 2,
+   "image": "im-249167be",
+   "explication": "Les filtres antispam s’en servent. Le pasteur Thomas Bayes est mort avant sa publication, en 1763.",
+   "oralOk": true,
+   "variantes": [
+    "formule de Bayes"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:equation",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2a56ee0d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le protée",
+    "Le triton",
+    "Le poisson-chat",
+    "L’axolotl"
+   ],
+   "solution": 3,
+   "image": "ph-96a692b0",
+   "explication": "Il garde toute sa vie son allure de larve et peut faire repousser un membre.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-539ff53b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le zèbre",
+    "L’okapi",
+    "L’antilope",
+    "Le quagga"
+   ],
+   "solution": 1,
+   "image": "ph-d9c47101",
+   "explication": "Malgré ses rayures, son plus proche parent est la girafe.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7aaf9af4",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le castor",
+    "L’échidné",
+    "La loutre",
+    "L’ornithorynque"
+   ],
+   "solution": 3,
+   "image": "ph-633993fb",
+   "explication": "Ce mammifère pond des œufs, et le mâle porte un aiguillon venimeux.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e54acd8e",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le tatou",
+    "Le fourmilier",
+    "L’échidné",
+    "Le pangolin"
+   ],
+   "solution": 3,
+   "image": "ph-b0af2d32",
+   "explication": "Ses écailles sont en kératine, comme nos ongles. En danger, il se roule en boule.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1f1aa204",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "La mangouste",
+    "Le chien de prairie",
+    "La belette",
+    "Le suricate"
+   ],
+   "solution": 3,
+   "image": "ph-7ea6f292",
+   "explication": "Ce petit mammifère du sud de l’Afrique monte la garde debout sur ses pattes arrière.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-269364e8",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le ragondin",
+    "Le castor",
+    "Le cochon d’Inde",
+    "Le capybara"
+   ],
+   "solution": 3,
+   "image": "ph-eb2dacf8",
+   "explication": "C’est le plus gros rongeur du monde : il peut dépasser 60 kilos.",
+   "oralOk": true,
+   "variantes": [
+    "cabiai"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6d6e107f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le chacal",
+    "Le fennec",
+    "Le renard polaire",
+    "Le caracal"
+   ],
+   "solution": 1,
+   "image": "ph-47ffa136",
+   "explication": "Ses grandes oreilles l’aident à se rafraîchir dans le désert.",
+   "oralOk": true,
+   "variantes": [
+    "renard des sables"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-12335e99",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le raton laveur",
+    "Le panda roux",
+    "Le renard",
+    "Le coati"
+   ],
+   "solution": 1,
+   "image": "ph-2a10d9ba",
+   "explication": "Il mange surtout du bambou, mais il est seul dans sa famille, loin du panda géant.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-14b59d38",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le pangolin",
+    "La tortue",
+    "Le tatou",
+    "Le hérisson"
+   ],
+   "solution": 2,
+   "image": "ph-1cffab84",
+   "explication": "Une espèce, le tatou à neuf bandes, donne presque toujours naissance à des quadruplés identiques.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d492784e",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet oiseau ?",
+   "choix": [
+    "Le casoar",
+    "L’émeu",
+    "L’autruche",
+    "Le dindon"
+   ],
+   "solution": 0,
+   "image": "ph-1ee645a0",
+   "explication": "Ce grand oiseau d’Australie et de Nouvelle-Guinée ne vole pas, mais ses griffes sont redoutables.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-35a57bce",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet oiseau ?",
+   "choix": [
+    "Le manchot",
+    "Le toucan",
+    "Le pingouin torda",
+    "Le macareux moine"
+   ],
+   "solution": 3,
+   "image": "ph-ec8d9df5",
+   "explication": "On peut le voir en Bretagne, dans la réserve des Sept-Îles.",
+   "oralOk": true,
+   "variantes": [
+    "macareux"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6db6a28b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "L’espadon",
+    "Le béluga",
+    "Le narval",
+    "Le dauphin"
+   ],
+   "solution": 2,
+   "image": "ph-a04076c1",
+   "explication": "Sa « corne » est une dent, qui peut dépasser deux mètres.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-23909bbe",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le phoque",
+    "Le morse",
+    "Le dugong",
+    "Le lamantin"
+   ],
+   "solution": 3,
+   "image": "ph-19583aee",
+   "explication": "Ce mammifère herbivore a pu inspirer des récits de sirènes.",
+   "oralOk": true,
+   "variantes": [
+    "vache de mer"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d01e1a13",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le fourmilier",
+    "Le sanglier",
+    "Le tapir",
+    "Le phacochère"
+   ],
+   "solution": 2,
+   "image": "ph-b4873a6a",
+   "explication": "Ses plus proches parents sont le cheval et le rhinocéros.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-06cb465c",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le caracal",
+    "Le lynx",
+    "Le serval",
+    "Le puma"
+   ],
+   "solution": 0,
+   "image": "ph-b03f359d",
+   "explication": "Son nom vient d’un mot turc qui signifie « oreilles noires ».",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5d03504d",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le wallaby",
+    "Le wombat",
+    "La gerboise",
+    "Le quokka"
+   ],
+   "solution": 3,
+   "image": "ph-86109806",
+   "explication": "Ce petit marsupial australien semble toujours sourire sur les photos.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e75310c8",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Animaux en photo",
+   "question": "Quel est cet animal ?",
+   "choix": [
+    "Le wombat",
+    "Le diable de Tasmanie",
+    "Le glouton",
+    "Le ratel"
+   ],
+   "solution": 1,
+   "image": "ph-bf800431",
+   "explication": "C’est le plus grand marsupial carnivore encore vivant.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:animal",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e3fd9203",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quel moteur, celui de la plupart des voitures à essence, est animé ici ?",
+   "choix": [
+    "Le moteur électrique",
+    "Le réacteur",
+    "La turbine",
+    "Le moteur à quatre temps"
+   ],
+   "solution": 3,
+   "image": "ph-cc40fdfc",
+   "explication": "Les temps sont l’admission, la compression, la combustion et l’échappement.",
+   "oralOk": true,
+   "variantes": [
+    "moteur à explosion"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-f0ff6622",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quelle invention de la révolution industrielle est animée ici ?",
+   "choix": [
+    "Le métier à tisser",
+    "Le moteur diesel",
+    "La dynamo",
+    "La machine à vapeur"
+   ],
+   "solution": 3,
+   "image": "ph-6c6fef91",
+   "explication": "James Watt n’en est pas l’inventeur, mais il l’a beaucoup améliorée au XVIIIe siècle.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6052e726",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quel mécanisme, qui faisait avancer la pellicule des projecteurs, est animé ici ?",
+   "choix": [
+    "La came",
+    "Le cardan",
+    "La croix de Malte",
+    "Le différentiel"
+   ],
+   "solution": 2,
+   "image": "ph-c6fee97b",
+   "explication": "Elle transforme une rotation continue en avancées par à-coups.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2471aef8",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quel moteur sans piston, cher à Mazda, est animé ici ?",
+   "choix": [
+    "Le moteur Wankel",
+    "Le moteur Stirling",
+    "Le moteur diesel",
+    "Le turboréacteur"
+   ],
+   "solution": 0,
+   "image": "ph-83a33a31",
+   "explication": "Son rotor triangulaire tourne dans une chambre ovale. Mazda a gagné Le Mans avec lui en 1991.",
+   "oralOk": true,
+   "variantes": [
+    "moteur rotatif"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-c96171b2",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quel organe est animé ici ?",
+   "choix": [
+    "Le poumon",
+    "Le cœur",
+    "L’estomac",
+    "Le foie"
+   ],
+   "solution": 1,
+   "image": "ph-81b4e001",
+   "explication": "Il bat environ 100 000 fois par jour.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-7dd8639e",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quel supercontinent se disloque sous vos yeux ?",
+   "choix": [
+    "L’Atlantide",
+    "La Pangée",
+    "L’Eurasie",
+    "Le Gondwana"
+   ],
+   "solution": 1,
+   "image": "ph-9efb1564",
+   "explication": "Il s’est fragmenté à partir d’il y a environ 200 millions d’années.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-71c4ce39",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quel photographe a décomposé ainsi le galop du cheval ?",
+   "choix": [
+    "Nadar",
+    "Louis Daguerre",
+    "Nicéphore Niépce",
+    "Eadweard Muybridge"
+   ],
+   "solution": 3,
+   "image": "ph-04b0e65c",
+   "explication": "Dans les années 1870, il a prouvé qu’au galop, les quatre sabots quittent le sol ensemble.",
+   "oralOk": true,
+   "variantes": [
+    "Muybridge"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2208ad3c",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Sciences en mouvement",
+   "question": "De quelle planète la sonde Voyager 1 s’approche-t-elle ici ?",
+   "choix": [
+    "Jupiter",
+    "Saturne",
+    "Mars",
+    "Neptune"
+   ],
+   "solution": 0,
+   "image": "ph-ef7620b7",
+   "explication": "On y voit la Grande Tache rouge, une tempête plus large que la Terre.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-5790faab",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Qu’a-t-on démontré avec ce pendule, au Panthéon, en 1851 ?",
+   "choix": [
+    "La gravitation",
+    "La rondeur de la Terre",
+    "La vitesse du son",
+    "La rotation de la Terre"
+   ],
+   "solution": 3,
+   "image": "ph-cf56da98",
+   "explication": "C’est le pendule de Foucault : son plan d’oscillation semble tourner lentement.",
+   "oralOk": true,
+   "variantes": [
+    "la Terre tourne"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-e9dccfb9",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quelle molécule du vivant tourne ici sur elle-même ?",
+   "choix": [
+    "L’ADN",
+    "L’hémoglobine",
+    "L’insuline",
+    "La chlorophylle"
+   ],
+   "solution": 0,
+   "image": "ph-85180c12",
+   "explication": "Sa structure en double hélice a été publiée en 1953.",
+   "oralOk": true,
+   "variantes": [
+    "acide désoxyribonucléique"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-fe9c7c15",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Comment s’appelle cet équivalent du cube en quatre dimensions ?",
+   "choix": [
+    "L’icosaèdre",
+    "Le ruban de Möbius",
+    "Le tesseract",
+    "La bouteille de Klein"
+   ],
+   "solution": 2,
+   "image": "ph-5e187d0c",
+   "explication": "Il a 16 sommets et 8 cellules cubiques. On n’en voit ici que l’ombre en trois dimensions.",
+   "oralOk": true,
+   "variantes": [
+    "hypercube"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-1c77635f",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quelle pièce transmet ici une rotation entre deux axes inclinés ?",
+   "choix": [
+    "La courroie",
+    "La crémaillère",
+    "Le joint de cardan",
+    "L’embrayage"
+   ],
+   "solution": 2,
+   "image": "ph-e111b4f5",
+   "explication": "Il porte le nom du savant italien Jérôme Cardan, au XVIe siècle.",
+   "oralOk": true,
+   "variantes": [
+    "cardan"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-d5bf8c4b",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Quel « jeu » sans joueur, imaginé par John Conway, est animé ici ?",
+   "choix": [
+    "Le démineur",
+    "Le jeu de go",
+    "Le jeu de la vie",
+    "Le jeu du taquin"
+   ],
+   "solution": 2,
+   "image": "ph-fd10d89b",
+   "explication": "Chaque case naît, survit ou meurt selon ses voisines. Ce motif émet des « planeurs » sans fin.",
+   "oralOk": true,
+   "variantes": [
+    "game of life"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-fc736cc3",
+   "type": "qcm",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "sousTheme": "Sciences en mouvement",
+   "question": "Dans quel objet trouve-t-on ce mécanisme, qui fait « tic-tac » ?",
+   "choix": [
+    "Un moulin",
+    "Une horloge",
+    "Un ascenseur",
+    "Une boussole"
+   ],
+   "solution": 1,
+   "image": "ph-4dac5f0b",
+   "explication": "C’est un échappement à ancre : il libère la roue d’une dent à chaque balancement.",
+   "oralOk": true,
+   "variantes": [
+    "pendule",
+    "montre",
+    "horloge à balancier"
+   ],
+   "typeReponse": "mot",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:gif",
+    "modifie": false
+   }
+  }
+ ]
+}

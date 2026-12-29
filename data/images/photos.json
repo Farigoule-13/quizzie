@@ -1,0 +1,6 @@
+{
+ "format": "quiz-party/images",
+ "formatVersion": 1,
+ "aide": "Rempli par tools/photos/index.html. Une photo absente écarte sa question, sans erreur.",
+ "images": {}
+}

@@ -1,0 +1,49 @@
+/* Affichage PC (v1.0.0-rc.23), choisi par le bouton 🖥. Sans la classe html.pc, ou sous 900 px, rien ne change. */
+.pc-switch { display: none; }
+.pc-cols, .pc-left, .pc-right, .pc-stage, .pc-frame, .pc-grid { display: contents; }
+.pc-side { display: none; }
+
+@media screen and (min-width: 900px) {
+  .pc-switch { display: inline-flex; align-items: center; justify-content: center; }
+
+  html.pc { --fs-question: clamp(1.7rem, 1rem + 1.7vw, 2.7rem); --fs-choice: clamp(1.25rem, .9rem + .7vw, 1.65rem); --fs-body: 1.125rem; }
+  html.pc #app { max-width: 1440px; padding-inline: clamp(24px, 3vw, 48px); }
+  html.pc .screen { gap: var(--sp-5); }
+  html.pc .gamebar { font-size: 1.05rem; }
+
+  /* Écrans de préparation : une largeur confortable, les cartes en grille */
+  html.pc .screen:not(.pc-game, .pc-home, .wide, .cat-screen, .live) { width: 100%; max-width: 1120px; margin-inline: auto; }
+  html.pc .screen.live:not(.wide) { width: 100%; max-width: 900px; margin-inline: auto; }
+  html.pc .pc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-4); align-items: start; }
+  html.pc .names { grid-template-columns: repeat(3, 1fr); }
+  html.pc .teams { grid-template-columns: repeat(3, 1fr); }
+
+  /* Accueil : le logo à gauche, les boutons à droite */
+  html.pc .pc-home .pc-cols { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); flex: 1; align-items: center; }
+  html.pc .pc-home :is(.pc-left, .pc-right) { display: flex; flex-direction: column; gap: var(--sp-4); }
+  html.pc .pc-home .pc-left > .stack { margin-top: 0 !important; }
+  html.pc .pc-home .logo { font-size: clamp(3.2rem, 6vw, 5.6rem); }
+  html.pc .pc-home .tagline { font-size: 1.4rem; }
+
+  /* Partie : la scène, et les scores toujours visibles à droite */
+  html.pc .pc-frame { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); flex: 1; align-items: stretch; }
+  html.pc .pc-frame.has-side { grid-template-columns: minmax(0, 1fr) clamp(240px, 21vw, 310px); }
+  html.pc .pc-stage { display: flex; flex-direction: column; gap: var(--sp-5); justify-content: center; min-width: 0; }
+  html.pc .pc-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 3vw, 56px); align-items: center; }
+  html.pc .pc-cols:has(.scores) { align-items: start; }
+  html.pc .pc-right > ol.list-plain:not(.rl-list) { font-size: var(--fs-choice); color: var(--text); gap: var(--sp-3); }
+  html.pc .pc-game :is(.pc-left, .pc-right) { display: flex; flex-direction: column; gap: var(--sp-4); min-width: 0; }
+  html.pc .pc-side { display: flex; flex-direction: column; gap: var(--sp-3); align-self: start; position: sticky; top: var(--sp-4); padding: var(--sp-4); background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--r-card); max-height: calc(100dvh - 32px); overflow: auto; }
+  html.pc .pc-side .scores li { background: var(--surface-2); gap: 6px; padding: 6px 10px; }
+  html.pc .pc-side .rank { width: 1.6ch; }
+  html.pc .pc-side .unit { min-width: 0; overflow-wrap: anywhere; }
+  html.pc .choice { min-height: 76px; }
+  html.pc .btn:not([disabled]):hover, html.pc .iconbtn:hover { border-color: var(--spot); }
+  html.pc .spotlight .big { font-size: clamp(2.6rem, 4.5vw, 4.4rem); }
+  html.pc .podium { min-height: 260px; }
+
+  /* Boutons du bas : au centre, sans occuper toute la largeur */
+  html.pc .bottom { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; }
+  html.pc .bottom > .btn { width: auto; min-width: 220px; }
+  html.pc .bottom > .btn-primary { min-width: 340px; }
+}

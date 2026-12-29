@@ -1,0 +1,689 @@
+{
+ "format": "quiz-party/scolaire",
+ "formatVersion": 1,
+ "aide": "Banque du mode Scolaire, jamais mêlée aux tirages de soirée. Ajouter une matière ou une classe : déposer son paquet ici et l’inscrire dans « paquets ».",
+ "classes": [
+  {
+   "id": "6e",
+   "label": "Sixième",
+   "court": "6e",
+   "prevues": [
+    "français",
+    "mathématiques",
+    "histoire-géographie et EMC",
+    "sciences"
+   ]
+  },
+  {
+   "id": "5e",
+   "label": "Cinquième",
+   "court": "5e",
+   "prevues": [
+    "français",
+    "mathématiques",
+    "histoire-géographie et EMC",
+    "SVT",
+    "physique-chimie",
+    "technologie"
+   ]
+  },
+  {
+   "id": "4e",
+   "label": "Quatrième",
+   "court": "4e",
+   "prevues": [
+    "français",
+    "mathématiques",
+    "histoire-géographie et EMC",
+    "SVT",
+    "physique-chimie",
+    "technologie"
+   ]
+  },
+  {
+   "id": "3e",
+   "label": "Troisième",
+   "court": "3e",
+   "prevues": [
+    "français",
+    "mathématiques",
+    "histoire-géographie et EMC",
+    "SVT",
+    "physique-chimie",
+    "technologie"
+   ]
+  },
+  {
+   "id": "2de",
+   "label": "Seconde",
+   "court": "2de",
+   "prevues": [
+    "français",
+    "mathématiques",
+    "histoire-géographie et EMC",
+    "SVT",
+    "physique-chimie",
+    "SES",
+    "SNT"
+   ],
+   "cash": true
+  },
+  {
+   "id": "1re",
+   "label": "Première",
+   "court": "1re",
+   "prevues": [
+    "français",
+    "histoire-géographie",
+    "enseignement scientifique",
+    "spécialité mathématiques",
+    "spécialité physique-chimie",
+    "spécialité SVT",
+    "spécialité SES",
+    "spécialité HGGSP",
+    "spécialité NSI"
+   ],
+   "cash": true
+  },
+  {
+   "id": "Tle",
+   "label": "Terminale",
+   "court": "Tle",
+   "prevues": [
+    "philosophie",
+    "histoire-géographie",
+    "enseignement scientifique",
+    "spécialité mathématiques",
+    "spécialité physique-chimie",
+    "spécialité SVT",
+    "spécialité SES",
+    "spécialité HGGSP",
+    "spécialité NSI"
+   ],
+   "cash": true,
+   "note": "Tronc commun : enseignement scientifique pour l’instant. Philosophie, histoire-géo, HGGSP et HLP arriveront avec un prochain lot."
+  },
+  {
+   "id": "prepa",
+   "label": "Classe préparatoire",
+   "court": "Prépa",
+   "prevues": [
+    "mathématiques",
+    "physique-chimie",
+    "SVT",
+    "informatique commune",
+    "SII"
+   ],
+   "cash": true
+  }
+ ],
+ "matieres": [
+  {
+   "id": "maths",
+   "label": "Mathématiques",
+   "icon": "📐"
+  },
+  {
+   "id": "francais",
+   "label": "Français",
+   "icon": "✒️"
+  },
+  {
+   "id": "histoire-geo",
+   "label": "Histoire-géo et EMC",
+   "icon": "🗺️"
+  },
+  {
+   "id": "svt",
+   "label": "SVT",
+   "icon": "🧬"
+  },
+  {
+   "id": "physique-chimie",
+   "label": "Physique-chimie",
+   "icon": "⚗️"
+  },
+  {
+   "id": "enseignement-scientifique",
+   "label": "Enseignement scientifique",
+   "icon": "🔭"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie",
+   "icon": "⚙️"
+  },
+  {
+   "id": "langues",
+   "label": "Langues vivantes",
+   "icon": "💬"
+  },
+  {
+   "id": "ses",
+   "label": "SES",
+   "icon": "📊"
+  },
+  {
+   "id": "hggsp",
+   "label": "HGGSP",
+   "icon": "🗺️"
+  },
+  {
+   "id": "hlp",
+   "label": "HLP",
+   "icon": "📖"
+  },
+  {
+   "id": "philosophie",
+   "label": "Philosophie",
+   "icon": "💡"
+  },
+  {
+   "id": "droit",
+   "label": "Droit",
+   "icon": "⚖️"
+  },
+  {
+   "id": "nsi",
+   "label": "Informatique (NSI)",
+   "icon": "💻"
+  },
+  {
+   "id": "snt",
+   "label": "SNT",
+   "icon": "🌐"
+  },
+  {
+   "id": "informatique",
+   "label": "Informatique",
+   "icon": "💻"
+  },
+  {
+   "id": "sii",
+   "label": "Sciences de l’ingénieur",
+   "icon": "🔧"
+  },
+  {
+   "id": "si",
+   "label": "Sciences de l’ingénieur",
+   "icon": "🛠️"
+  }
+ ],
+ "filieres": [
+  {
+   "id": "MPSI",
+   "label": "MPSI",
+   "classe": "prepa",
+   "annee": 1,
+   "debut": 2021,
+   "fin": null
+  },
+  {
+   "id": "PCSI",
+   "label": "PCSI",
+   "classe": "prepa",
+   "annee": 1,
+   "debut": 2021,
+   "fin": null
+  },
+  {
+   "id": "PTSI",
+   "label": "PTSI",
+   "classe": "prepa",
+   "annee": 1,
+   "debut": 2021,
+   "fin": null
+  },
+  {
+   "id": "BCPST1",
+   "label": "BCPST 1re année",
+   "classe": "prepa",
+   "annee": 1,
+   "debut": 2021,
+   "fin": null
+  },
+  {
+   "id": "MP",
+   "label": "MP",
+   "classe": "prepa",
+   "annee": 2,
+   "debut": 2022,
+   "fin": null
+  },
+  {
+   "id": "PC",
+   "label": "PC",
+   "classe": "prepa",
+   "annee": 2,
+   "debut": 2022,
+   "fin": null
+  },
+  {
+   "id": "PSI",
+   "label": "PSI",
+   "classe": "prepa",
+   "annee": 2,
+   "debut": 2022,
+   "fin": null
+  },
+  {
+   "id": "PT",
+   "label": "PT",
+   "classe": "prepa",
+   "annee": 2,
+   "debut": 2022,
+   "fin": null
+  },
+  {
+   "id": "BCPST2",
+   "label": "BCPST 2e année",
+   "classe": "prepa",
+   "annee": 2,
+   "debut": 2022,
+   "fin": null
+  }
+ ],
+ "parcours": [
+  {
+   "id": "2de-commun",
+   "label": "2de",
+   "court": "Tronc commun",
+   "classe": "2de",
+   "type": "commun",
+   "debut": 2009,
+   "fin": null
+  },
+  {
+   "id": "1re-commun",
+   "label": "1re",
+   "court": "Tronc commun",
+   "classe": "1re",
+   "type": "commun",
+   "debut": 2019,
+   "fin": null
+  },
+  {
+   "id": "1re-spe-hggsp",
+   "label": "1re, spécialité HGGSP",
+   "court": "HGGSP",
+   "classe": "1re",
+   "type": "specialite",
+   "debut": 2019,
+   "fin": null
+  },
+  {
+   "id": "1re-spe-hlp",
+   "label": "1re, spécialité HLP",
+   "court": "HLP",
+   "classe": "1re",
+   "type": "specialite",
+   "debut": 2019,
+   "fin": null
+  },
+  {
+   "id": "1re-spe-maths",
+   "label": "1re, spécialité Maths",
+   "court": "Maths",
+   "classe": "1re",
+   "type": "specialite",
+   "debut": 2019,
+   "fin": null
+  },
+  {
+   "id": "1re-spe-nsi",
+   "label": "1re, spécialité NSI",
+   "court": "NSI",
+   "classe": "1re",
+   "type": "specialite",
+   "debut": 2019,
+   "fin": null
+  },
+  {
+   "id": "1re-spe-pc",
+   "label": "1re, spécialité Physique-chimie",
+   "court": "Physique-chimie",
+   "classe": "1re",
+   "type": "specialite",
+   "debut": 2019,
+   "fin": null
+  },
+  {
+   "id": "1re-spe-ses",
+   "label": "1re, spécialité SES",
+   "court": "SES",
+   "classe": "1re",
+   "type": "specialite",
+   "debut": 2019,
+   "fin": null
+  },
+  {
+   "id": "1re-spe-si",
+   "label": "1re, spécialité Sciences de l’ingénieur",
+   "court": "Sciences de l’ingénieur",
+   "classe": "1re",
+   "type": "specialite",
+   "debut": 2019,
+   "fin": null
+  },
+  {
+   "id": "1re-spe-svt",
+   "label": "1re, spécialité SVT",
+   "court": "SVT",
+   "classe": "1re",
+   "type": "specialite",
+   "debut": 2019,
+   "fin": null
+  },
+  {
+   "id": "1re-S",
+   "label": "1re S",
+   "court": "S",
+   "classe": "1re",
+   "type": "serie",
+   "debut": 2011,
+   "fin": 2018
+  },
+  {
+   "id": "1re-ES",
+   "label": "1re ES",
+   "court": "ES",
+   "classe": "1re",
+   "type": "serie",
+   "debut": 2011,
+   "fin": 2018
+  },
+  {
+   "id": "1re-L",
+   "label": "1re L",
+   "court": "L",
+   "classe": "1re",
+   "type": "serie",
+   "debut": 2011,
+   "fin": 2018
+  },
+  {
+   "id": "1re-L-maths",
+   "label": "1re L, Maths",
+   "court": "Maths",
+   "classe": "1re",
+   "type": "specialite-serie",
+   "debut": 2011,
+   "fin": 2018
+  },
+  {
+   "id": "1re-S-si",
+   "label": "1re S, Sciences de l’ingénieur",
+   "court": "Sciences de l’ingénieur",
+   "classe": "1re",
+   "type": "specialite-serie",
+   "debut": 2011,
+   "fin": 2018
+  },
+  {
+   "id": "Tle-commun",
+   "label": "Terminale",
+   "court": "Tronc commun",
+   "classe": "Tle",
+   "type": "commun",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-spe-hggsp",
+   "label": "Terminale, spécialité HGGSP",
+   "court": "HGGSP",
+   "classe": "Tle",
+   "type": "specialite",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-spe-hlp",
+   "label": "Terminale, spécialité HLP",
+   "court": "HLP",
+   "classe": "Tle",
+   "type": "specialite",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-spe-maths",
+   "label": "Terminale, spécialité Maths",
+   "court": "Maths",
+   "classe": "Tle",
+   "type": "specialite",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-spe-nsi",
+   "label": "Terminale, spécialité NSI",
+   "court": "NSI",
+   "classe": "Tle",
+   "type": "specialite",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-spe-pc",
+   "label": "Terminale, spécialité Physique-chimie",
+   "court": "Physique-chimie",
+   "classe": "Tle",
+   "type": "specialite",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-spe-ses",
+   "label": "Terminale, spécialité SES",
+   "court": "SES",
+   "classe": "Tle",
+   "type": "specialite",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-spe-si",
+   "label": "Terminale, spécialité Sciences de l’ingénieur",
+   "court": "Sciences de l’ingénieur",
+   "classe": "Tle",
+   "type": "specialite",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-spe-svt",
+   "label": "Terminale, spécialité SVT",
+   "court": "SVT",
+   "classe": "Tle",
+   "type": "specialite",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-opt-maths-comp",
+   "label": "Terminale, maths complémentaires",
+   "court": "Maths complémentaires",
+   "classe": "Tle",
+   "type": "option",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-opt-maths-expertes",
+   "label": "Terminale, maths expertes",
+   "court": "Maths expertes",
+   "classe": "Tle",
+   "type": "option",
+   "debut": 2020,
+   "fin": null
+  },
+  {
+   "id": "Tle-S",
+   "label": "Terminale S",
+   "court": "S",
+   "classe": "Tle",
+   "type": "serie",
+   "debut": 2003,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-ES",
+   "label": "Terminale ES",
+   "court": "ES",
+   "classe": "Tle",
+   "type": "serie",
+   "debut": 2003,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-L",
+   "label": "Terminale L",
+   "court": "L",
+   "classe": "Tle",
+   "type": "serie",
+   "debut": 2003,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-ES-spe-eco",
+   "label": "Terminale ES, spécialité Économie approfondie",
+   "court": "Économie approfondie",
+   "classe": "Tle",
+   "type": "specialite-serie",
+   "debut": 2012,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-ES-spe-maths",
+   "label": "Terminale ES, spécialité Maths",
+   "court": "Maths",
+   "classe": "Tle",
+   "type": "specialite-serie",
+   "debut": 2012,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-ES-spe-scpo",
+   "label": "Terminale ES, spécialité Sciences sociales et politiques",
+   "court": "Sciences sociales et politiques",
+   "classe": "Tle",
+   "type": "specialite-serie",
+   "debut": 2012,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-L-spe-droit",
+   "label": "Terminale L, spécialité Droit et grands enjeux",
+   "court": "Droit et grands enjeux",
+   "classe": "Tle",
+   "type": "specialite-serie",
+   "debut": 2012,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-L-spe-maths",
+   "label": "Terminale L, spécialité Maths",
+   "court": "Maths",
+   "classe": "Tle",
+   "type": "specialite-serie",
+   "debut": 2012,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-S-si",
+   "label": "Terminale S, Sciences de l’ingénieur",
+   "court": "Sciences de l’ingénieur",
+   "classe": "Tle",
+   "type": "specialite-serie",
+   "debut": 2012,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-S-spe-isn",
+   "label": "Terminale S, spécialité ISN",
+   "court": "ISN",
+   "classe": "Tle",
+   "type": "specialite-serie",
+   "debut": 2012,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-S-spe-maths",
+   "label": "Terminale S, spécialité Maths",
+   "court": "Maths",
+   "classe": "Tle",
+   "type": "specialite-serie",
+   "debut": 2012,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-S-spe-pc",
+   "label": "Terminale S, spécialité Physique-chimie",
+   "court": "Physique-chimie",
+   "classe": "Tle",
+   "type": "specialite-serie",
+   "debut": 2012,
+   "fin": 2019
+  },
+  {
+   "id": "Tle-S-spe-svt",
+   "label": "Terminale S, spécialité SVT",
+   "court": "SVT",
+   "classe": "Tle",
+   "type": "specialite-serie",
+   "debut": 2012,
+   "fin": 2019
+  }
+ ],
+ "paquets": [
+  {
+   "fichier": "./3e.json",
+   "id": "quiz-party-scolaire-3e"
+  },
+  {
+   "fichier": "./prepa.json",
+   "id": "quiz-party-scolaire-prepa"
+  },
+  {
+   "fichier": "./prepa-cash.json",
+   "id": "quiz-party-scolaire-prepa-cash"
+  },
+  {
+   "fichier": "./images.json",
+   "id": "quiz-party-scolaire-images"
+  },
+  {
+   "fichier": "./2de.json",
+   "id": "quiz-party-scolaire-2de"
+  },
+  {
+   "fichier": "./2de-cash.json",
+   "id": "quiz-party-scolaire-2de-cash"
+  },
+  {
+   "fichier": "./1re.json",
+   "id": "quiz-party-scolaire-1re"
+  },
+  {
+   "fichier": "./1re-cash.json",
+   "id": "quiz-party-scolaire-1re-cash"
+  },
+  {
+   "fichier": "./tle.json",
+   "id": "quiz-party-scolaire-tle"
+  },
+  {
+   "fichier": "./tle-cash.json",
+   "id": "quiz-party-scolaire-tle-cash"
+  },
+  {
+   "fichier": "./prepa-anciens.json",
+   "id": "quiz-party-scolaire-prepa-anciens"
+  },
+  {
+   "fichier": "./prepa-anciens-cash.json",
+   "id": "quiz-party-scolaire-prepa-anciens-cash"
+  }
+ ]
+}

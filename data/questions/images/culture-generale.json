@@ -1,0 +1,494 @@
+{
+ "format": "quiz-party/questions",
+ "formatVersion": 1,
+ "paquet": {
+  "id": "images-culture-generale",
+  "nom": "Images · tableaux",
+  "langue": "fr",
+  "version": "1.0.0",
+  "prive": false,
+  "licence": "CC-BY-SA-4.0",
+  "attribution": "Quiz Party, questions originales rédigées avec assistance IA, à relire. Crédits des images : data/images/CREDITS.md. https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "importeLe": "2026-12-25"
+ },
+ "questions": [
+  {
+   "id": "qp-im-a9dafb46",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Raphaël",
+    "Léonard de Vinci",
+    "Michel-Ange",
+    "Botticelli"
+   ],
+   "solution": 1,
+   "image": "ph-960a0810",
+   "explication": "C’est La Joconde, peinte sur un panneau de peuplier et exposée au Louvre.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-de152733",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Claude Monet",
+    "Vincent van Gogh",
+    "Paul Gauguin",
+    "Paul Cézanne"
+   ],
+   "solution": 1,
+   "image": "ph-320124ae",
+   "explication": "C’est La Nuit étoilée, peinte en 1889 pendant son séjour à l’asile de Saint-Rémy-de-Provence.",
+   "oralOk": true,
+   "variantes": [
+    "Van Gogh"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-697cfa78",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Gustav Klimt",
+    "Edvard Munch",
+    "Egon Schiele",
+    "James Ensor"
+   ],
+   "solution": 1,
+   "image": "ph-03ceebc8",
+   "explication": "C’est Le Cri, dont Munch a réalisé plusieurs versions. Il est norvégien.",
+   "oralOk": true,
+   "variantes": [
+    "Munch"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-51f0629a",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Rembrandt",
+    "Frans Hals",
+    "Rubens",
+    "Johannes Vermeer"
+   ],
+   "solution": 3,
+   "image": "ph-50f20ee7",
+   "explication": "C’est La Jeune Fille à la perle, exposée au Mauritshuis, à La Haye.",
+   "oralOk": true,
+   "variantes": [
+    "Vermeer"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6fb63486",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Léonard de Vinci",
+    "Sandro Botticelli",
+    "Titien",
+    "Raphaël"
+   ],
+   "solution": 1,
+   "image": "ph-f8421b4b",
+   "explication": "C’est La Naissance de Vénus, exposée à la galerie des Offices, à Florence.",
+   "oralOk": true,
+   "variantes": [
+    "Botticelli"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-6dce8d8c",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Eugène Delacroix",
+    "Jacques-Louis David",
+    "Théodore Géricault",
+    "Gustave Courbet"
+   ],
+   "solution": 0,
+   "image": "ph-4678f2e3",
+   "explication": "C’est La Liberté guidant le peuple, inspirée des journées de juillet 1830.",
+   "oralOk": true,
+   "variantes": [
+    "Delacroix"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-2de915ac",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Eugène Delacroix",
+    "Théodore Géricault",
+    "Gustave Courbet",
+    "Jean-Auguste-Dominique Ingres"
+   ],
+   "solution": 1,
+   "image": "ph-3e1d6245",
+   "explication": "C’est Le Radeau de la Méduse, inspiré d’un naufrage survenu en 1816.",
+   "oralOk": true,
+   "variantes": [
+    "Géricault"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-55112bf3",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Quel artiste a créé cette estampe ?",
+   "choix": [
+    "Hiroshige",
+    "Utamaro",
+    "Kuniyoshi",
+    "Hokusai"
+   ],
+   "solution": 3,
+   "image": "ph-7f29c285",
+   "explication": "C’est La Grande Vague de Kanagawa. On aperçoit le mont Fuji au fond.",
+   "oralOk": true,
+   "variantes": [
+    "Katsushika Hokusai"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-500c2e3b",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Claude Monet",
+    "Alfred Sisley",
+    "Camille Pissarro",
+    "William Turner"
+   ],
+   "solution": 0,
+   "image": "ph-0bc648e6",
+   "explication": "C’est Impression, soleil levant, vue du port du Havre qui a donné son nom à l’impressionnisme.",
+   "oralOk": true,
+   "variantes": [
+    "Monet"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-01414a34",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau, qui fit scandale en 1863 ?",
+   "choix": [
+    "Édouard Manet",
+    "Claude Monet",
+    "Edgar Degas",
+    "Auguste Renoir"
+   ],
+   "solution": 0,
+   "image": "ph-62e5dbe1",
+   "explication": "C’est Le Déjeuner sur l’herbe, montré au Salon des refusés.",
+   "oralOk": true,
+   "variantes": [
+    "Manet"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-11c3f045",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Egon Schiele",
+    "Gustav Klimt",
+    "Alphonse Mucha",
+    "Edvard Munch"
+   ],
+   "solution": 1,
+   "image": "ph-1011b3e5",
+   "explication": "C’est Le Baiser, couvert de feuilles d’or et exposé au Belvédère, à Vienne.",
+   "oralOk": true,
+   "variantes": [
+    "Klimt"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-3c382122",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Francisco de Goya",
+    "Le Greco",
+    "Francisco de Zurbarán",
+    "Diego Vélasquez"
+   ],
+   "solution": 3,
+   "image": "ph-1e297c8e",
+   "explication": "Ce sont Les Ménines. Le peintre s’y est représenté, à gauche, devant sa toile.",
+   "oralOk": true,
+   "variantes": [
+    "Vélasquez",
+    "Velázquez"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-cbac772b",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Johannes Vermeer",
+    "Rembrandt",
+    "Frans Hals",
+    "Rubens"
+   ],
+   "solution": 1,
+   "image": "ph-9c2b1d0b",
+   "explication": "C’est La Ronde de nuit, qui se passe en fait de jour : le vernis l’avait assombrie.",
+   "oralOk": true,
+   "variantes": [],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-ebf07e8a",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau ?",
+   "choix": [
+    "Hans Memling",
+    "Rogier van der Weyden",
+    "Jan van Eyck",
+    "Jérôme Bosch"
+   ],
+   "solution": 2,
+   "image": "ph-596ea581",
+   "explication": "Ce sont Les Époux Arnolfini, de 1434. Un miroir, au fond, reflète la scène vue de dos.",
+   "oralOk": true,
+   "variantes": [
+    "Van Eyck"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  },
+  {
+   "id": "qp-im-edf6178b",
+   "type": "qcm",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "sousTheme": "Tableaux célèbres",
+   "question": "Qui a peint ce tableau, icône du romantisme allemand ?",
+   "choix": [
+    "William Turner",
+    "John Constable",
+    "Arnold Böcklin",
+    "Caspar David Friedrich"
+   ],
+   "solution": 3,
+   "image": "ph-fbc0d4cc",
+   "explication": "C’est Le Voyageur contemplant une mer de nuages, peint vers 1818.",
+   "oralOk": true,
+   "variantes": [
+    "Friedrich"
+   ],
+   "typeReponse": "personne",
+   "tags": [
+    "connaissance-ia",
+    "image",
+    "a-relire"
+   ],
+   "origine": {
+    "source": "quiz-party",
+    "ref": "images-v1.0.0:tableau",
+    "modifie": false
+   }
+  }
+ ]
+}
